@@ -1,0 +1,222 @@
+[
+    {
+        "style":  "Heading1",
+        "text":  "Mythologie"
+    },
+    {
+        "style":  "Heading2",
+        "text":  "Système d\u0027offrande aux divinités"
+    },
+    {
+        "style":  "",
+        "text":  "Tyleene fut créée par un dieu et façonnée par d’autres dieux. Et toujours encore, chaque chose de ce monde est régie par la volonté de l’un d’entre eux et chacun possède sa sphère d’activité."
+    },
+    {
+        "style":  "",
+        "text":  "Les valeureux protecteurs de la justice se tourneront vers Illuvatar alors que ceux prônant l’art de la guerre voueront un culte à Gorfang pour son côté guerrier adepte du carnage. Cléaris et Élitea, quant à elles, règneront sur le cœur des poètes et artistes, des ingénieurs et grands penseurs. Et suivant cette lancée, tous les dieux et déesses du panthéon de Terres-Perdues auront leurs disciples, leur gloire propre selon leur popularité car il est bien connu que le dieu en lequel le plus de foi est mise sera parmi les plus puissants."
+    },
+    {
+        "style":  "",
+        "text":  "Considérant de ce fait la puissance et l’implication des dieux au sein de l’équilibre de Tyleene entière, il n’est pas rare de croiser un croyant et bien peu osent nier leur existence de peur de s’attirer leur courroux. La religion, quelle qu’elle soit, fait donc partie intégrante de la vie, ou de la mort, des êtres foulant le sol de la création d’Illuvatar."
+    },
+    {
+        "style":  "",
+        "text":  "C’est pourquoi il fut instauré un système d’offrandes aux divinités accessibles aux joueurs leur permettant, si l’offrande est acceptée, d’appeler son dieu à son aide dans l’espoir d’une manifestation divine."
+    },
+    {
+        "style":  "",
+        "text":  "Pour profiter de ce système, il vous faut d’abord choisir avec soin le dieu qui guidera votre personnage, selon ses croyances et ses valeurs. Consultez attentivement la section Mythologie et familiarisez-vous avec les dieux et leurs champs d’action. Évidemment, les croyances d’un personnage sont constamment sujettes à changement, donc plus tard, il vous sera possible de changer de dieu si le besoin se fait ressentir. Mais attention, lorsque vous quitterez un dieu, cette attitude déloyale envers lui fera que plus aucun autre n’acceptera d’offrande de votre part pour une période approximative d’un mois réel. Alors vaut mieux bien choisir au départ!"
+    },
+    {
+        "style":  "",
+        "text":  "Lorsque le choix est fait, assurez-vous d’avoir sur vous quelques pièces d’or pour l’offrande et partez à la recherche du temple de votre divinité. Ils sont parsemés à travers le monde et c’est à vous de les trouver. Bien que certains temples se trouvent en ville, par exemple celui de Shakoyolin à l’intérieur de Brujamonte, la majeure partie est accessible à tous."
+    },
+    {
+        "style":  "",
+        "text":  "Sur place, trouvez le lieu de prière où se situe le panier d’offrande ainsi que le cierge."
+    },
+    {
+        "style":  "",
+        "text":  "Il est fortement suggéré ici de faire une petite scène roleplay pour l’offrande en soit, mais il ne suffit que de déposer un montant entre 1 et 200 pièces d’or dans le panier puis d’allumer le cierge, en double-cliquant sur ce dernier. À la suite de cela, vous aurez un message en bas à gauche de votre écran vous disant si le dieu est satisfait ou non. S’il ne l’est pas, vous devrez recommencer."
+    },
+    {
+        "style":  "",
+        "text":  "S’il accepte votre offrande, vous aurez dès lors accès à un petit menu dans votre statut auquel vous pourrez accéder en cliquant sur le petit cercle bleu à côté du nom de votre divinité. Ce menu comporte plusieurs statistiques intéressantes et utiles sur vos activités religieuses. Le nombre de suppôts actuels du dieu (les joueurs et non les suppôts incluant les PNJ), le nombre d’offrandes que vous lui avez offertes jusqu’à présent, la moyenne du montant de ces offrandes, le nombre de fois où vous avez sollicité son attention sur vous ainsi que le taux de satisfaction du dieu."
+    },
+    {
+        "style":  "",
+        "text":  "Pour solliciter votre dieu, il suffit de taper .solicite et vous verrez alors au bas de votre écran à gauche soit un message disant qu’il refuse de vous venir en aide ou bien un autre disant qu’il vous accorde son attention et aussi ce qu’il fait pour vous. Chaque dieu accorde différents dons éphémères lorsqu’il accepte de jeter son regard sur vous pour quelques instants mais attention, il est formellement interdit de choisir son dieu en fonction de la puissance de ce qu’il accorde."
+    },
+    {
+        "style":  "",
+        "text":  "Chaque sollicitation décroît la satisfaction que votre dieu a envers vous de façon aléatoire alors faites bien attention à son niveau! Très bas, il aura atteint un niveau critique où votre dieu pourra décider de vous abandonner d’un moment à l’autre. Assurez-vous de maintenir sa satisfaction en faisant des offrandes plus ou moins régulières."
+    },
+    {
+        "style":  "",
+        "text":  "La satisfaction du dieu augmente à chaque offrande que vous lui faites et le maximum possible est 115. Le seul moyen de surpasser ce nombre est en prenant la spécialisation «dévot». Les informations sur cette spécialisation sont aussi sur le site."
+    },
+    {
+        "style":  "",
+        "text":  "Vous pouvez aussi connaître plus rapidement le nombre de suppôts d\u0027un dieu en cliquant sur le panneau à l\u0027entrée de chaque temple."
+    },
+    {
+        "style":  "Heading2",
+        "text":  "Les divinités"
+    },
+    {
+        "style":  "Heading3",
+        "text":  "Illuvatar, le Créateur"
+    },
+    {
+        "style":  "",
+        "text":  "Alors que le monde n’était qu’un grondement chaotique d’énergie, une parole fit naître l’ordre nécessaire à la création de l’univers. Ces mots, jamais prononcés à nouveau, provenaient de la première lumière qui fut, soudaine et puissante. C’est ainsi que naquit Illuvatar, le Créateur, maître de l’ordre, de la justice et de la lumière. Père des elfes, qu’il aurait guidés en personne lors des premiers Âges, il est le dieu le plus vénéré de Toyalis. Il récompense ses croyants par des élans de génie et de création soudains et protège ses serviteurs en leur accordant temporairement la puissance dévastatrice de la foudre."
+    },
+    {
+        "style":  "Heading3",
+        "text":  "Yuro, la Charpente de toutes choses"
+    },
+    {
+        "style":  "",
+        "text":  "Yuro façonna le roc et la terre, dessinant pour Illuvatar les plaines, les montagnes et les souterrains qu’il remplit de richesses. Minutieux et inventif, c’est un créateur qui exerce son art avec une extrême lenteur, souvent absorbé par ses créations, préférant ne pas se mêler aux tribulations des autres divinités, observant et bénissant les Nains, ses enfants créés dans le plus grand secret lors des premiers Âges. Les fidèles de Yuro, principalement des nains, cherchent en lui la patience et la résilience et la puissance du roc imperturbable."
+    },
+    {
+        "style":  "Heading3",
+        "text":  "Lotonar, maître des cours d’eau"
+    },
+    {
+        "style":  "",
+        "text":  "Avant l’arrivée des peuples et des divinités, Lotonar décida de parcourir les sillons creusés par Yuro, transportant dans ses cours d’eau ce qui permettrait de nourrir la vie. Bien qu’il ait à de nombreuses reprises prêté ses forces aux serviteurs du bien, il abreuve tous les êtres de Tyleene Par contre, les suppôts des ténèbres le redoutent, car il Lotonar s’est souvent associé aux chasseurs de démons les plus puissants, éteignant les flammes de l’enfer elles-mêmes pour couper la puissance des créatures maléfiques."
+    },
+    {
+        "style":  "Heading3",
+        "text":  "Missel, Seigneur des vents"
+    },
+    {
+        "style":  "",
+        "text":  "Ne sachant quoi offrir à la première vie, Missel décida de parcourir les landes de Tyleene pour comprendre ce qu’il manquerait au monde pour le rendre meilleur. Sans s’en apercevoir, il a ainsi répandu son essence partout, donnant l’air qui insuffle la force chez toute créature vivante. Missel est trop chaotique pour apprécier les enjeux moraux, il danse là où il est apprécié, prodigue ses sages conseils à toute oreille attentive, qu’elle serve le bien ou le mal, et insuffle parfois une brise revigorante à ses fidèles disciples."
+    },
+    {
+        "style":  "Heading3",
+        "text":  "Pukarm, la Flamme éternelle"
+    },
+    {
+        "style":  "",
+        "text":  "Pukarm souffrit longtemps d’avoir blessé la première créature d’Illuvatar. Il réalisa la puissance dont il était doté et apprit à approcher ses serviteurs par le biais d’intermédiaires et d’avatars pour protéger ses disciples. Rejeté par les siens au début des temps, il n’a jamais choisi de camp entre le bien et le mal, acceptant les offrandes de toute créature suffisamment audacieuse pour le supplier. Il accorde parfois une chaleur ardente redonnant force à ses disciples, mais peut aussi frapper de flammes mortelles l’ennemi de ses fidèles."
+    },
+    {
+        "style":  "Heading3",
+        "text":  "Shakoyolin, la Mort"
+    },
+    {
+        "style":  "",
+        "text":  "Certains racontent que Shakoyolin est l’une des premières âmes à avoir péri. D’autres, qu’il s’agit du premier sorcier qui refusait la mort des siens et qui tenta par les arcanes de leur redonner vie. La vérité, c’est que ses origines échappent à plusieurs. L’un des nombreux seigneurs de tribus mortes-vivantes, Shakoyolin réussit à se hisser au sommet des empires de l’outre-tombe et à établir sa propre civilisation. Vénéré par ses créatures et par les laquais obsédés par la vie après la mort, ce maître de la mort et de la pourriture n’a qu’un seul dessein : étendre son empire de noirceur sur l’ensemble de Tyleene pour y faire vivre ses créations. Il est donc inévitablement vénéré par ses enfants, mais quelques détraqués encore en vie lui vouent un culte sans fin."
+    },
+    {
+        "style":  "Heading3",
+        "text":  "Gaïa, la Protectrice de la Nature"
+    },
+    {
+        "style":  "",
+        "text":  "Mère nourricière, Gardienne du cycle de la vie, Mana, Gaïa a porté plusieurs noms au cours des âges. Cryptique, elle communique avec ses serviteurs par le biais des animaux, ses enfants, et des plantes, par une langue connue seulement de ses fidèles les plus fervents. Gaïa accepte les services de toute créature qui respecte ses domaines et ses créatures. Bien qu’elle intervienne rarement directement, elle s’entoure d’alliés, autant parmi les mortels que parmi les dieux, qui interviennent en son nom. Ses disciples la vénèrent rarement pour lui demander une faveur, car chaque plante, chaque animal, chaque brise rafraîchissante est un cadeau offert pour tous."
+    },
+    {
+        "style":  "Heading3",
+        "text":  "Pochas, le Pestilentiel"
+    },
+    {
+        "style":  "",
+        "text":  "Rêvant d’étendre son emprise sur le monde, mais incapable de création, Pochas s’est tourné vers la corruption de la vie pour dominer Tyleene. Il mit fin à un âge d’or d’éternelle santé, répandant les Poisons, les Maladies et les Fléaux sur les créatures. Les êtres le vénérant sont sciemment mauvais, utilisant les dons du Maître de la Peste pour flétrir la vie et tuer l’adversaire à petit feu. Son emprise dépasse la flétrissure de la chair, on raconte que Pochas lui-même aurait réussi à pervertir les Elfes avant la chute d’Ulthuan, corrompant l’esprit de ces derniers par ses dons pervers."
+    },
+    {
+        "style":  "",
+        "text":  "Clearis, la Muse de la création"
+    },
+    {
+        "style":  "",
+        "text":  "Soeur jumelle d’Elitea, Clearis inspire les artistes en panne d’inspiration, mais aussi tout chercheur en quête de découvertes scientifiques et arcaniques. On raconte que la déesse de la Musique, des Arts et de la Créativité emprunte plusieurs formes, venant insuffler une douce musique, une vision soudaine ou un éclair de génie à ses fidèles."
+    },
+    {
+        "style":  "",
+        "text":  "Aulë, le Modeleur"
+    },
+    {
+        "style":  "",
+        "text":  "Aulë fut le premier fils de Yuro, né des gemmes et de la terre, obsédé par les beautés des premières cavernes et de leurs créatures mystiques, composées de minéraux et dotées de pouvoirs qui feraient passer les gemmes comme de vulgaires cailloux. Pour rendre honneur à Yuro, qui façonna les Nains, le dieu de la Forge se consacra à l’art de la forge, rêvant d’égaler son père en talent, en rigueur et en génie. Les artisans de tous les coins de Tyleene lui font des prières lorsqu’ils confectionnent les pièces les plus astucieuses et cherchent à confectionner un chef d\u0027œuvre d’artisanat ou d’ingénierie."
+    },
+    {
+        "style":  "",
+        "text":  "Miriu, la Mère et l’irrésistible Amante"
+    },
+    {
+        "style":  "",
+        "text":  "Miriu, la déesse de l’Amour, de la Beauté et de la Fécondité, est une déesse omniprésente. Le regard d’une mère envers son enfant ou celui d’un époux envers sa compagne, le soupir d’un amant ensorcelé ou les pleurs d’une dame rejetée, Miriu se retrouve ici et là à la fois. On peut parfois la maudire lorsqu’un amour nous quitte, mais nul n’est insensible à cet élan d’amour, d’amitié ou de passion que l’on ressent, que l’on soit vertueux ou vil. Évidemment associée au bien et à la beauté de la vie, les gens la prieront pour obtenir l’amour d’un être cher, fonder une famille, maintenir la passion ou simplement ressentir un peu de réconfort lors de temps difficiles."
+    },
+    {
+        "style":  "",
+        "text":  "Caria, la Sainte"
+    },
+    {
+        "style":  "",
+        "text":  "Pour le peuple des hommes, Caria est la Sainte-Mère. Elle aurait façonné les hommes sur les rivages de l’Est et les aurait guidés au centre de Tyleene où ils prospèrent depuis. Déesse de la Protection, de la Gloire et de la Guérison, Caria demande à ses fidèles de défendre les opprimés, d’agir dans l’intérêt du plus grand nombre et de répandre sa lumière salvatrice sur le monde. Ses fidèles croient en la lumière et le bien et s’inspirent d’elle pour obtenir le courage nécessaire pour se tenir droit face aux forces du mal."
+    },
+    {
+        "style":  "",
+        "text":  "Elitea, la Muse de la célébration"
+    },
+    {
+        "style":  "",
+        "text":  "Soeur jumelle de Clearis, Elitea représente le coeur de la fête et de la célébration. Cette déesse du Chant, de la Danse, de la Musique et de la Joie est remerciée et vénérée par la fête et le partage. Dans ce monde envahi par les forces du mal, elle est la lumière qui permet aux forces du bien de profiter de la vie entre deux luttes, le temps de reprendre les forces."
+    },
+    {
+        "style":  "",
+        "text":  "Mirmiton, le Brasseur-Vigneron"
+    },
+    {
+        "style":  "",
+        "text":  "Parce qu’il faut rire et pour trouver le courage de se battre et parce qu’il faut bien que le monde soit beau pour qu’on le défende, Mirmiton a trouvé sa place comme maître de la fête d’abord chez les Nains, puis partout sur Tyleene. Nulle fête qui se respecte ne peut se tenir sans vin et sans bière! Le brasseur des arômes, Mirmiton, inspire tous les brasseurs, vignerons et autres adeptes de la distillerie qui rêvent de créer la boisson la plus enivrante possible!"
+    },
+    {
+        "style":  "",
+        "text":  "Salsalah, la Décadence"
+    },
+    {
+        "style":  "",
+        "text":  "La déesse des Plaisirs, Salsalah, a des fidèles parmi toutes les races. Même si on lui accole l’étiquette d’une agent du Chaos, Salsalah, la séductrice, irrésistible reine du Désir, offre ses… biens à quiconque voudrait en profiter. Sous le couvert des ombres, on peut donc s’offrir une escapade au banquet des sens et qui sait, flirter avec l’ennemi sans le savoir. Et c’est probablement la raison pour laquelle tant de gens hésitent à susurrer son nom…"
+    },
+    {
+        "style":  "",
+        "text":  "Oromë, le Grand Chasseur"
+    },
+    {
+        "style":  "",
+        "text":  "Lors de l’apparition des premiers Orcs, Oromë aurait pourchassé les plus grands seigneurs de guerre à travers les forêts, les déserts, les montagnes et les steppes, narguant l’ennemi en tapant sur son tambour alors qu’il le pistait, annonçant son arrivée, certain de sa victoire. On prie Oromë lorsqu’on cherche une proie pour manger, mais aussi lorsqu’on poursuit un ennemi ou lorsqu’on cherche l’inspiration pour remporter une guerre déjà dévastatrice. Même si le seigneur de la Guerre et a souvent combattu aux côtés des forces du bien, il octroie sa Colère dévastatrice à quiconque s’en montre méritant."
+    },
+    {
+        "style":  "",
+        "text":  "Couros, le Corrupteur"
+    },
+    {
+        "style":  "",
+        "text":  "Lorsque les Elfes accueillirent les dons de Pochas, ils le firent grâce aux manipulations de Couros, son frère seigneur du Mensonge et de la Cupidité. En effet, le puissant maître de la Discorde sait créer les conditions propices à la propagation de ses mensonges et à ses manigances machiavéliques. Si Salsalah peut être associée à un chaos en raison de la tentation qu’elle inspire, Couros, lui, est le Chaos incarné. Il rêve d’un monde désordonné, anéanti et sous l’emprise du mal non pour devenir puissant, mais parce qu’il retire, comme ses fidèles, une malsaine satisfaction à l’idée de voir le monde s’effondrer."
+    },
+    {
+        "style":  "",
+        "text":  "Kcaïos, l’ombre tordue"
+    },
+    {
+        "style":  "",
+        "text":  "Les origines de Kcaïos sont nébuleuses. Premier mage à avoir transgressé les premières règles de la magie, être corrompu par un voyage vers l’outre-monde, on ne sait pas vraiment d’où il vient. Ce qu’on sait, c’est qu’après des millénaires à avoir erré entre les démons, il est revenu sur Tyleene doté d’une puissance incomparable et tenant sous son emprise une armée de créatures démoniaques grâce à un partenariat avec le Corrupteur. Il aurait ensuite dissimulé les deux frères, Couros et Pochas, sous le voile des ombres, leur permettant de corrompre les fils d’Illuvatar. Les serviteurs du Maître de la Nuit poursuivent sa tradition, rêvant, en manipulant les ombres, de subjuguer des peuples entiers ou au minimum, de les plonger dans les ténèbres, d’où ils pourront accroître leur puissance."
+    },
+    {
+        "style":  "",
+        "text":  "Gorfang, Seigneur du carnage"
+    },
+    {
+        "style":  "",
+        "text":  "Gorfang capturer faibles pour travail de faibles alors que guerriers combattent! Gorfang verser sang de faibles dans Lune Rouge. Pouvoir à Gorfang!"
+    },
+    {
+        "style":  "",
+        "text":  "Guerrier orc ayant tenu tête à Oromë lui-même, Gorfang périt lors de la première Lune Rouge. Nourris par le carnage, les Orcs et autres créatures du mal, habités d’une colère et d’une soif de sang, gagnent en puissance lorsque la colère de Gorfang, divinité mineure du chaos, du carnage et du sang, leur insuffle sa puissance. Chez les guerriers les plus sanguinolents, on retrouve, en dehors du culte Orc, quelques fidèles, véritables machines à tuer incontrôlables."
+    }
+]

@@ -33,12 +33,15 @@ export default function ClassAccordion({ label, children }: ClassAccordionProps)
         </span>
       </button>
 
+      {/* Grille 0fr -> 1fr : anime la hauteur sans plafond fixe (évite de couper le contenu sur mobile) */}
       <div
-        className="overflow-hidden transition-all duration-400 ease-in-out"
-        style={{ maxHeight: open ? '9999px' : '0px', opacity: open ? 1 : 0 }}
+        className="grid transition-all duration-400 ease-in-out"
+        style={{ gridTemplateRows: open ? '1fr' : '0fr', opacity: open ? 1 : 0 }}
       >
-        <div style={{ paddingTop: 75 }}>
-          {children}
+        <div className="overflow-hidden" style={{ minHeight: 0 }}>
+          <div style={{ paddingTop: 75 }}>
+            {children}
+          </div>
         </div>
       </div>
     </div>

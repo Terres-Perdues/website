@@ -19,6 +19,10 @@ interface ContentPageProps {
   extraText?: React.ReactNode
   bottomContent?: React.ReactNode
   rightTextMaxWidth?: number
+  /** Décalage vertical (desktop) de la colonne de droite, pour l'aligner sur le texte de gauche */
+  rightTextOffset?: number
+  /** Espace fixe (px) entre la zone d'intro et extraText, avec clear: both. Sinon : espacement par défaut */
+  extraTextGap?: number
   children?: React.ReactNode
 }
 
@@ -34,6 +38,8 @@ export default function ContentPage({
   extraText,
   bottomContent,
   rightTextMaxWidth = 400,
+  rightTextOffset = 115,
+  extraTextGap,
   children,
 }: ContentPageProps) {
   return (
@@ -115,7 +121,10 @@ export default function ContentPage({
         </div>
 
         {/* Colonne 3 - Corps de texte */}
-        <div className="md:pt-[115px]" style={{ width: '100%', maxWidth: rightTextMaxWidth }}>
+        <div
+          className="md:pt-[var(--right-offset)]"
+          style={{ width: '100%', maxWidth: rightTextMaxWidth, ['--right-offset' as string]: `${rightTextOffset}px` }}
+        >
           {rightText && (
             <div
               className="font-body leading-relaxed"
@@ -139,7 +148,10 @@ export default function ContentPage({
       )}
 
       {extraText && (
-        <div className="flex flex-col md:flex-row gap-8 md:gap-12 mt-4 md:-mt-8">
+        <div
+          className={`flex flex-col md:flex-row gap-8 md:gap-12 ${extraTextGap === undefined ? 'mt-4 md:-mt-8' : ''}`}
+          style={extraTextGap === undefined ? undefined : { marginTop: extraTextGap, clear: 'both' }}
+        >
           {image && (
             <div
               className="hidden md:block flex-shrink-0"

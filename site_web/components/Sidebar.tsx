@@ -13,8 +13,12 @@ const navigation = [
     children: [
       { label: 'Règlements', href: '/general/reglements' },
       { label: 'Inscriptions', href: '/inscriptions' },
-      { label: 'Statut', href: '/general/statut' },
+      { label: 'Équipe et remerciements', href: '/general/equipe' },
     ],
+  },
+  {
+    label: 'Tribulations',
+    href: '/tribulations',
   },
   {
     label: 'Royaumes',
@@ -41,14 +45,6 @@ const navigation = [
     label: 'Forum',
     href: 'https://terres-perdues.forumactif.com/',
     external: true,
-  },
-  {
-    label: 'Divers',
-    href: '/divers',
-    children: [
-      { label: 'Équipe', href: '/divers/equipe' },
-      { label: 'Remerciements', href: '/divers/remerciements' },
-    ],
   },
 ]
 
@@ -94,6 +90,10 @@ export default function Sidebar() {
               >
                 {section.label}
               </a>
+            ) : !section.children ? (
+              <Link href={section.href} className="nav-section block">
+                {section.label}
+              </Link>
             ) : (
               <>
                 <button

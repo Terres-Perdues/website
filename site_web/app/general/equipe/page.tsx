@@ -2,23 +2,78 @@ import InnerLayout from '@/components/InnerLayout'
 import ContentPage from '@/components/ContentPage'
 import { assetPath } from '@/lib/asset-path'
 
-export const metadata = { title: 'Remerciements - Terres Perdues' }
+export const metadata = { title: 'Équipe et remerciements - Terres Perdues' }
+
+// Les noms sont triés automatiquement par ordre alphabétique (sans tenir compte des majuscules ni des accents)
+const alphabetique = (noms: string[]) =>
+  [...noms].sort((a, b) => a.localeCompare(b, 'fr', { sensitivity: 'base' }))
+
+const equipe = [
+  {
+    titre: 'Admins',
+    noms: ['Nystar', 'Brehan', 'AlexVC-Nevlak', 'Chalven', 'Facetiea'],
+  },
+  {
+    titre: 'Décoration',
+    noms: ['Malasarn', 'Mlle. VC'],
+  },
+  {
+    titre: 'Rédaction',
+    noms: ['AlexVC-Nevlak', 'Lúthien'],
+  },
+  {
+    titre: 'Merci à tous ceux qui ont contribué de loin et de prêt',
+    noms: [
+      'ZarGood', 'Drimacus', 'Le roi des koopas', 'Loerin', 'Lesmirald', 'Einalem58', 'Moca',
+      'Berger du feu', 'JHONNYBEGOOD88', 'Luwi', 'Sibibi', 'Thomas De La Skeuil', 'Morath',
+      'KingPin', 'Moica', 'Deraniel', 'Lock', 'Arctus',
+    ],
+  },
+].map((groupe) => ({ ...groupe, noms: alphabetique(groupe.noms) }))
+
+const titreSection = { fontSize: '2rem', color: '#425d34', marginBottom: '1rem' }
 
 export default function Page() {
   return (
     <InnerLayout>
       <ContentPage
-        title="Remerciements"
-        subtitle="Divers"
+        title="Équipe et remerciements"
+        subtitle="Général"
         image={assetPath('/backgrounds/Accueil-arriere-plan-Toyalis.jpg')}
         imageSize={510}
+        // Le titre s'étend sur 2 lignes : décale la colonne de droite d'une ligne de plus (115 + 60)
+        rightTextOffset={175}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
-          { label: 'Divers' },
-          { label: 'Remerciements' },
+          { label: 'Général' },
+          { label: 'Équipe et remerciements' },
         ]}
         leftText={
           <>
+            <h2 className="font-title" style={titreSection}>L&apos;équipe</h2>
+            <div className="flex flex-wrap gap-x-12 gap-y-6">
+              {equipe.map((groupe) => (
+                <div key={groupe.titre}>
+                  <h3
+                    className="font-body uppercase"
+                    style={{ fontSize: 12, letterSpacing: '0.2em', color: '#7a7060', marginBottom: '0.5rem' }}
+                  >
+                    {groupe.titre}
+                  </h3>
+                  {/* Les longues listes passent sur 2 colonnes */}
+                  <ul style={{ fontSize: 16, columns: groupe.noms.length > 8 ? 2 : 1, columnGap: '2rem' }}>
+                    {groupe.noms.map((nom) => (
+                      <li key={nom}>{nom}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </>
+        }
+        rightText={
+          <>
+            <h2 className="font-title" style={titreSection}>Remerciements</h2>
             <p>
               Chère communauté des Terres-perdues,
             </p>
@@ -29,10 +84,7 @@ export default function Page() {
             <p>
               Nous tenons à offrir nos remerciements chaleureux à <strong>AD Marius</strong> qui a fondé ce shard avant de passer le flambeau à une nouvelle équipe à l'automne 2003. Nous nous assurerons d'en conserver l'esprit et la qualité du jeu de rôle qui en avait fait un incontournable de la communauté UO francophone.
             </p>
-          </>
-        }
-        rightText={
-          <>
+            <br />
             <p>
               Nous tenons aussi à souligner l'apport de tous les développeur.euse.s, contributeur.ice.s et joueur.euse.s qui ont mis la main à la pâte au fil des années, qui ont enrichi Terres-perdues par leurs compétences techniques et, bien sûr, par leur imaginaire. Nous saluons au passage <strong>Miriu/@Brehan</strong>, <strong>@ZarGooD</strong> et <strong>@Nystar</strong>, impliqués à l'époque à divers titres dans l'équipe, et qui ont décidé de s'impliquer activement dans le projet actuel. Cette continuité est de fort bon augure. De même, un merci particulier à <strong>@Chalven</strong>, qui voulait rester discret, mais qui agit comme rassembleur à divers titres. Merci à <strong>@JHONNYBEGOOD88</strong> et à <strong>@KingPin</strong> pour le coup de main initial avec la reprise.
             </p>

@@ -13,8 +13,12 @@ const navItems = [
     children: [
       { label: 'Règlements', href: '/general/reglements' },
       { label: 'Inscriptions', href: '/inscriptions' },
-      { label: 'Statut', href: '/general/statut' },
+      { label: 'Équipe et remerciements', href: '/general/equipe' },
     ],
+  },
+  {
+    label: 'Tribulations',
+    href: '/tribulations',
   },
   {
     label: 'Royaumes',
@@ -41,14 +45,6 @@ const navItems = [
     label: 'Forum',
     href: 'https://terres-perdues.forumactif.com/',
     external: true,
-  },
-  {
-    label: 'Divers',
-    href: '/divers',
-    children: [
-      { label: 'Équipe', href: '/divers/equipe' },
-      { label: 'Remerciements', href: '/divers/remerciements' },
-    ],
   },
 ]
 
@@ -90,6 +86,15 @@ export default function TopNav() {
             >
               {item.label}
             </a>
+          ) : !item.children ? (
+            <Link
+              key={item.label}
+              href={item.href}
+              className="font-title text-gold-tp hover:text-gold-light transition-colors"
+              style={{ fontSize: '1.35rem' }}
+            >
+              {item.label}
+            </Link>
           ) : (
             <div
               key={item.label}

@@ -1,90 +1,38 @@
 import InnerLayout from '@/components/InnerLayout'
 import ContentPage from '@/components/ContentPage'
+// Texte exact extrait de Contenus/Mythologie.docx (ne pas modifier à la main : regénérer depuis le Word)
+import blocs from './mythologie.json'
 
 export const metadata = { title: 'Religions - Terres Perdues' }
 
-const dieux = [
-  {
-    name: 'Illuvatar',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean in erat erat, etiam a interdum tortor proin dictum pulvinar nunc.',
-  },
-  {
-    name: 'Yuro',
-    description: 'Integer imperdiet eleifend faucibus. Nam porta sagittis vestibulum, aliquam nisi orci tincidunt a interdum nec consectetur at felis.',
-  },
-  {
-    name: 'Lotonar',
-    description: 'Nunc sollicitudin eget felis at fringilla. Integer elementum massa ut nisi ullamcorper condimentum, nulla at eleifend mauris.',
-  },
-  {
-    name: 'Missel',
-    description: 'Aenean velit leo, tincidunt ac volutpat eget, maximus a mi. Sed vehicula est vitae scelerisque posuere, cras ullamcorper eget justo.',
-  },
-  {
-    name: 'Purkam',
-    description: 'Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Mauris facilisis metus posuere.',
-  },
-  {
-    name: 'Shayokolin',
-    description: 'Condimentum massa ac, pellentesque dui. Duis vestibulum varius neque, morbi dolor dolor congue blandit libero mollis facilisis.',
-  },
-  {
-    name: 'Gaia',
-    description: 'Tempor mauris aliquam libero magna, tempor vel scelerisque nec, vehicula ac ex. Phasellus non lorem vitae nisl dapibus pretium.',
-  },
-  {
-    name: 'Pochas',
-    description: 'Vivamus euismod ligula sed metus luctus, at feugiat urna gravida. Curabitur blandit nisi in lacus convallis, a porta augue tempus.',
-  },
-  {
-    name: 'Clearis',
-    description: 'Suspendisse potenti. Donec vel dui ut magna consequat facilisis, quisque at sapien eget orci tristique fermentum in non arcu.',
-  },
-  {
-    name: 'Aule',
-    description: 'Maecenas ultricies, neque a convallis malesuada, metus nunc lobortis lorem, sit amet efficitur justo ipsum a nibh pellentesque.',
-  },
-  {
-    name: 'Miriu',
-    description: 'Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Etiam porta sem malesuada magna mollis euismod donec sed.',
-  },
-  {
-    name: 'Caria',
-    description: 'Cras mattis consectetur purus sit amet fermentum. Nullam quis risus eget urna mollis ornare vel eu leo, vestibulum id ligula porta.',
-  },
-  {
-    name: 'Elitea',
-    description: 'Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus sed posuere.',
-  },
-  {
-    name: 'Mirmiton',
-    description: 'Donec ullamcorper nulla non metus auctor fringilla. Duis mollis, est non commodo luctus, nisi erat porttitor ligula eget lacinia.',
-  },
-  {
-    name: 'Salsalah',
-    description: 'Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Sed posuere consectetur est at lobortis, integer posuere erat a ante.',
-  },
-  {
-    name: 'Orome',
-    description: 'Vestibulum id ligula porta felis euismod semper. Aenean lacinia bibendum nulla sed consectetur, nullam id dolor id nibh ultricies.',
-  },
-  {
-    name: 'Couros',
-    description: 'Etiam porta sem malesuada magna mollis euismod. Curabitur blandit tempus porttitor, maecenas faucibus mollis interdum dapibus.',
-  },
-  {
-    name: 'Kcaios',
-    description: 'Nulla vitae elit libero, a pharetra augue. Donec id elit non mi porta gravida at eget metus, sed odio dui fermentum massa justo.',
-  },
-  {
-    name: 'Lucas',
-    description: 'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat.',
-  },
-  {
-    name: 'Athée',
-    description: 'Sunt in culpa qui officia deserunt mollit anim id est laborum. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.',
-  },
-]
+const textes = blocs.map((b) => b.text)
+
+// Structure du document :
+// 1 = titre « Système d'offrande aux divinités », 2 à 4 = intro, 5 à 14 = suite,
+// 15 = titre « Les divinités », puis chaque divinité : un titre suivi de son texte.
+const titreOffrandes = textes[1]
+const intro = textes.slice(2, 5)
+const offrandes = textes.slice(5, 15)
+const titreDivinites = textes[15]
+
+// Un titre de divinité est court et ne se termine pas par une ponctuation de phrase
+const estTitre = (t: string) => t.length < 60 && !/[.!?…]$/.test(t.trim())
+
+// Le titre « Illuvatar, le Créateur » est séparé à la première virgule : nom + épithète (texte inchangé)
+const dieux: { titre: string; nom: string; epithete: string; paragraphes: string[] }[] = []
+for (const t of textes.slice(16)) {
+  if (estTitre(t)) {
+    const virgule = t.indexOf(',')
+    dieux.push({
+      titre: t,
+      nom: virgule === -1 ? t : t.slice(0, virgule),
+      epithete: virgule === -1 ? '' : t.slice(virgule + 1).trim(),
+      paragraphes: [],
+    })
+  } else dieux[dieux.length - 1].paragraphes.push(t)
+}
+
+const titreSection = { fontSize: '1.6rem', color: '#425d34', marginBottom: '0.5rem' }
 
 export default function Page() {
   return (
@@ -92,41 +40,80 @@ export default function Page() {
       <ContentPage
         title="Religions"
         subtitle="Systèmes"
+        extraTextGap={50}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
           { label: 'Systèmes' },
           { label: 'Religions' },
         ]}
-        bottomContent={
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
-              gap: '1.25rem',
-            }}
-          >
-            {dieux.map((d) => (
-              <div
-                key={d.name}
-                style={{ borderTop: '2px solid #c0b89a', paddingTop: '0.9rem' }}
+        leftText={<p>{intro[0]}</p>}
+        rightText={
+          <>
+            {intro.slice(1).map((t, i) => (
+              <p key={i} style={i > 0 ? { marginTop: '1em' } : undefined}>{t}</p>
+            ))}
+          </>
+        }
+        extraText={
+          <div className="columns-1 md:columns-2 gap-x-12">
+            <h3 className="font-title" style={titreSection}>{titreOffrandes}</h3>
+            {offrandes.map((t, i) => (
+              <p
+                key={i}
+                className="font-body leading-relaxed"
+                style={{ fontSize: 15, color: '#2a2a2a', marginBottom: '1em' }}
               >
-                <h2
-                  className="font-title"
-                  style={{ fontSize: '1.4rem', color: '#425d34', marginBottom: '0.4rem', lineHeight: 1.2 }}
-                >
-                  {d.name}
-                </h2>
-                <p
-                  className="font-body leading-relaxed"
-                  style={{ fontSize: 15, color: '#7a7060' }}
-                >
-                  {d.description}
-                </p>
-              </div>
+                {t}
+              </p>
             ))}
           </div>
         }
       />
+
+      {/* Les divinités */}
+      <div style={{ padding: '0 5% 5%' }}>
+        <h2
+          className="font-title"
+          style={{ fontSize: '2.5rem', color: '#425d34', letterSpacing: '-1px', marginBottom: '1.5rem' }}
+        >
+          {titreDivinites}
+        </h2>
+        <div
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fill, minmax(min(340px, 100%), 1fr))',
+            gap: '2rem 2.5rem',
+          }}
+        >
+          {dieux.map((d) => (
+            <div key={d.titre} style={{ borderTop: '2px solid #c0b89a', paddingTop: '0.9rem' }}>
+              <h3
+                className="font-title"
+                style={{ fontSize: '1.6rem', color: '#425d34', lineHeight: 1.2, marginBottom: '0.25rem' }}
+              >
+                {d.nom}
+              </h3>
+              {d.epithete && (
+                <p
+                  className="font-body uppercase"
+                  style={{ fontSize: 11, letterSpacing: '0.2em', color: '#7a7060', marginBottom: '0.75rem' }}
+                >
+                  {d.epithete}
+                </p>
+              )}
+              {d.paragraphes.map((t, i) => (
+                <p
+                  key={i}
+                  className="font-body leading-relaxed"
+                  style={{ fontSize: 15, color: '#2a2a2a', marginTop: i > 0 ? '0.75rem' : 0 }}
+                >
+                  {t}
+                </p>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
     </InnerLayout>
   )
 }
