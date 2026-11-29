@@ -22,7 +22,7 @@ const equipe = [
     noms: ['AlexVC-Nevlak', 'Lúthien'],
   },
   {
-    titre: 'Merci à tous ceux qui ont contribué de loin et de prêt',
+    titre: 'Un immense merci à toutes les personnes qui ont contribué, de près ou de loin.',
     noms: [
       'ZarGood', 'Drimacus', 'Le roi des koopas', 'Loerin', 'Lesmirald', 'Einalem58', 'Moca',
       'Berger du feu', 'JHONNYBEGOOD88', 'Luwi', 'Sibibi', 'Thomas De La Skeuil', 'Morath',
