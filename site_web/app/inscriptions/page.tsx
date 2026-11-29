@@ -10,7 +10,7 @@ export default function Page() {
       <ContentPage
         title="Inscriptions"
         subtitle="Général"
-        image={assetPath('/backgrounds/Accueil-arriere-plan-Brujamonte.jpg')}
+        image={assetPath('/backgrounds/inscription.png')}
         imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },

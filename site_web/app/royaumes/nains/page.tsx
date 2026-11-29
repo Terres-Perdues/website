@@ -55,7 +55,7 @@ export default function Page() {
       <ContentPage
         title="Les Nains"
         subtitle="Royaumes"
-        image={assetPath('/backgrounds/Nain-top-mine.png')}
+        image={assetPath('/backgrounds/Nain-page-derace.png')}
         imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
@@ -268,7 +268,7 @@ export default function Page() {
 
       <div style={{ padding: '5%' }}>
 
-        <ClassAccordion label="Classes 1">
+        <ClassAccordion label="Parcours du marteleur">
           <ClassCard
             image="1classe-marteleur"
             name="Marteleur" tier="Classe 1"
@@ -281,45 +281,6 @@ Mais lorsque les tambours de guerre retentissent, les Marteleurs quittent leurs 
 Tant que résonneront leurs tambours, les enfants de Yuro plieront, mais ne se briseront jamais.`}
             pouvoirs={['Tambour : réduction des dégâts alliés']}
           />
-          <ClassCard
-            image="1classe-mineur"
-            name="Mineur" tier="Classe 1"
-            description={`Il n'existe guère de Nain qui ne soit fier des richesses de Vanderroche, mais les Mineurs aiment rappeler que ces trésors ne se sont pas extraits tout seuls. Armés de leurs pics et de leurs lanternes, ils passent de longues journées sous la montagne, à la recherche des filons qui alimenteront les fournaises et rempliront les coffres du royaume.
-
-Leur métier exige bien davantage que de solides bras. Un bon Mineur sait reconnaître la qualité d'un minerai, repérer les faiblesses d'une paroi et distinguer les galeries prometteuses de celles qui risquent de lui servir de tombeau. L'expérience est souvent son meilleur outil, et les conseils des anciens valent parfois davantage qu'une pleine bourse d'or.
-
-Habitués à travailler dans l'obscurité, ils connaissent les dangers qui se cachent sous la pierre. Ils possèdent notamment l'étonnante capacité de faire exploser certaines gemmes, une technique aussi utile pour se défendre que redoutable entre des mains imprudentes.
-
-Sans eux, les Marteleurs n'auraient rien à transformer et les Forgerons rien à façonner. Les Mineurs ne manquent d'ailleurs jamais une occasion de le rappeler, particulièrement lorsqu'un artisan se vante un peu trop bruyamment de ses réalisations.`}
-            pouvoirs={['Explosion de gemme']}
-          />
-          <ClassCard
-            image="1classe-soulard"
-            name="Soûlard" tier="Classe 1"
-            description={`Les Soûlards comptent parmi les meilleurs brasseurs du royaume, capables de produire des cuvées dont la réputation dépasse largement les frontières de leur cité. Malheureusement, à force de goûter leurs propres créations, plusieurs ont fini par développer un attachement à leur métier qui dépasse quelque peu les limites du raisonnable.
-
-Leur talent demeure incontestable, notamment dans la préparation de bières aux étonnantes propriétés curatives. Mais les années d'excès ont parfois laissé des traces. Certains ont perdu leur fortune, d'autres leur réputation, et plusieurs errent désormais entre les tavernes et les routes, leur chope rarement vide et leur fierté quelque peu malmenée.
-
-Habitués aux bagarres, ils possèdent une manière bien particulière de combattre. Leurs mouvements imprévisibles leur permettent parfois d'esquiver instinctivement les coups, tandis que l'ivrognerie semble décupler leurs capacités martiales.
-
-Derrière leurs excès subsiste pourtant une volonté tenace de retrouver leur honneur. Certains recherchent les adversaires les plus redoutables et s'aventurent dans les contrées les plus dangereuses, espérant accomplir l'exploit qui rachètera leurs erreurs. Car un Soûlard peut perdre son or, sa maison et jusqu'à sa dernière chope, mais il lui reste toujours une réputation à reconquérir.`}
-            pouvoirs={['Esquive ivre', 'Bière curative']}
-          />
-          <ClassCard
-            image="1classe-forgeron"
-            name="Forgeron" tier="Classe 1"
-            description={`À Vanderroche, les plus grands héros ne sont pas toujours ceux qui reviennent victorieux du champ de bataille. Certains passent leur existence devant une enclume, à façonner des ouvrages dont la renommée traversera les siècles. Les Forgerons comptent parmi les artisans les plus respectés du peuple nain.
-
-Héritiers d'un savoir transmis depuis des générations, ils transforment les métaux préparés par les Marteleurs en créations d'une qualité exceptionnelle. Mais le Forgeron ne se considère pas simplement comme un ouvrier habile. Il est un artiste, et ses œuvres portent autant la marque de son imagination que celle de son marteau.
-
-Sa connaissance des équipements est d'ailleurs si complète qu'il peut manier toutes les armes et revêtir toutes les armures, y compris les imposantes armures de plates que les autres jeunes guerriers nains ne sauraient encore porter.
-
-Les seigneurs de Vanderroche recherchent leurs services, les guerriers portent fièrement leurs créations et les apprentis rêvent un jour d'égaler leur talent. Il faut toutefois une certaine prudence lorsqu'on complimente un Forgeron sur son dernier ouvrage : il pourrait bien entreprendre d'en expliquer chaque détail, et il serait fort impoli de l'interrompre avant la fin.`}
-            pouvoirs={['Port de toutes armures']}
-          />
-        </ClassAccordion>
-
-        <ClassAccordion label="Classes 2">
           <ClassCard
             image="2classe-marteleurdutonnerre"
             name="Marteleur du Tonnerre" tier="Classe 2"
@@ -345,57 +306,6 @@ Certains récits évoquent des forteresses dont les portes furent rongées jusqu
             pouvoirs={['Résistance acide', 'Tambour des fureurs', 'Vapeurs corrosives']}
           />
           <ClassCard
-            image="2classe-briseurdefer" imageExt="png"
-            name="Briseur de Fer" tier="Classe 2"
-            description={`À force de manier le pic dans les galeries de Vanderroche, certains Mineurs finissent par développer une connaissance assez particulière de la résistance des matériaux. Les Briseurs de fer ont poussé cet art jusqu'à en faire une spécialité militaire, au grand désespoir des Forgerons chargés de réparer les dégâts qu'ils occasionnent.
-
-Leur force n'a d'égale que leur précision. Ils savent où frapper une armure pour en affaiblir les jointures, comment fissurer un bouclier et de quelle manière endommager une arme pourtant réputée indestructible. Chaque coup porté menace l'intégrité de l'équipement adverse, transformant progressivement le guerrier le mieux protégé en une cible bien vulnérable.
-
-Cette aptitude leur vaut une place de choix dans les rangs de Vanderroche, particulièrement lorsqu'il faut affronter des ennemis lourdement équipés. Peu leur importe la qualité des protections qui leur font face : tout métal possède ses faiblesses, et ils ont consacré leur existence à les découvrir.
-
-On raconte que certains adversaires préfèrent abandonner leurs armes plutôt que de les voir réduites en morceaux. Il faut dire qu'un Briseur de fer éprouve une satisfaction toute particulière à détruire en quelques instants un ouvrage qui aura demandé des mois de travail à son créateur.`}
-            pouvoirs={['Brise armure', 'Brise arme']}
-          />
-          <ClassCard
-            image="2classe-longuebarbe"
-            name="Longue Barbe" tier="Classe 2"
-            description={`Chez les Nains, la longueur d'une barbe n'est pas qu'une affaire d'apparence. Elle témoigne souvent des années passées à travailler, à combattre et à accumuler un savoir que les plus jeunes auraient tort de négliger. Les Longues barbes comptent parmi ces vétérans dont l'expérience est devenue une richesse aussi précieuse que les minerais extraits des profondeurs.
-
-Au fil de leurs aventures, ils ont appris à manier plusieurs armes, à suivre les traces des créatures les plus discrètes et à lutter contre des adversaires autrement plus imposants qu'eux. Leur polyvalence dépasse celle des combattants ordinaires, et rares sont les situations auxquelles ils ne peuvent opposer quelque connaissance acquise au cours de leur longue existence.
-
-Leur familiarité avec les secrets de la montagne leur a également permis de développer une résistance remarquable à la magie. Ils savent graver des runes sur leurs armes et leurs pièces d'armure, perpétuant un savoir ancien qui leur offre des protections et des avantages précieux au combat.
-
-Respectés pour leur expérience, les Longues barbes sont souvent consultés avant les expéditions les plus périlleuses. Leurs conseils ne sont pas toujours accueillis avec enthousiasme, particulièrement lorsqu'ils commencent par rappeler comment les choses se faisaient autrefois. Mais il est rare qu'un jeune Nain ayant ignoré leurs avertissements commette deux fois la même erreur.`}
-            pouvoirs={['Résistance magique', 'Runes de protection']}
-          />
-          <ClassCard
-            image="2classe-tueur"
-            name="Tueur" tier="Classe 2"
-            description={`Il arrive qu'un Soûlard, après avoir dilapidé sa fortune et compromis son honneur, décide qu'il est temps de donner un nouveau sens à son existence. Les Tueurs empruntent une voie périlleuse : celle qui consiste à affronter les créatures les plus redoutables du monde, dans l'espoir d'y trouver la gloire ou une fin digne de leur peuple.
-
-Loin des tavernes de Vanderroche, ils deviennent de redoutables chasseurs. Ils apprennent à reconnaître les traces de leurs proies, à se déplacer discrètement et à préparer des embuscades dont même les bêtes les plus rusées peinent à se tirer. Leur connaissance des territoires sauvages n'a d'égale que leur obstination à poursuivre un adversaire, aussi dangereux soit-il.
-
-La hache demeure leur arme de prédilection, et ils ont développé une technique particulière leur permettant de s'en servir autant pour se protéger que pour frapper.
-
-Les Tueurs sont accueillis avec un mélange d'admiration et d'inquiétude lorsqu'ils reviennent à Vanderroche. Leurs exploits alimentent les conversations, mais leurs anciennes blessures rappellent le prix de cette existence. Plusieurs ont déjà vaincu des monstres que des compagnies entières refusaient d'approcher. Pourtant, il semble toujours leur manquer quelque chose, puisqu'à peine revenus, ils cherchent déjà une proie plus terrible que la précédente.`}
-            pouvoirs={['Pistage', 'Parade à la hache']}
-          />
-          <ClassCard
-            image="2classe-poseurderunes"
-            name="Poseur de Runes" tier="Classe 2"
-            description={`Il existe à Vanderroche des armes dont la réputation ne tient pas uniquement à la qualité de leur acier. Certaines brûlent leurs ennemis, d'autres résistent aux sortilèges ou possèdent un tranchant qu'aucune pierre ne saurait émousser. Ces merveilles sont souvent l'œuvre des Poseurs de runes, des Forgerons qui ont consacré leur talent à l'étude d'un art aussi ancien que jalousement préservé.
-
-Leur métier exige une connaissance remarquable des métaux, mais également une patience et une précision peu communes. Une rune mal tracée peut perdre toute son efficacité, tandis qu'une inscription judicieusement placée transforme une simple lame en un ouvrage digne des plus grands guerriers.
-
-Les combattants recherchent leurs services avant les expéditions périlleuses, tandis que les collectionneurs et les nobles rivalisent pour acquérir leurs créations. Il n'est d'ailleurs pas rare qu'un Poseur de runes consacre davantage de temps à perfectionner une inscription qu'à forger l'objet destiné à la recevoir.
-
-Malgré leur renommée, ces artisans savent que les secrets de leur discipline dépassent largement les connaissances d'un seul Nain. Avares de leurs secrets, ils sauront immédiatement reconnaître un confrère, avec lequel ils pourront passer des lunes entières à perfectionner leur art, non sans une saine pointe de compétition.`}
-            pouvoirs={['Gravure de runes sur armes et armures']}
-          />
-        </ClassAccordion>
-
-        <ClassAccordion label="Classes 3">
-          <ClassCard
             image="3classe-canonnierdutonnerre" imageExt="png"
             name="Canonnier du Tonnerre" tier="Classe 3"
             description={`Les Nains ont toujours entretenu une certaine fierté à l'égard de leurs inventions, mais peu d'entre elles suscitent autant d'admiration que leurs célèbres canons. Le Canonnier du tonnerre représente l'aboutissement de générations d'expérimentations, dont plusieurs se sont malheureusement terminées par la disparition prématurée de leurs inventeurs.
@@ -419,17 +329,44 @@ Son habileté à manœuvrer ces machines de guerre lui a valu le respect des ing
 Les plus anciens artilleurs affirment qu'il suffit parfois d'un seul coup pour reconnaître la main d'un véritable maître. Quant aux ennemis qui ont eu l'occasion de vérifier cette affirmation, bien peu ont conservé des remparts suffisamment intacts pour en discuter.`}
             pouvoirs={['Artillerie lourde', 'Canon à acide']}
           />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du mineur">
           <ClassCard
-            image="3classe-nainguerrier" imageExt="png"
-            name="Nain Guerrier" tier="Classe 3"
-            description={`Les annales de Vanderroche regorgent de récits de batailles où quelques Nains tinrent tête à des armées entières. Parmi ces héros, le Nain guerrier occupe une place à part. Sa maîtrise des armes, sa force et son endurance ont atteint un degré tel que les plus grands combattants de Tyleene eux-mêmes hésitent à croiser le fer avec lui.
+            image="1classe-mineur"
+            name="Mineur" tier="Classe 1"
+            description={`Il n'existe guère de Nain qui ne soit fier des richesses de Vanderroche, mais les Mineurs aiment rappeler que ces trésors ne se sont pas extraits tout seuls. Armés de leurs pics et de leurs lanternes, ils passent de longues journées sous la montagne, à la recherche des filons qui alimenteront les fournaises et rempliront les coffres du royaume.
 
-Autrefois Briseur de fer, il a consacré sa vie à comprendre les faiblesses des armes et des armures. Il possède désormais un talent que bien peu peuvent expliquer : les coups qui devraient l'abattre se retournent contre leurs auteurs. Les adversaires les plus puissants découvrent ainsi, souvent à leurs dépens, que leur propre force peut devenir leur pire ennemie.
+Leur métier exige bien davantage que de solides bras. Un bon Mineur sait reconnaître la qualité d'un minerai, repérer les faiblesses d'une paroi et distinguer les galeries prometteuses de celles qui risquent de lui servir de tombeau. L'expérience est souvent son meilleur outil, et les conseils des anciens valent parfois davantage qu'une pleine bourse d'or.
 
-Certains récits lui attribuent également le pouvoir de faire surgir de formidables enclumes au-dessus de ses adversaires, comme si les forges de Vanderroche elles-mêmes venaient lui prêter main-forte. Les plus vieux guerriers jurent avoir vu des champions ennemis disparaître sous ces masses de métal, sans jamais comprendre d'où elles provenaient.
+Habitués à travailler dans l'obscurité, ils connaissent les dangers qui se cachent sous la pierre. Ils possèdent notamment l'étonnante capacité de faire exploser certaines gemmes, une technique aussi utile pour se défendre que redoutable entre des mains imprudentes.
 
-Son nom figure parmi les plus illustres défenseurs du peuple de Yuro. On lui confie les passages qu'aucune armée ne doit franchir et les combats dont dépend parfois la survie du royaume. Quant aux ennemis assez téméraires pour le défier, ils découvrent qu'il existe une différence considérable entre parvenir à frapper un Nain guerrier et réussir à le vaincre.`}
-            pouvoirs={['Réflexion des dégâts', 'Enclume céleste']}
+Sans eux, les Marteleurs n'auraient rien à transformer et les Forgerons rien à façonner. Les Mineurs ne manquent d'ailleurs jamais une occasion de le rappeler, particulièrement lorsqu'un artisan se vante un peu trop bruyamment de ses réalisations.`}
+            pouvoirs={['Explosion de gemme']}
+          />
+          <ClassCard
+            image="2classe-longuebarbe"
+            name="Longue Barbe" tier="Classe 2"
+            description={`Chez les Nains, la longueur d'une barbe n'est pas qu'une affaire d'apparence. Elle témoigne souvent des années passées à travailler, à combattre et à accumuler un savoir que les plus jeunes auraient tort de négliger. Les Longues barbes comptent parmi ces vétérans dont l'expérience est devenue une richesse aussi précieuse que les minerais extraits des profondeurs.
+
+Au fil de leurs aventures, ils ont appris à manier plusieurs armes, à suivre les traces des créatures les plus discrètes et à lutter contre des adversaires autrement plus imposants qu'eux. Leur polyvalence dépasse celle des combattants ordinaires, et rares sont les situations auxquelles ils ne peuvent opposer quelque connaissance acquise au cours de leur longue existence.
+
+Leur familiarité avec les secrets de la montagne leur a également permis de développer une résistance remarquable à la magie. Ils savent graver des runes sur leurs armes et leurs pièces d'armure, perpétuant un savoir ancien qui leur offre des protections et des avantages précieux au combat.
+
+Respectés pour leur expérience, les Longues barbes sont souvent consultés avant les expéditions les plus périlleuses. Leurs conseils ne sont pas toujours accueillis avec enthousiasme, particulièrement lorsqu'ils commencent par rappeler comment les choses se faisaient autrefois. Mais il est rare qu'un jeune Nain ayant ignoré leurs avertissements commette deux fois la même erreur.`}
+            pouvoirs={['Résistance magique', 'Runes de protection']}
+          />
+          <ClassCard
+            image="2classe-briseurdefer" imageExt="png"
+            name="Briseur de Fer" tier="Classe 2"
+            description={`À force de manier le pic dans les galeries de Vanderroche, certains Mineurs finissent par développer une connaissance assez particulière de la résistance des matériaux. Les Briseurs de fer ont poussé cet art jusqu'à en faire une spécialité militaire, au grand désespoir des Forgerons chargés de réparer les dégâts qu'ils occasionnent.
+
+Leur force n'a d'égale que leur précision. Ils savent où frapper une armure pour en affaiblir les jointures, comment fissurer un bouclier et de quelle manière endommager une arme pourtant réputée indestructible. Chaque coup porté menace l'intégrité de l'équipement adverse, transformant progressivement le guerrier le mieux protégé en une cible bien vulnérable.
+
+Cette aptitude leur vaut une place de choix dans les rangs de Vanderroche, particulièrement lorsqu'il faut affronter des ennemis lourdement équipés. Peu leur importe la qualité des protections qui leur font face : tout métal possède ses faiblesses, et ils ont consacré leur existence à les découvrir.
+
+On raconte que certains adversaires préfèrent abandonner leurs armes plutôt que de les voir réduites en morceaux. Il faut dire qu'un Briseur de fer éprouve une satisfaction toute particulière à détruire en quelques instants un ouvrage qui aura demandé des mois de travail à son créateur.`}
+            pouvoirs={['Brise armure', 'Brise arme']}
           />
           <ClassCard
             image="3classe-nainblanc"
@@ -456,6 +393,45 @@ Car si le Nain blanc enseigne que la patience peut venir à bout des plus grande
             pouvoirs={['Résistance feu', 'Globe de déflagration']}
           />
           <ClassCard
+            image="3classe-nainguerrier" imageExt="png"
+            name="Nain Guerrier" tier="Classe 3"
+            description={`Les annales de Vanderroche regorgent de récits de batailles où quelques Nains tinrent tête à des armées entières. Parmi ces héros, le Nain guerrier occupe une place à part. Sa maîtrise des armes, sa force et son endurance ont atteint un degré tel que les plus grands combattants de Tyleene eux-mêmes hésitent à croiser le fer avec lui.
+
+Autrefois Briseur de fer, il a consacré sa vie à comprendre les faiblesses des armes et des armures. Il possède désormais un talent que bien peu peuvent expliquer : les coups qui devraient l'abattre se retournent contre leurs auteurs. Les adversaires les plus puissants découvrent ainsi, souvent à leurs dépens, que leur propre force peut devenir leur pire ennemie.
+
+Certains récits lui attribuent également le pouvoir de faire surgir de formidables enclumes au-dessus de ses adversaires, comme si les forges de Vanderroche elles-mêmes venaient lui prêter main-forte. Les plus vieux guerriers jurent avoir vu des champions ennemis disparaître sous ces masses de métal, sans jamais comprendre d'où elles provenaient.
+
+Son nom figure parmi les plus illustres défenseurs du peuple de Yuro. On lui confie les passages qu'aucune armée ne doit franchir et les combats dont dépend parfois la survie du royaume. Quant aux ennemis assez téméraires pour le défier, ils découvrent qu'il existe une différence considérable entre parvenir à frapper un Nain guerrier et réussir à le vaincre.`}
+            pouvoirs={['Réflexion des dégâts', 'Enclume céleste']}
+          />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du soûlard">
+          <ClassCard
+            image="1classe-soulard"
+            name="Soûlard" tier="Classe 1"
+            description={`Les Soûlards comptent parmi les meilleurs brasseurs du royaume, capables de produire des cuvées dont la réputation dépasse largement les frontières de leur cité. Malheureusement, à force de goûter leurs propres créations, plusieurs ont fini par développer un attachement à leur métier qui dépasse quelque peu les limites du raisonnable.
+
+Leur talent demeure incontestable, notamment dans la préparation de bières aux étonnantes propriétés curatives. Mais les années d'excès ont parfois laissé des traces. Certains ont perdu leur fortune, d'autres leur réputation, et plusieurs errent désormais entre les tavernes et les routes, leur chope rarement vide et leur fierté quelque peu malmenée.
+
+Habitués aux bagarres, ils possèdent une manière bien particulière de combattre. Leurs mouvements imprévisibles leur permettent parfois d'esquiver instinctivement les coups, tandis que l'ivrognerie semble décupler leurs capacités martiales.
+
+Derrière leurs excès subsiste pourtant une volonté tenace de retrouver leur honneur. Certains recherchent les adversaires les plus redoutables et s'aventurent dans les contrées les plus dangereuses, espérant accomplir l'exploit qui rachètera leurs erreurs. Car un Soûlard peut perdre son or, sa maison et jusqu'à sa dernière chope, mais il lui reste toujours une réputation à reconquérir.`}
+            pouvoirs={['Esquive ivre', 'Bière curative']}
+          />
+          <ClassCard
+            image="2classe-tueur"
+            name="Tueur" tier="Classe 2"
+            description={`Il arrive qu'un Soûlard, après avoir dilapidé sa fortune et compromis son honneur, décide qu'il est temps de donner un nouveau sens à son existence. Les Tueurs empruntent une voie périlleuse : celle qui consiste à affronter les créatures les plus redoutables du monde, dans l'espoir d'y trouver la gloire ou une fin digne de leur peuple.
+
+Loin des tavernes de Vanderroche, ils deviennent de redoutables chasseurs. Ils apprennent à reconnaître les traces de leurs proies, à se déplacer discrètement et à préparer des embuscades dont même les bêtes les plus rusées peinent à se tirer. Leur connaissance des territoires sauvages n'a d'égale que leur obstination à poursuivre un adversaire, aussi dangereux soit-il.
+
+La hache demeure leur arme de prédilection, et ils ont développé une technique particulière leur permettant de s'en servir autant pour se protéger que pour frapper.
+
+Les Tueurs sont accueillis avec un mélange d'admiration et d'inquiétude lorsqu'ils reviennent à Vanderroche. Leurs exploits alimentent les conversations, mais leurs anciennes blessures rappellent le prix de cette existence. Plusieurs ont déjà vaincu des monstres que des compagnies entières refusaient d'approcher. Pourtant, il semble toujours leur manquer quelque chose, puisqu'à peine revenus, ils cherchent déjà une proie plus terrible que la précédente.`}
+            pouvoirs={['Pistage', 'Parade à la hache']}
+          />
+          <ClassCard
             image="3classe-sanguinaire"
             name="Sanguinaire" tier="Classe 3"
             description={`Certains Tueurs finissent par comprendre qu'aucun exploit ne suffira à effacer leurs anciennes fautes. Plutôt que de renoncer à leur quête, ils s'abandonnent entièrement à la violence. Ainsi naît le Sanguinaire, un guerrier dont la réputation inspire autant de crainte à ses ennemis que d'inquiétude à ses propres compagnons.
@@ -478,6 +454,33 @@ Les dépouilles de ses victimes lui permettent de confectionner des pièces d'ar
 
 Son peuple admire son courage, mais les anciens reconnaissent dans cette quête une folie qu'aucune victoire ne semble pouvoir apaiser. Le Champion tueur a depuis longtemps reconquis l'honneur qu'il croyait perdu, sans jamais parvenir à s'en convaincre. On raconte que certains ont fini par trouver la mort en affrontant des créatures que nul autre Nain n'aurait osé provoquer. Quant aux autres, ils poursuivent leurs exploits avec la même ardeur, persuadés qu'après tant de victoires, la prochaine sera enfin celle qui leur apportera satisfaction.`}
             pouvoirs={['Armure de trophées légendaires', 'Chasse aux créatures épiques']}
+          />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du forgeron">
+          <ClassCard
+            image="1classe-forgeron"
+            name="Forgeron" tier="Classe 1"
+            description={`À Vanderroche, les plus grands héros ne sont pas toujours ceux qui reviennent victorieux du champ de bataille. Certains passent leur existence devant une enclume, à façonner des ouvrages dont la renommée traversera les siècles. Les Forgerons comptent parmi les artisans les plus respectés du peuple nain.
+
+Héritiers d'un savoir transmis depuis des générations, ils transforment les métaux préparés par les Marteleurs en créations d'une qualité exceptionnelle. Mais le Forgeron ne se considère pas simplement comme un ouvrier habile. Il est un artiste, et ses œuvres portent autant la marque de son imagination que celle de son marteau.
+
+Sa connaissance des équipements est d'ailleurs si complète qu'il peut manier toutes les armes et revêtir toutes les armures, y compris les imposantes armures de plates que les autres jeunes guerriers nains ne sauraient encore porter.
+
+Les seigneurs de Vanderroche recherchent leurs services, les guerriers portent fièrement leurs créations et les apprentis rêvent un jour d'égaler leur talent. Il faut toutefois une certaine prudence lorsqu'on complimente un Forgeron sur son dernier ouvrage : il pourrait bien entreprendre d'en expliquer chaque détail, et il serait fort impoli de l'interrompre avant la fin.`}
+            pouvoirs={['Port de toutes armures']}
+          />
+          <ClassCard
+            image="2classe-poseurderunes"
+            name="Poseur de Runes" tier="Classe 2"
+            description={`Il existe à Vanderroche des armes dont la réputation ne tient pas uniquement à la qualité de leur acier. Certaines brûlent leurs ennemis, d'autres résistent aux sortilèges ou possèdent un tranchant qu'aucune pierre ne saurait émousser. Ces merveilles sont souvent l'œuvre des Poseurs de runes, des Forgerons qui ont consacré leur talent à l'étude d'un art aussi ancien que jalousement préservé.
+
+Leur métier exige une connaissance remarquable des métaux, mais également une patience et une précision peu communes. Une rune mal tracée peut perdre toute son efficacité, tandis qu'une inscription judicieusement placée transforme une simple lame en un ouvrage digne des plus grands guerriers.
+
+Les combattants recherchent leurs services avant les expéditions périlleuses, tandis que les collectionneurs et les nobles rivalisent pour acquérir leurs créations. Il n'est d'ailleurs pas rare qu'un Poseur de runes consacre davantage de temps à perfectionner une inscription qu'à forger l'objet destiné à la recevoir.
+
+Malgré leur renommée, ces artisans savent que les secrets de leur discipline dépassent largement les connaissances d'un seul Nain. Avares de leurs secrets, ils sauront immédiatement reconnaître un confrère, avec lequel ils pourront passer des lunes entières à perfectionner leur art, non sans une saine pointe de compétition.`}
+            pouvoirs={['Gravure de runes sur armes et armures']}
           />
           <ClassCard
             image="3classe-maitredesrunes"

@@ -258,7 +258,7 @@ export default function Page() {
 
       <div style={{ padding: '5%' }}>
 
-        <ClassAccordion label="Classes 1">
+        <ClassAccordion label="Parcours du squelette">
           <ClassCard
             image="1-squelette-3" imageExt="webp"
             name="Squelette" tier="Classe 1"
@@ -273,41 +273,6 @@ D'autres ressentent plutôt le manque laissé par leur ancienne enveloppe. Pour 
               'Parrying osseux',
             ]}
           />
-          <ClassCard
-            image="1-fantome-3" imageExt="webp"
-            name="Fantôme" tier="Classe 1"
-            description={`Les Fantômes sont des âmes dont la mort n'a pas entièrement interrompu l'existence. Certains conservent leurs souvenirs, leurs habitudes et jusqu'aux préoccupations qui furent les leurs de leur vivant. La véritable nature de leur condition ne leur apparaît pas toujours immédiatement et chacun peut mettre un temps différent à comprendre ce qu'il est devenu.
-
-Leur corps n'est désormais qu'une manifestation de l'âme. Les armes ordinaires les atteignent difficilement et ils peuvent, pendant quelques instants, disparaître entièrement du regard des vivants. Même lorsqu'ils souhaitent agir sur le monde matériel, ils doivent apprendre à le faire autrement, notamment en projetant l'ectoplasme dont leur forme est constituée.
-
-Avec le temps viennent toutefois les questions auxquelles ils ne peuvent éternellement échapper. Les incohérences s'accumulent, leurs nouveaux pouvoirs se révèlent et les souvenirs du passé prennent un autre sens.
-
-Tôt ou tard, chaque Fantôme doit comprendre la vérité sur son existence. Ce qu'il choisira d'en faire déterminera alors ce qu'il deviendra.`}
-            pouvoirs={[
-              'Immunité partielle aux masses',
-              "Invisibilité",
-              "Jet d'ectoplasme",
-            ]}
-          />
-          <ClassCard
-            image="1-noble-4" imageExt="JPG"
-            name="Noble" tier="Classe 1"
-            description={`Les Nobles de Brujamonte possèdent encore ce que presque tous les serviteurs de Shakoyolin ont perdu : un cœur qui bat.
-
-Nul ne les a arrachés à une tombe. Ils ont franchi volontairement les frontières de Brujamonte et accepté de vivre parmi les morts. Pouvoir, savoir interdit, fascination pour Shakoyolin ou rejet du monde qu'ils abandonnent : les raisons qui les conduisent jusque-là leur appartiennent. Il faut néanmoins une ambition peu commune pour chercher la faveur du dieu de la Mort avant même que son heure soit venue.
-
-Car Shakoyolin accueille volontiers ceux qui viennent à lui. Ses faveurs sont réelles, tout comme les pouvoirs qu'il peut accorder. Mais ceux qui s'engagent sur cette voie découvrent parfois trop tard qu'il est plus facile d'attirer son regard que de s'en détourner.
-
-À Brujamonte, certains Nobles finissent par lui abandonner jusqu'aux derniers vestiges de leur mortalité. D'autres préfèrent étudier les secrets de la mort et apprendre à commander aux êtres qui la peuplent.
-
-Tous sont pourtant entrés au royaume des morts encore vivants. C'est peut-être le plus grand privilège que Shakoyolin leur accorde. Ou la première chose qu'il leur prendra.`}
-            pouvoirs={[
-              'Animation de sans-tête, squelette ou zombie',
-            ]}
-          />
-        </ClassAccordion>
-
-        <ClassAccordion label="Classes 2">
           <ClassCard
             image="2-wight-3" imageExt="JPG"
             name="Wight" tier="Classe 2"
@@ -339,70 +304,6 @@ Chaque morceau de chair consommé semble les rapprocher de l'être qu'ils furent
             ]}
           />
           <ClassCard
-            image="2-spectre-3" imageExt="webp"
-            name="Spectre" tier="Classe 2"
-            description={`Les Spectres ont compris qu'ils étaient morts, mais cette révélation ne les a pas conduits vers la soumission. Elle a plutôt éveillé leur curiosité envers cette existence qui échappe désormais aux règles des vivants.
-
-Ils apprennent à maîtriser leur forme spectrale et découvrent qu'elle résiste non seulement aux armes, mais également à plusieurs forces élémentaires. Ils conservent la faculté de disparaître brièvement et de projeter leur ectoplasme, mais leur compréhension de leur condition leur ouvre une possibilité autrement plus troublante.
-
-Libérés d'un véritable corps, les Spectres peuvent pénétrer celui d'un vivant et en prendre possession. Pour quelques instants, ils retrouvent alors une enveloppe de chair, des sens et une présence dans le monde qu'ils avaient perdus avec la mort.
-
-Certains y voient une nouvelle forme d'existence. D'autres commencent plutôt à comprendre que l'absence de corps pourrait ne pas être une faiblesse, mais le premier pas vers des pouvoirs que les vivants ne pourront jamais posséder.`}
-            pouvoirs={[
-              'Touche spectrale',
-              'Adaptation spectrale',
-              'Invisibilité amélioré',
-            ]}
-          />
-          <ClassCard
-            image="2-revenant-3" imageExt="JPG"
-            name="Revenant" tier="Classe 2"
-            description={`Les Revenants ont cessé de chercher une explication à leur présence parmi les morts. Ils connaissent désormais la vérité et ont choisi de l'accepter. Dans cette seconde existence, Shakoyolin leur offre ce que la mort leur avait retiré : une raison de continuer.
-
-Ils deviennent ses yeux et ses messagers, des présences silencieuses capables de parcourir les terres des vivants sans jamais véritablement leur appartenir. Leur maîtrise du monde spectral leur permet de disparaître pendant de longues périodes, de suivre une proie sans être vus et de surgir là où nul ne les attendait.
-
-Cette proximité avec Shakoyolin transforme peu à peu leur rapport à la mort. Ils ne la craignent plus et ne la regrettent plus. Ils commencent plutôt à comprendre qu'ils peuvent en devenir les instruments.
-
-Dans les récits de Brujamonte, certains Revenants finissent ainsi par acquérir une réputation qui dépasse leur propre nom. Car lorsqu'une âme morte apprend à traquer les vivants sans jamais être vue, il ne lui reste qu'un pas à franchir pour devenir quelque chose que même les vivants racontent à voix basse.`}
-            pouvoirs={[
-              'Invisibilité amélioré',
-              "Arme de classe ignore l'armure",
-            ]}
-          />
-          <ClassCard
-            image="2-damne-3" imageExt="JPG"
-            name="Damné" tier="Classe 2"
-            description={`Les Damnés se sont avancés là où peu de vivants osent aller. Ils ne se contentent plus de servir Shakoyolin : ils lui abandonnent peu à peu leur âme, convaincus qu'au terme de cette offrande les attend l'un des plus grands présents que puisse convoiter un mortel : vaincre la mort elle-même.
-
-Déjà, les faveurs du dieu transforment leur existence. Ils peuvent arracher la force vitale d'un adversaire pour nourrir la leur et abandonner leur forme humaine pour emprunter celle d'autres créatures. Une lumière maudite émane désormais d'eux, signe que quelque chose de plus ancien et de plus sombre s'est installé derrière leur enveloppe mortelle.
-
-Mais chaque pouvoir reçu réclame davantage. Un souvenir, une parcelle d'humanité, un fragment d'âme : le chemin vers l'immortalité se paie morceau par morceau. Les Damnés avancent malgré tout, car au bout de cette voie se trouve la promesse de renaître Vampires, affranchis du temps et de la mort.
-
-Ils sont nombreux à entendre cet appel. Beaucoup se croient assez forts pour atteindre son terme. Brujamonte est remplie des vestiges de ceux qui se trompaient. Shakoyolin accepte volontiers les sacrifices. Il accorde beaucoup plus rarement la récompense.`}
-            pouvoirs={[
-              'Aura de lumière maudite',
-              'Drain de vie',
-              'Polymorph créatures niveau 1',
-            ]}
-          />
-          <ClassCard
-            image="2-necromancien-3" imageExt="JPG"
-            name="Nécromancien" tier="Classe 2"
-            description={`Les Nécromanciens ont fait de la mort un objet d'étude. Là où les autres mortels l'acceptent, la craignent ou la vénèrent, eux cherchent à la comprendre. Ils consacrent des années aux dépouilles, aux âmes et aux secrets de Shakoyolin, avec une obsession qui finit souvent par éclipser tout le reste.
-
-Leurs recherches les entraînent vers des connaissances que peu d'érudits accepteraient même de consigner. Ils apprennent à maudire les vivants, à façonner les os par la magie et à rappeler des créatures mineures d'entre les morts pour les soumettre à leur volonté. Chaque expérience réussie ouvre la porte à de nouvelles questions, et chaque réponse semble les entraîner un peu plus profondément dans leur art.
-
-À Brujamonte, cette obsession est rarement condamnée. Shakoyolin semble même regarder avec intérêt ceux qui consacrent leur existence à percer les mécanismes de son domaine. Certains Nécromanciens finissent ainsi par connaître la mort avec une intimité que même les laquais de Shakoyolin ne possèdent pas.
-
-Mais leurs recherches les conduisent inévitablement vers une dernière question. Après avoir appris à rappeler les morts, à manipuler leurs restes et à contraindre leurs âmes, pourquoi devraient-ils accepter qu'un jour leur propre existence prenne fin?`}
-            pouvoirs={[
-              'Sorts de nécromancie de base',
-            ]}
-          />
-        </ClassAccordion>
-
-        <ClassAccordion label="Classes 3">
-          <ClassCard
             image="3-seigneur-3" imageExt="JPG"
             name="Seigneur des Ténèbres" tier="Classe 3"
             description={`Le Seigneur des ténèbres compte parmi les plus terribles serviteurs de Shakoyolin. Général suprême des légions de Brujamonte, il ne commande plus quelques rangs de morts : des armées entières avancent sous ses ordres. Drapé d'une armure d'ébène et monté sur son destrier, son apparition suffit parfois à annoncer la chute d'une cité.
@@ -433,21 +334,6 @@ On raconte ainsi qu'affronter une Lame de sang rapidement est dangereux, mais qu
             ]}
           />
           <ClassCard
-            image="3-cauchemard-3" imageExt="JPG"
-            name="Cauchemar" tier="Classe 3"
-            description={`Le Cauchemar est ce qu'il reste d'un Nécrophage dont la quête pour retrouver son corps a échoué. Sa métamorphose a déformé sa chair et brisé les derniers fragments de l'être qu'il cherchait à redevenir. Tourmenté par son échec, il ne conserve qu'un lien fragile avec la réalité, dominé par une rage que rien ne semble pouvoir apaiser.
-
-Cette fureur en fait une véritable machine à tuer. Il se jette sur ses victimes avec une violence presque incontrôlable et conserve les instincts de charognard acquis au cours de son existence. Mais c'est dans la noirceur qu'il révèle sa véritable puissance. Lorsque la nuit tombe ou que la lumière disparaît, sa force, sa résistance et ses sens s'accroissent, comme si les ténèbres elles-mêmes nourrissaient ce qu'il est devenu.
-
-Le Cauchemar porte surtout son nom pour la terreur qu'il inspire. Lorsqu'il choisit une victime, il peut s'attacher à elle et la poursuivre bien au-delà d'un simple affrontement. Sa présence la hante dans le monde physique comme au-delà de celui-ci, faisant de la fuite un refuge parfois bien illusoire.
-
-Rares sont ceux qui croisent un Cauchemar et vivent assez longtemps pour raconter leur rencontre. Lorsque le soleil s'est déjà couché, ils sont plus rares encore.`}
-            pouvoirs={[
-              'Aura terreur avancée',
-              'Bonus nocturne',
-            ]}
-          />
-          <ClassCard
             image="3-momie-3" imageExt="png"
             name="Momie" tier="Classe 3"
             description={`La Momie est l'une des rares Nécrophages à avoir mené sa quête jusqu'à son terme. La chair a de nouveau recouvert ses os et son corps a repris les traits qu'il possédait autrefois. Seuls son teint cadavérique et quelques marques laissées par la mort rappellent encore ce qu'elle est réellement.
@@ -463,34 +349,66 @@ Shakoyolin lui a également laissé un dernier présent. Sa chair se reconstitue
             ]}
           />
           <ClassCard
-            image="3-faucheuse-3" imageExt="JPG"
-            name="Faucheuse" tier="Classe 3"
-            description={`Nul ne sait véritablement à quel moment un Spectre devient une Faucheuse. Certains prétendent que Shakoyolin choisit lui-même une âme et lui abandonne une parcelle de son essence. D'autres murmurent quelque chose de plus inquiétant encore : lorsque la Faucheuse apparaît, ce serait le dieu lui-même qui contemplerait le monde à travers elle.
+            image="3-cauchemard-3" imageExt="JPG"
+            name="Cauchemar" tier="Classe 3"
+            description={`Le Cauchemar est ce qu'il reste d'un Nécrophage dont la quête pour retrouver son corps a échoué. Sa métamorphose a déformé sa chair et brisé les derniers fragments de l'être qu'il cherchait à redevenir. Tourmenté par son échec, il ne conserve qu'un lien fragile avec la réalité, dominé par une rage que rien ne semble pouvoir apaiser.
 
-Elle ne hante plus les vivants. Elle vient les chercher.
+Cette fureur en fait une véritable machine à tuer. Il se jette sur ses victimes avec une violence presque incontrôlable et conserve les instincts de charognard acquis au cours de son existence. Mais c'est dans la noirceur qu'il révèle sa véritable puissance. Lorsque la nuit tombe ou que la lumière disparaît, sa force, sa résistance et ses sens s'accroissent, comme si les ténèbres elles-mêmes nourrissaient ce qu'il est devenu.
 
-Devant elle, rois et mendiants redeviennent semblables. Les armes offrent peu de réconfort et les murs encore moins. La Faucheuse traverse le monde comme un présage, et sa venue suffit parfois à faire comprendre qu'une existence touche à sa fin.
+Le Cauchemar porte surtout son nom pour la terreur qu'il inspire. Lorsqu'il choisit une victime, il peut s'attacher à elle et la poursuivre bien au-delà d'un simple affrontement. Sa présence la hante dans le monde physique comme au-delà de celui-ci, faisant de la fuite un refuge parfois bien illusoire.
 
-Car elle peut prononcer sur un être la Malédiction de la Mort. Dès cet instant, quelque chose change. Le condamné peut fuir, combattre, prier ou chercher refuge aux confins du monde : la mort a désormais son nom et finit inexorablement par le retrouver.
-
-Peu prétendent avoir contemplé une Faucheuse et survécu à sa venue. Ceux qui l'ont fait racontent tous la même chose : pendant un instant, ils n'ont pas eu l'impression de se tenir devant un serviteur de Shakoyolin, plutôt que le dieu de la Mort lui-même était apparu.`}
+Rares sont ceux qui croisent un Cauchemar et vivent assez longtemps pour raconter leur rencontre. Lorsque le soleil s'est déjà couché, ils sont plus rares encore.`}
             pouvoirs={[
-              "Récolte d'âmes",
-              'Malédiction de la faucheuse',
+              'Aura terreur avancée',
+              'Bonus nocturne',
+            ]}
+          />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du fantôme">
+          <ClassCard
+            image="1-fantome-3" imageExt="webp"
+            name="Fantôme" tier="Classe 1"
+            description={`Les Fantômes sont des âmes dont la mort n'a pas entièrement interrompu l'existence. Certains conservent leurs souvenirs, leurs habitudes et jusqu'aux préoccupations qui furent les leurs de leur vivant. La véritable nature de leur condition ne leur apparaît pas toujours immédiatement et chacun peut mettre un temps différent à comprendre ce qu'il est devenu.
+
+Leur corps n'est désormais qu'une manifestation de l'âme. Les armes ordinaires les atteignent difficilement et ils peuvent, pendant quelques instants, disparaître entièrement du regard des vivants. Même lorsqu'ils souhaitent agir sur le monde matériel, ils doivent apprendre à le faire autrement, notamment en projetant l'ectoplasme dont leur forme est constituée.
+
+Avec le temps viennent toutefois les questions auxquelles ils ne peuvent éternellement échapper. Les incohérences s'accumulent, leurs nouveaux pouvoirs se révèlent et les souvenirs du passé prennent un autre sens.
+
+Tôt ou tard, chaque Fantôme doit comprendre la vérité sur son existence. Ce qu'il choisira d'en faire déterminera alors ce qu'il deviendra.`}
+            pouvoirs={[
+              'Immunité partielle aux masses',
+              "Invisibilité",
+              "Jet d'ectoplasme",
             ]}
           />
           <ClassCard
-            image="3-banshee-3" imageExt="webp"
-            name="Banshee" tier="Classe 3"
-            description={`La Banshee est une âme que la mort a fini par briser. Les souvenirs de son existence, la conscience de ce qu'elle est devenue et les tourments accumulés depuis son trépas se confondent désormais dans une rage qu'elle ne parvient plus à contenir.
+            image="2-revenant-3" imageExt="JPG"
+            name="Revenant" tier="Classe 2"
+            description={`Les Revenants ont cessé de chercher une explication à leur présence parmi les morts. Ils connaissent désormais la vérité et ont choisi de l'accepter. Dans cette seconde existence, Shakoyolin leur offre ce que la mort leur avait retiré : une raison de continuer.
 
-Sa souffrance nourrit une haine qui déborde sur tout ce qui l'entoure. Certains disent qu'elle jalouse les vivants, d'autres qu'elle maudit Shakoyolin pour l'existence qu'il lui a imposée. Peut-être ne sait-elle plus elle-même ce qu'elle hait. Il suffit parfois qu'une présence lui rappelle ce qu'elle a perdu pour réveiller toute sa fureur.
+Ils deviennent ses yeux et ses messagers, des présences silencieuses capables de parcourir les terres des vivants sans jamais véritablement leur appartenir. Leur maîtrise du monde spectral leur permet de disparaître pendant de longues périodes, de suivre une proie sans être vus et de surgir là où nul ne les attendait.
 
-C'est alors que résonne son cri. Il ne s'agit pas simplement d'un hurlement, mais de l'expression de siècles de colère et de désespoir. Ceux qui l'entendent peuvent se retrouver paralysés tandis que leur force vitale les abandonne, incapables de faire autre chose que subir une parcelle de son tourment.
+Cette proximité avec Shakoyolin transforme peu à peu leur rapport à la mort. Ils ne la craignent plus et ne la regrettent plus. Ils commencent plutôt à comprendre qu'ils peuvent en devenir les instruments.
 
-On raconte que le cri d'une Banshee porte loin dans la nuit. Les plus sages savent qu'il ne faut pas chercher à savoir ce qui l'a provoqué. Car lorsqu'elle hurle, la Banshee ne demande plus à être entendue. Elle veut que le monde souffre avec elle.`}
+Dans les récits de Brujamonte, certains Revenants finissent ainsi par acquérir une réputation qui dépasse leur propre nom. Car lorsqu'une âme morte apprend à traquer les vivants sans jamais être vue, il ne lui reste qu'un pas à franchir pour devenir quelque chose que même les vivants racontent à voix basse.`}
             pouvoirs={[
-              'Cri de la banshee',
+              'Invisibilité amélioré',
+              "Arme de classe ignore l'armure",
+            ]}
+          />
+          <ClassCard
+            image="2-spectre-3" imageExt="webp"
+            name="Spectre" tier="Classe 2"
+            description={`Les Spectres ont compris qu'ils étaient morts, mais cette révélation ne les a pas conduits vers la soumission. Elle a plutôt éveillé leur curiosité envers cette existence qui échappe désormais aux règles des vivants.
+
+Ils apprennent à maîtriser leur forme spectrale et découvrent qu'elle résiste non seulement aux armes, mais également à plusieurs forces élémentaires. Ils conservent la faculté de disparaître brièvement et de projeter leur ectoplasme, mais leur compréhension de leur condition leur ouvre une possibilité autrement plus troublante.
+
+Libérés d'un véritable corps, les Spectres peuvent pénétrer celui d'un vivant et en prendre possession. Pour quelques instants, ils retrouvent alors une enveloppe de chair, des sens et une présence dans le monde qu'ils avaient perdus avec la mort.
+
+Certains y voient une nouvelle forme d'existence. D'autres commencent plutôt à comprendre que l'absence de corps pourrait ne pas être une faiblesse, mais le premier pas vers des pouvoirs que les vivants ne pourront jamais posséder.`}
+            pouvoirs={[
+              'Touche spectrale',
               'Adaptation spectrale',
               'Invisibilité amélioré',
             ]}
@@ -512,19 +430,85 @@ On raconte que certains ont réussi à vaincre un Chasseur invisible. À Brujamo
             ]}
           />
           <ClassCard
-            image="3-vampire-3" imageExt="JPG"
-            name="Vampire" tier="Classe 3"
-            description={`Le Vampire est l'un des rares mortels à avoir traversé les épreuves de Shakoyolin et reçu la récompense promise aux Damnés. Son cœur ne bat plus, son âme ne lui appartient peut-être plus entièrement, mais la mort qui attend tous les vivants a perdu sur lui une grande part de son emprise.
+            image="3-banshee-3" imageExt="webp"
+            name="Banshee" tier="Classe 3"
+            description={`La Banshee est une âme que la mort a fini par briser. Les souvenirs de son existence, la conscience de ce qu'elle est devenue et les tourments accumulés depuis son trépas se confondent désormais dans une rage qu'elle ne parvient plus à contenir.
 
-Ce qui subsiste de son ancienne enveloppe cache une force monstrueuse. Le sang et l'énergie vitale de ses victimes peuvent réparer ses blessures et nourrir une puissance que peu de créatures peuvent égaler. Sa maîtrise de la métamorphose lui permet d'adopter des formes toujours plus redoutables et même les bêtes peuvent devenir ses yeux, parcourant les terres pour observer ceux sur lesquels il a porté son attention.
+Sa souffrance nourrit une haine qui déborde sur tout ce qui l'entoure. Certains disent qu'elle jalouse les vivants, d'autres qu'elle maudit Shakoyolin pour l'existence qu'il lui a imposée. Peut-être ne sait-elle plus elle-même ce qu'elle hait. Il suffit parfois qu'une présence lui rappelle ce qu'elle a perdu pour réveiller toute sa fureur.
 
-Une telle existence possède pourtant ses propres malédictions. Le feu demeure un ennemi redoutable et certaines substances, dont l'ail, provoquent chez lui une répulsion inexplicable. D'autres faiblesses entourent les Vampires de récits parfois contradictoires, au point qu'il devient difficile de distinguer les véritables protections des superstitions inventées par des vivants terrifiés.
+C'est alors que résonne son cri. Il ne s'agit pas simplement d'un hurlement, mais de l'expression de siècles de colère et de désespoir. Ceux qui l'entendent peuvent se retrouver paralysés tandis que leur force vitale les abandonne, incapables de faire autre chose que subir une parcelle de son tourment.
 
-Peu de Damnés survivent assez longtemps pour recevoir ce titre. Lorsqu'un Vampire apparaît, on ne voit donc pas seulement un prédateur immortel. On voit l'un des rares êtres auxquels Shakoyolin a tenu sa promesse. Et peut-être la preuve la plus inquiétante qu'il valait mieux ne jamais la recevoir.`}
+On raconte que le cri d'une Banshee porte loin dans la nuit. Les plus sages savent qu'il ne faut pas chercher à savoir ce qui l'a provoqué. Car lorsqu'elle hurle, la Banshee ne demande plus à être entendue. Elle veut que le monde souffre avec elle.`}
             pouvoirs={[
-              'Drain de vie avancé',
-              'Polymorph créatures avancées',
-              'Animal espion',
+              'Cri de la banshee',
+              'Adaptation spectrale',
+              'Invisibilité amélioré',
+            ]}
+          />
+          <ClassCard
+            image="3-faucheuse-3" imageExt="JPG"
+            name="Faucheuse" tier="Classe 3"
+            description={`Nul ne sait véritablement à quel moment un Spectre devient une Faucheuse. Certains prétendent que Shakoyolin choisit lui-même une âme et lui abandonne une parcelle de son essence. D'autres murmurent quelque chose de plus inquiétant encore : lorsque la Faucheuse apparaît, ce serait le dieu lui-même qui contemplerait le monde à travers elle.
+
+Elle ne hante plus les vivants. Elle vient les chercher.
+
+Devant elle, rois et mendiants redeviennent semblables. Les armes offrent peu de réconfort et les murs encore moins. La Faucheuse traverse le monde comme un présage, et sa venue suffit parfois à faire comprendre qu'une existence touche à sa fin.
+
+Car elle peut prononcer sur un être la Malédiction de la Mort. Dès cet instant, quelque chose change. Le condamné peut fuir, combattre, prier ou chercher refuge aux confins du monde : la mort a désormais son nom et finit inexorablement par le retrouver.
+
+Peu prétendent avoir contemplé une Faucheuse et survécu à sa venue. Ceux qui l'ont fait racontent tous la même chose : pendant un instant, ils n'ont pas eu l'impression de se tenir devant un serviteur de Shakoyolin, plutôt que le dieu de la Mort lui-même était apparu.`}
+            pouvoirs={[
+              "Récolte d'âmes",
+              'Malédiction de la faucheuse',
+            ]}
+          />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du noble">
+          <ClassCard
+            image="1-noble-4" imageExt="JPG"
+            name="Noble" tier="Classe 1"
+            description={`Les Nobles de Brujamonte possèdent encore ce que presque tous les serviteurs de Shakoyolin ont perdu : un cœur qui bat.
+
+Nul ne les a arrachés à une tombe. Ils ont franchi volontairement les frontières de Brujamonte et accepté de vivre parmi les morts. Pouvoir, savoir interdit, fascination pour Shakoyolin ou rejet du monde qu'ils abandonnent : les raisons qui les conduisent jusque-là leur appartiennent. Il faut néanmoins une ambition peu commune pour chercher la faveur du dieu de la Mort avant même que son heure soit venue.
+
+Car Shakoyolin accueille volontiers ceux qui viennent à lui. Ses faveurs sont réelles, tout comme les pouvoirs qu'il peut accorder. Mais ceux qui s'engagent sur cette voie découvrent parfois trop tard qu'il est plus facile d'attirer son regard que de s'en détourner.
+
+À Brujamonte, certains Nobles finissent par lui abandonner jusqu'aux derniers vestiges de leur mortalité. D'autres préfèrent étudier les secrets de la mort et apprendre à commander aux êtres qui la peuplent.
+
+Tous sont pourtant entrés au royaume des morts encore vivants. C'est peut-être le plus grand privilège que Shakoyolin leur accorde. Ou la première chose qu'il leur prendra.`}
+            pouvoirs={[
+              'Animation de sans-tête, squelette ou zombie',
+            ]}
+          />
+          <ClassCard
+            image="2-necromancien-3" imageExt="JPG"
+            name="Nécromancien" tier="Classe 2"
+            description={`Les Nécromanciens ont fait de la mort un objet d'étude. Là où les autres mortels l'acceptent, la craignent ou la vénèrent, eux cherchent à la comprendre. Ils consacrent des années aux dépouilles, aux âmes et aux secrets de Shakoyolin, avec une obsession qui finit souvent par éclipser tout le reste.
+
+Leurs recherches les entraînent vers des connaissances que peu d'érudits accepteraient même de consigner. Ils apprennent à maudire les vivants, à façonner les os par la magie et à rappeler des créatures mineures d'entre les morts pour les soumettre à leur volonté. Chaque expérience réussie ouvre la porte à de nouvelles questions, et chaque réponse semble les entraîner un peu plus profondément dans leur art.
+
+À Brujamonte, cette obsession est rarement condamnée. Shakoyolin semble même regarder avec intérêt ceux qui consacrent leur existence à percer les mécanismes de son domaine. Certains Nécromanciens finissent ainsi par connaître la mort avec une intimité que même les laquais de Shakoyolin ne possèdent pas.
+
+Mais leurs recherches les conduisent inévitablement vers une dernière question. Après avoir appris à rappeler les morts, à manipuler leurs restes et à contraindre leurs âmes, pourquoi devraient-ils accepter qu'un jour leur propre existence prenne fin?`}
+            pouvoirs={[
+              'Sorts de nécromancie de base',
+            ]}
+          />
+          <ClassCard
+            image="2-damne-3" imageExt="JPG"
+            name="Damné" tier="Classe 2"
+            description={`Les Damnés se sont avancés là où peu de vivants osent aller. Ils ne se contentent plus de servir Shakoyolin : ils lui abandonnent peu à peu leur âme, convaincus qu'au terme de cette offrande les attend l'un des plus grands présents que puisse convoiter un mortel : vaincre la mort elle-même.
+
+Déjà, les faveurs du dieu transforment leur existence. Ils peuvent arracher la force vitale d'un adversaire pour nourrir la leur et abandonner leur forme humaine pour emprunter celle d'autres créatures. Une lumière maudite émane désormais d'eux, signe que quelque chose de plus ancien et de plus sombre s'est installé derrière leur enveloppe mortelle.
+
+Mais chaque pouvoir reçu réclame davantage. Un souvenir, une parcelle d'humanité, un fragment d'âme : le chemin vers l'immortalité se paie morceau par morceau. Les Damnés avancent malgré tout, car au bout de cette voie se trouve la promesse de renaître Vampires, affranchis du temps et de la mort.
+
+Ils sont nombreux à entendre cet appel. Beaucoup se croient assez forts pour atteindre son terme. Brujamonte est remplie des vestiges de ceux qui se trompaient. Shakoyolin accepte volontiers les sacrifices. Il accorde beaucoup plus rarement la récompense.`}
+            pouvoirs={[
+              'Aura de lumière maudite',
+              'Drain de vie',
+              'Polymorph créatures niveau 1',
             ]}
           />
           <ClassCard
@@ -541,6 +525,22 @@ Même parmi les plus grands serviteurs de Brujamonte, la Liche occupe une place 
 Car contempler une Liche, c'est entrevoir ce qu'un mortel peut devenir lorsqu'il étudie assez longtemps l'œuvre de Shakoyolin pour commencer à lui ressembler.`}
             pouvoirs={[
               'Sorts de nécromancie avancés',
+            ]}
+          />
+          <ClassCard
+            image="3-vampire-3" imageExt="JPG"
+            name="Vampire" tier="Classe 3"
+            description={`Le Vampire est l'un des rares mortels à avoir traversé les épreuves de Shakoyolin et reçu la récompense promise aux Damnés. Son cœur ne bat plus, son âme ne lui appartient peut-être plus entièrement, mais la mort qui attend tous les vivants a perdu sur lui une grande part de son emprise.
+
+Ce qui subsiste de son ancienne enveloppe cache une force monstrueuse. Le sang et l'énergie vitale de ses victimes peuvent réparer ses blessures et nourrir une puissance que peu de créatures peuvent égaler. Sa maîtrise de la métamorphose lui permet d'adopter des formes toujours plus redoutables et même les bêtes peuvent devenir ses yeux, parcourant les terres pour observer ceux sur lesquels il a porté son attention.
+
+Une telle existence possède pourtant ses propres malédictions. Le feu demeure un ennemi redoutable et certaines substances, dont l'ail, provoquent chez lui une répulsion inexplicable. D'autres faiblesses entourent les Vampires de récits parfois contradictoires, au point qu'il devient difficile de distinguer les véritables protections des superstitions inventées par des vivants terrifiés.
+
+Peu de Damnés survivent assez longtemps pour recevoir ce titre. Lorsqu'un Vampire apparaît, on ne voit donc pas seulement un prédateur immortel. On voit l'un des rares êtres auxquels Shakoyolin a tenu sa promesse. Et peut-être la preuve la plus inquiétante qu'il valait mieux ne jamais la recevoir.`}
+            pouvoirs={[
+              'Drain de vie avancé',
+              'Polymorph créatures avancées',
+              'Animal espion',
             ]}
           />
         </ClassAccordion>

@@ -216,7 +216,7 @@ export default function Page() {
 
       <div style={{ padding: '5%' }}>
 
-        <ClassAccordion label="Classes 1">
+        <ClassAccordion label="Parcours du moine">
           <ClassCard
             image="1classe-moine" imageExt="webp"
             name="Moine" tier="Classe 1"
@@ -227,43 +227,6 @@ Leur foi s'exprime avant tout par leurs gestes. Ils offrent soins et assistance 
 Bien qu'ils ne soient pas des combattants de vocation, les moines ne sont pas pour autant sans défense. Leur maîtrise de certains pouvoirs accordés par Caria leur permet de protéger leurs compagnons, de soulager leurs blessures et de faire face aux forces qui menacent les fidèles. Cette proximité avec le divin leur vaut généralement le respect de la population, qui voit en eux des intermédiaires entre les préoccupations du quotidien et les préceptes de la déesse.`}
             pouvoirs={['Soins de Caria', 'Protection divine']}
           />
-          <ClassCard
-            image="1classe-soldat"
-            name="Soldat" tier="Classe 1"
-            description={`Les soldats constituent le cœur des forces armées et forment souvent le premier rempart face aux menaces qui pèsent sur leur peuple. Ils apprennent à manier les armes, à tenir une position et à combattre aux côtés de leurs semblables. Leur formation repose moins sur la recherche de prouesses individuelles que sur la capacité à demeurer efficace lorsque le combat s'éternise.
-
-Tous ne rejoignent pas les rangs pour les mêmes raisons. Certains cherchent à servir leur cité, d'autres y voient une façon de gagner leur vie ou de se forger une réputation. Les soldats viennent ainsi de milieux variés et portent chacun leur propre histoire.
-
-La vie militaire demeure toutefois exigeante. La discipline, l'entraînement et l'obéissance occupent une place importante dans leur quotidien. Avec le temps, ils apprennent à compter sur leurs compagnons autant que sur leurs propres aptitudes. Ceux qui poursuivent cette voie découvrent qu'un soldat ne se définit pas seulement par les batailles qu'il remporte, mais aussi par celles qu'il accepte de livrer pour les autres.`}
-            pouvoirs={['Discipline militaire']}
-          />
-          <ClassCard
-            image="1classe-mage"
-            name="Mage" tier="Classe 1"
-            description={`Les mages sont ceux qui ont entrepris l'étude des forces arcaniques et appris à les plier à leur volonté. Là où la magie demeure mystérieuse ou inquiétante pour une partie de la population, ils cherchent à en comprendre les principes afin d'en faire un outil qu'ils peuvent maîtriser.
-
-Leur apprentissage exige autant d'études que de pratique. Ils apprennent à reconnaître les manifestations de la magie, à canaliser son énergie et à produire leurs premiers sortilèges sans perdre le contrôle des forces qu'ils manipulent. Les erreurs peuvent être coûteuses et rappellent à chacun que les arcanes ne se laissent pas dompter sans effort.
-
-À mesure que leurs connaissances progressent, les mages découvrent l'étendue des possibilités qui s'offrent à eux. Certains sont attirés par la puissance qu'ils peuvent en tirer, tandis que d'autres cherchent avant tout à approfondir leur compréhension des arcanes.
-
-Cette recherche finit souvent par orienter leur apprentissage. Car si tous partagent les mêmes fondements, rares sont les mages capables d'explorer toutes les facettes de la magie avec une égale maîtrise.`}
-            pouvoirs={['Sorts magiques impériaux de base']}
-          />
-          <ClassCard
-            image="1classe-troubadour"
-            name="Troubadour" tier="Classe 1"
-            description={`Les troubadours ont appris à tirer profit des talents qui les distinguent du commun des mortels. Certains manient les mots avec assez d'adresse pour captiver une assemblée, tandis que d'autres préfèrent la musique, le chant ou les arts de la scène. Quelques-uns exercent des talents plus discrets, où l'agilité des doigts importe davantage que celle de la langue.
-
-Ils parcourent souvent les routes, les places publiques et les établissements où se rassemblent voyageurs et habitants. Leur art peut leur offrir le gîte et le couvert, leur ouvrir certaines portes ou simplement détourner l'attention au moment opportun. Avec le temps, ils apprennent surtout à reconnaître les occasions où leurs aptitudes peuvent leur être utiles.
-
-Cette vie les place au contact de gens de toutes provenances. Les troubadours peuvent ainsi devenir porteurs de nouvelles, conteurs, artistes, négociateurs ou filous selon les circonstances et les choix de chacun.
-
-Tous partagent néanmoins une même réalité : leur talent constitue leur principal outil. Qu'ils choisissent d'en vivre honnêtement ou d'en faire un instrument de tromperie leur appartient entièrement.`}
-            pouvoirs={['Chant de courage', 'Inspiration alliée']}
-          />
-        </ClassAccordion>
-
-        <ClassAccordion label="Classes 2">
           <ClassCard
             image="2classe-pretre"
             name="Prêtre" tier="Classe 2"
@@ -288,81 +251,6 @@ Cette conception de la foi les mène souvent loin des temples, là où les préc
 Respectés pour leur dévotion autant que redoutés pour leurs méthodes, les flagellants rappellent que servir Caria peut parfois exiger de verser son propre sang avant celui de l'ennemi.`}
             pouvoirs={['Ferveur sacrée', 'Coups amplifiés par le sacrifice']}
           />
-          <ClassCard
-            image="2classe-barbare"
-            name="Barbare" tier="Classe 2"
-            description={`Les barbares ont appris à combattre loin des méthodes qui régissent les armées et les ordres militaires. Là où d'autres comptent sur les formations et les commandements, ils puisent dans leur force, leur endurance et leur instinct. Pour eux, le champ de bataille est une épreuve où survivre et terrasser son adversaire constituent les seules règles qui importent vraiment.
-
-Cette voie leur vaut une réputation qui oscille entre méfiance et admiration. Pourtant, tous ne viennent pas des terres sauvages et ne méprisent pas la civilisation. Ils ont simplement appris que certaines batailles ne se remportent ni par l'ordre ni par la discipline.
-
-À force d'affrontements, les barbares découvrent en eux des ressources que peu de combattants peuvent atteindre. Certains parviennent même à abandonner momentanément leur enveloppe humaine pour adopter celle de l'ours, faisant de la force de la bête une extension de la leur.
-
-Souvent employés comme troupes de choc, ils sont de ceux que l'on envoie pour briser une ligne ou tenir lorsque d'autres reculeraient. Qu'ils viennent des terres sauvages ou des cités, rares sont ceux qui souhaitent se trouver devant eux lorsqu'ils cessent de retenir la bête qui sommeille en eux.`}
-            pouvoirs={['Rage barbare', 'Forme de l\'ours']}
-          />
-          <ClassCard
-            image="2classe-chevalier"
-            name="Chevalier" tier="Classe 2"
-            description={`Les chevaliers représentent l'aboutissement de la formation militaire de nombreux soldats. Là où certains font du combat leur métier, ils choisissent d'en faire un devoir. Porter ce titre signifie désormais représenter un ordre, une cause ou une autorité jusque sur les champs de bataille.
-
-Leur formation en fait des combattants accomplis, capables de se battre à pied comme à cheval. Protégés par de lourdes armures, ils peuvent encaisser des coups qui auraient raison de soldats moins préparés. Ils savent également concentrer leurs efforts sur leur défense et réduire, pendant un temps, la violence des attaques qui les atteignent.
-
-Cette résistance leur permet de tenir lorsque les rangs commencent à céder. Ils protègent leurs compagnons, rallient ceux qui hésitent et se portent là où leur présence peut changer le cours d'un affrontement. Lorsque le danger approche, on s'attend à ce qu'ils soient parmi les premiers à avancer et les derniers à reculer.
-
-Le titre ne dicte toutefois ni leur cause ni leurs convictions. Chaque chevalier doit choisir ce qu'il entend défendre et jusqu'où il est prêt à aller pour le faire. Car avec le temps, ce ne sont plus leurs armes qui déterminent ce qu'ils deviendront, mais les combats qu'ils choisiront de mener.`}
-            pouvoirs={['Combat monté', 'Réduction des dégâts reçus']}
-          />
-          <ClassCard
-            image="2classe-magedambre"
-            name="Mage d'Ambre" tier="Classe 2"
-            description={`Les mages d'ambre ont choisi d'explorer la magie pour la puissance qu'elle peut leur offrir. Ils concentrent leurs recherches sur les forces capables d'altérer, de détruire et de vaincre, cherchant sans cesse à repousser les limites de ce qu'ils peuvent accomplir par les arcanes.
-
-Cette recherche ne repose pas uniquement sur la force de leurs sortilèges. Les mages d'ambre étudient la manière dont l'énergie magique peut être concentrée et employée avec efficacité. Leur maîtrise de l'acide en est l'une des manifestations les plus reconnaissables, leur permettant de ronger aussi bien la chair que les protections de leurs adversaires.
-
-Cette orientation leur vaut une réputation de redoutables praticiens lorsque la magie doit servir au combat. Pour certains, la puissance constitue un moyen de se protéger ou de servir une cause; pour d'autres, son acquisition représente une fin en soi.
-
-Tous savent néanmoins que la recherche de puissance possède ses dangers. Plus ils cherchent à repousser les limites des arcanes, plus les conséquences d'une erreur peuvent devenir importantes.`}
-            pouvoirs={['Sorts d\'acide', 'Magie offensive']}
-          />
-          <ClassCard
-            image="2classe-magedamethyste"
-            name="Mage d'Améthyste" tier="Classe 2"
-            description={`Les mages d'améthyste refusent généralement de réduire les arcanes à une seule de leurs applications. Ils cherchent plutôt à comprendre la magie dans son ensemble, étudiant ses principes, ses interactions et les nombreuses formes qu'elle peut adopter.
-
-Leur apprentissage les pousse à développer un éventail de connaissances qui leur permet d'adapter leurs sortilèges aux situations auxquelles ils sont confrontés. Ils s'intéressent autant aux moyens de contrôler les forces arcaniques qu'à ceux permettant de les employer pour attaquer, se défendre ou soutenir leurs alliés.
-
-La glace occupe une place particulière dans leurs études. Ils apprennent à en exploiter les propriétés pour blesser leurs adversaires, mais également pour entraver leurs mouvements et exercer un contrôle sur leur environnement.
-
-Cette approche fait des mages d'améthyste des praticiens polyvalents. Là où d'autres recherchent la maîtrise d'une facette particulière des arcanes, ils cherchent à comprendre comment chacune peut servir les autres.`}
-            pouvoirs={['Sorts de glace', 'Contrôle de terrain']}
-          />
-          <ClassCard
-            image="2classe-rodeur" imageExt="webp"
-            name="Rôdeur" tier="Classe 2"
-            description={`Les rôdeurs ont fait de l'observation, de la patience et de la ruse leurs principales armes. Experts de la traque, ils savent suivre une cible sur de longues distances, anticiper ses déplacements et attendre le moment où elle sera la plus vulnérable.
-
-Cette connaissance de leurs adversaires constitue leur plus grand avantage. En observant leurs mouvements et leur manière de combattre, les rôdeurs apprennent à identifier leurs faiblesses et à exploiter les points où une attaque produira le plus de dégâts. Entre leurs mains, un coup précis vaut souvent mieux qu'une succession d'assauts.
-
-Leur maîtrise de la discrétion et de l'assassinat leur permet également d'éliminer une cible avant qu'elle ne puisse donner l'alerte. Habitués à opérer seuls, ils savent approcher leurs ennemis sans être remarqués et disparaître lorsque leur tâche est accomplie.
-
-Éclaireurs, chasseurs ou assassins, les rôdeurs sont rarement les premiers que l'ennemi remarque. Ils sont plutôt ceux qui l'observent depuis assez longtemps pour savoir exactement où frapper.`}
-            pouvoirs={['Pistage', 'Coup dans le dos']}
-          />
-          <ClassCard
-            image="2classe-barde"
-            name="Barde" tier="Classe 2"
-            description={`Les bardes ont choisi de perfectionner leurs talents au grand jour. Musiciens, conteurs, orateurs ou artistes, ils savent capter l'attention d'une assemblée et employer leur art pour susciter chez ceux qui les écoutent bien davantage qu'un simple divertissement.
-
-Leur présence accompagne les fêtes et les rassemblements, mais leur influence ne s'arrête pas aux tavernes et aux places publiques. Une chanson peut redonner courage à des compagnons épuisés, un récit raviver leur détermination. Leur maîtrise de la musique produit parfois des effets qui dépassent les mots. Une mélodie peut apaiser une bête sauvage, tandis qu'un accord soudain peut désorienter leurs ennemis et les laisser momentanément sans réaction. Sur le champ de bataille, leur art devient ainsi une arme à part entière.
-
-Les bardes ne dépendent toutefois pas uniquement de leur musique pour se défendre. Habitués aux routes et aux dangers qui les accompagnent, ils développent souvent une remarquable maîtrise de l'arc, leur permettant de combattre à distance tout en soutenant leurs compagnons.
-
-Certains recherchent les grandes scènes et la reconnaissance, tandis que d'autres mettent leurs talents au service d'une cause ou de leurs compagnons. Tous savent cependant qu'une voix capable d'être entendue peut parfois avoir autant de poids qu'une lame.`}
-            pouvoirs={['Magie musicale', 'Arc de barde']}
-          />
-        </ClassAccordion>
-
-        <ClassAccordion label="Classes 3">
           <ClassCard
             image="3classe-cardinal"
             name="Cardinal" tier="Classe 3"
@@ -401,6 +289,43 @@ Face aux cultes interdits, aux créatures corrompues et aux mages qu'elle pourch
 Car lorsque l'Inquisitrice désigne quelque chose comme une souillure, elle ne cherche plus à la contenir. Elle cherche à faire en sorte qu'il n'en reste rien.`}
             pouvoirs={['Résistance magique', 'Silence de zone', 'Contre-sort']}
           />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du soldat">
+          <ClassCard
+            image="1classe-soldat"
+            name="Soldat" tier="Classe 1"
+            description={`Les soldats constituent le cœur des forces armées et forment souvent le premier rempart face aux menaces qui pèsent sur leur peuple. Ils apprennent à manier les armes, à tenir une position et à combattre aux côtés de leurs semblables. Leur formation repose moins sur la recherche de prouesses individuelles que sur la capacité à demeurer efficace lorsque le combat s'éternise.
+
+Tous ne rejoignent pas les rangs pour les mêmes raisons. Certains cherchent à servir leur cité, d'autres y voient une façon de gagner leur vie ou de se forger une réputation. Les soldats viennent ainsi de milieux variés et portent chacun leur propre histoire.
+
+La vie militaire demeure toutefois exigeante. La discipline, l'entraînement et l'obéissance occupent une place importante dans leur quotidien. Avec le temps, ils apprennent à compter sur leurs compagnons autant que sur leurs propres aptitudes. Ceux qui poursuivent cette voie découvrent qu'un soldat ne se définit pas seulement par les batailles qu'il remporte, mais aussi par celles qu'il accepte de livrer pour les autres.`}
+            pouvoirs={['Discipline militaire']}
+          />
+          <ClassCard
+            image="2classe-barbare"
+            name="Barbare" tier="Classe 2"
+            description={`Les barbares ont appris à combattre loin des méthodes qui régissent les armées et les ordres militaires. Là où d'autres comptent sur les formations et les commandements, ils puisent dans leur force, leur endurance et leur instinct. Pour eux, le champ de bataille est une épreuve où survivre et terrasser son adversaire constituent les seules règles qui importent vraiment.
+
+Cette voie leur vaut une réputation qui oscille entre méfiance et admiration. Pourtant, tous ne viennent pas des terres sauvages et ne méprisent pas la civilisation. Ils ont simplement appris que certaines batailles ne se remportent ni par l'ordre ni par la discipline.
+
+À force d'affrontements, les barbares découvrent en eux des ressources que peu de combattants peuvent atteindre. Certains parviennent même à abandonner momentanément leur enveloppe humaine pour adopter celle de l'ours, faisant de la force de la bête une extension de la leur.
+
+Souvent employés comme troupes de choc, ils sont de ceux que l'on envoie pour briser une ligne ou tenir lorsque d'autres reculeraient. Qu'ils viennent des terres sauvages ou des cités, rares sont ceux qui souhaitent se trouver devant eux lorsqu'ils cessent de retenir la bête qui sommeille en eux.`}
+            pouvoirs={['Rage barbare', 'Forme de l\'ours']}
+          />
+          <ClassCard
+            image="2classe-chevalier"
+            name="Chevalier" tier="Classe 2"
+            description={`Les chevaliers représentent l'aboutissement de la formation militaire de nombreux soldats. Là où certains font du combat leur métier, ils choisissent d'en faire un devoir. Porter ce titre signifie désormais représenter un ordre, une cause ou une autorité jusque sur les champs de bataille.
+
+Leur formation en fait des combattants accomplis, capables de se battre à pied comme à cheval. Protégés par de lourdes armures, ils peuvent encaisser des coups qui auraient raison de soldats moins préparés. Ils savent également concentrer leurs efforts sur leur défense et réduire, pendant un temps, la violence des attaques qui les atteignent.
+
+Cette résistance leur permet de tenir lorsque les rangs commencent à céder. Ils protègent leurs compagnons, rallient ceux qui hésitent et se portent là où leur présence peut changer le cours d'un affrontement. Lorsque le danger approche, on s'attend à ce qu'ils soient parmi les premiers à avancer et les derniers à reculer.
+
+Le titre ne dicte toutefois ni leur cause ni leurs convictions. Chaque chevalier doit choisir ce qu'il entend défendre et jusqu'où il est prêt à aller pour le faire. Car avec le temps, ce ne sont plus leurs armes qui déterminent ce qu'ils deviendront, mais les combats qu'ils choisiront de mener.`}
+            pouvoirs={['Combat monté', 'Réduction des dégâts reçus']}
+          />
           <ClassCard
             image="3classe-barbaredekhislev"
             name="Barbare de Khislev" tier="Classe 3"
@@ -437,29 +362,44 @@ Sur le champ de bataille, sa présence suffit à semer le doute. Ses adversaires
 Il ne combat ni pour la gloire, ni pour les chants, ni pour les honneurs. Sa valeur se mesure aux missions accomplies et aux ennemis qui ne se relèvent pas. Certains le considèrent comme un héros, d'autres comme un monstre au service du trône. Il ne reconnaît qu'une seule vérité : la fin justifie les moyens. L'Empire doit triompher.`}
             pouvoirs={['Opérations spéciales', 'Furtivité de combat']}
           />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du mage">
           <ClassCard
-            image="3classe-conteur"
-            name="Conteur" tier="Classe 3"
-            description={`Le conteur a fait des récits du monde l'œuvre de son existence. Il appartient davantage aux légendes qu'aux scènes ordinaires. Rares sont ceux qui atteignent une telle maîtrise de leur art, car ses récits ne se contentent plus de captiver ceux qui les entendent : ils semblent éveiller quelque chose d'ancien dans le monde lui-même.
+            image="1classe-mage"
+            name="Mage" tier="Classe 1"
+            description={`Les mages sont ceux qui ont entrepris l'étude des forces arcaniques et appris à les plier à leur volonté. Là où la magie demeure mystérieuse ou inquiétante pour une partie de la population, ils cherchent à en comprendre les principes afin d'en faire un outil qu'ils peuvent maîtriser.
 
-Sa musique peut apaiser des créatures que nul homme ne devrait pouvoir approcher. Même certaines bêtes fantastiques peuvent suspendre leur colère pour écouter les accords de sa lyre, comme si elles reconnaissaient dans ces mélodies les échos d'histoires oubliées depuis des siècles.
+Leur apprentissage exige autant d'études que de pratique. Ils apprennent à reconnaître les manifestations de la magie, à canaliser son énergie et à produire leurs premiers sortilèges sans perdre le contrôle des forces qu'ils manipulent. Les erreurs peuvent être coûteuses et rappellent à chacun que les arcanes ne se laissent pas dompter sans effort.
 
-Entre ses mains, la lyre devient également un instrument de pouvoir. Certains accords donnent naissance à des sortilèges que nul mage ne saurait reproduire, tandis que certaines mélodies semblent capables de donner corps aux récits qu'il transmet. Lorsqu'il doit délaisser son instrument, il est également un archer de renom, dont l'adresse à l'arc rivalise avec sa maîtrise de la lyre.
+À mesure que leurs connaissances progressent, les mages découvrent l'étendue des possibilités qui s'offrent à eux. Certains sont attirés par la puissance qu'ils peuvent en tirer, tandis que d'autres cherchent avant tout à approfondir leur compréhension des arcanes.
 
-Le Conteur connaît les histoires qui ont façonné les peuples, mais aussi celles que le temps a presque effacées. Lorsqu'il commence à jouer, tous peuvent tendre l'oreille, car ils savent parfois qu'il raconte une histoire dont ils font eux-mêmes partie.`}
-            pouvoirs={['Magie de la lyre', 'Apaisement des bêtes', 'Arc de maître']}
+Cette recherche finit souvent par orienter leur apprentissage. Car si tous partagent les mêmes fondements, rares sont les mages capables d'explorer toutes les facettes de la magie avec une égale maîtrise.`}
+            pouvoirs={['Sorts magiques impériaux de base']}
           />
           <ClassCard
-            image="3classe-voleur" imageExt="webp"
-            name="Voleur" tier="Classe 3"
-            description={`La Voleuse est une figure dont on connaît souvent les actes bien avant de connaître le visage. Peu atteignent une telle maîtrise de la discrétion, car elle ne se contente plus d'éviter les regards : elle semble capable de se déplacer avec les ombres elles-mêmes.
+            image="2classe-magedamethyste"
+            name="Mage d'Améthyste" tier="Classe 2"
+            description={`Les mages d'améthyste refusent généralement de réduire les arcanes à une seule de leurs applications. Ils cherchent plutôt à comprendre la magie dans son ensemble, étudiant ses principes, ses interactions et les nombreuses formes qu'elle peut adopter.
 
-Là où la lumière se fait rare, sa présence devient presque impossible à suivre. Elle s'introduit là où nul ne l'attend, traverse les défenses et approche sa cible avant même que celle-ci ne soupçonne le danger. Lorsqu'elle choisit de frapper, le garrot devient l'une de ses armes les plus redoutables, capable de transformer quelques secondes d'inattention en une condamnation.
+Leur apprentissage les pousse à développer un éventail de connaissances qui leur permet d'adapter leurs sortilèges aux situations auxquelles ils sont confrontés. Ils s'intéressent autant aux moyens de contrôler les forces arcaniques qu'à ceux permettant de les employer pour attaquer, se défendre ou soutenir leurs alliés.
 
-La Voleuse demeure également une agente de l'ombre. Espionnage, infiltration, sabotage et assassinat comptent parmi les missions que la Guilde des voleurs peut accomplir lorsque l'Empire ne peut se permettre d'agir ouvertement.
+La glace occupe une place particulière dans leurs études. Ils apprennent à en exploiter les propriétés pour blesser leurs adversaires, mais également pour entraver leurs mouvements et exercer un contrôle sur leur environnement.
 
-Peu savent réellement qui porte ce titre. C'est peut-être préférable ainsi : lorsque la Voleuse accomplit parfaitement son travail, il ne reste souvent derrière elle qu'un corps et des questions auxquelles personne ne pourra répondre.`}
-            pouvoirs={['Furtivité avancée', 'Garrot', 'Infiltration']}
+Cette approche fait des mages d'améthyste des praticiens polyvalents. Là où d'autres recherchent la maîtrise d'une facette particulière des arcanes, ils cherchent à comprendre comment chacune peut servir les autres.`}
+            pouvoirs={['Sorts de glace', 'Contrôle de terrain']}
+          />
+          <ClassCard
+            image="2classe-magedambre"
+            name="Mage d'Ambre" tier="Classe 2"
+            description={`Les mages d'ambre ont choisi d'explorer la magie pour la puissance qu'elle peut leur offrir. Ils concentrent leurs recherches sur les forces capables d'altérer, de détruire et de vaincre, cherchant sans cesse à repousser les limites de ce qu'ils peuvent accomplir par les arcanes.
+
+Cette recherche ne repose pas uniquement sur la force de leurs sortilèges. Les mages d'ambre étudient la manière dont l'énergie magique peut être concentrée et employée avec efficacité. Leur maîtrise de l'acide en est l'une des manifestations les plus reconnaissables, leur permettant de ronger aussi bien la chair que les protections de leurs adversaires.
+
+Cette orientation leur vaut une réputation de redoutables praticiens lorsque la magie doit servir au combat. Pour certains, la puissance constitue un moyen de se protéger ou de servir une cause; pour d'autres, son acquisition représente une fin en soi.
+
+Tous savent néanmoins que la recherche de puissance possède ses dangers. Plus ils cherchent à repousser les limites des arcanes, plus les conséquences d'une erreur peuvent devenir importantes.`}
+            pouvoirs={['Sorts d\'acide', 'Magie offensive']}
           />
           <ClassCard
             image="3classe-mageceleste"
@@ -484,6 +424,69 @@ Mais une telle puissance ne tolère ni l'imprécision ni l'hésitation. Chaque i
 
 Peu de mages atteignent un jour une telle maîtrise. Lorsque la Mage de rubis déchaîne les flammes, elle offre un aperçu de ce que deviennent les arcanes lorsqu'une mortelle refuse de leur reconnaître des limites.`}
             pouvoirs={['Sorts de feu avancés', 'Nova de feu']}
+          />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du troubadour">
+          <ClassCard
+            image="1classe-troubadour"
+            name="Troubadour" tier="Classe 1"
+            description={`Les troubadours ont appris à tirer profit des talents qui les distinguent du commun des mortels. Certains manient les mots avec assez d'adresse pour captiver une assemblée, tandis que d'autres préfèrent la musique, le chant ou les arts de la scène. Quelques-uns exercent des talents plus discrets, où l'agilité des doigts importe davantage que celle de la langue.
+
+Ils parcourent souvent les routes, les places publiques et les établissements où se rassemblent voyageurs et habitants. Leur art peut leur offrir le gîte et le couvert, leur ouvrir certaines portes ou simplement détourner l'attention au moment opportun. Avec le temps, ils apprennent surtout à reconnaître les occasions où leurs aptitudes peuvent leur être utiles.
+
+Cette vie les place au contact de gens de toutes provenances. Les troubadours peuvent ainsi devenir porteurs de nouvelles, conteurs, artistes, négociateurs ou filous selon les circonstances et les choix de chacun.
+
+Tous partagent néanmoins une même réalité : leur talent constitue leur principal outil. Qu'ils choisissent d'en vivre honnêtement ou d'en faire un instrument de tromperie leur appartient entièrement.`}
+            pouvoirs={['Chant de courage', 'Inspiration alliée']}
+          />
+          <ClassCard
+            image="2classe-barde"
+            name="Barde" tier="Classe 2"
+            description={`Les bardes ont choisi de perfectionner leurs talents au grand jour. Musiciens, conteurs, orateurs ou artistes, ils savent capter l'attention d'une assemblée et employer leur art pour susciter chez ceux qui les écoutent bien davantage qu'un simple divertissement.
+
+Leur présence accompagne les fêtes et les rassemblements, mais leur influence ne s'arrête pas aux tavernes et aux places publiques. Une chanson peut redonner courage à des compagnons épuisés, un récit raviver leur détermination. Leur maîtrise de la musique produit parfois des effets qui dépassent les mots. Une mélodie peut apaiser une bête sauvage, tandis qu'un accord soudain peut désorienter leurs ennemis et les laisser momentanément sans réaction. Sur le champ de bataille, leur art devient ainsi une arme à part entière.
+
+Les bardes ne dépendent toutefois pas uniquement de leur musique pour se défendre. Habitués aux routes et aux dangers qui les accompagnent, ils développent souvent une remarquable maîtrise de l'arc, leur permettant de combattre à distance tout en soutenant leurs compagnons.
+
+Certains recherchent les grandes scènes et la reconnaissance, tandis que d'autres mettent leurs talents au service d'une cause ou de leurs compagnons. Tous savent cependant qu'une voix capable d'être entendue peut parfois avoir autant de poids qu'une lame.`}
+            pouvoirs={['Magie musicale', 'Arc de barde']}
+          />
+          <ClassCard
+            image="2classe-rodeur" imageExt="webp"
+            name="Rôdeur" tier="Classe 2"
+            description={`Les rôdeurs ont fait de l'observation, de la patience et de la ruse leurs principales armes. Experts de la traque, ils savent suivre une cible sur de longues distances, anticiper ses déplacements et attendre le moment où elle sera la plus vulnérable.
+
+Cette connaissance de leurs adversaires constitue leur plus grand avantage. En observant leurs mouvements et leur manière de combattre, les rôdeurs apprennent à identifier leurs faiblesses et à exploiter les points où une attaque produira le plus de dégâts. Entre leurs mains, un coup précis vaut souvent mieux qu'une succession d'assauts.
+
+Leur maîtrise de la discrétion et de l'assassinat leur permet également d'éliminer une cible avant qu'elle ne puisse donner l'alerte. Habitués à opérer seuls, ils savent approcher leurs ennemis sans être remarqués et disparaître lorsque leur tâche est accomplie.
+
+Éclaireurs, chasseurs ou assassins, les rôdeurs sont rarement les premiers que l'ennemi remarque. Ils sont plutôt ceux qui l'observent depuis assez longtemps pour savoir exactement où frapper.`}
+            pouvoirs={['Pistage', 'Coup dans le dos']}
+          />
+          <ClassCard
+            image="3classe-conteur"
+            name="Conteur" tier="Classe 3"
+            description={`Le conteur a fait des récits du monde l'œuvre de son existence. Il appartient davantage aux légendes qu'aux scènes ordinaires. Rares sont ceux qui atteignent une telle maîtrise de leur art, car ses récits ne se contentent plus de captiver ceux qui les entendent : ils semblent éveiller quelque chose d'ancien dans le monde lui-même.
+
+Sa musique peut apaiser des créatures que nul homme ne devrait pouvoir approcher. Même certaines bêtes fantastiques peuvent suspendre leur colère pour écouter les accords de sa lyre, comme si elles reconnaissaient dans ces mélodies les échos d'histoires oubliées depuis des siècles.
+
+Entre ses mains, la lyre devient également un instrument de pouvoir. Certains accords donnent naissance à des sortilèges que nul mage ne saurait reproduire, tandis que certaines mélodies semblent capables de donner corps aux récits qu'il transmet. Lorsqu'il doit délaisser son instrument, il est également un archer de renom, dont l'adresse à l'arc rivalise avec sa maîtrise de la lyre.
+
+Le Conteur connaît les histoires qui ont façonné les peuples, mais aussi celles que le temps a presque effacées. Lorsqu'il commence à jouer, tous peuvent tendre l'oreille, car ils savent parfois qu'il raconte une histoire dont ils font eux-mêmes partie.`}
+            pouvoirs={['Magie de la lyre', 'Apaisement des bêtes', 'Arc de maître']}
+          />
+          <ClassCard
+            image="3classe-voleur" imageExt="webp"
+            name="Voleur" tier="Classe 3"
+            description={`La Voleuse est une figure dont on connaît souvent les actes bien avant de connaître le visage. Peu atteignent une telle maîtrise de la discrétion, car elle ne se contente plus d'éviter les regards : elle semble capable de se déplacer avec les ombres elles-mêmes.
+
+Là où la lumière se fait rare, sa présence devient presque impossible à suivre. Elle s'introduit là où nul ne l'attend, traverse les défenses et approche sa cible avant même que celle-ci ne soupçonne le danger. Lorsqu'elle choisit de frapper, le garrot devient l'une de ses armes les plus redoutables, capable de transformer quelques secondes d'inattention en une condamnation.
+
+La Voleuse demeure également une agente de l'ombre. Espionnage, infiltration, sabotage et assassinat comptent parmi les missions que la Guilde des voleurs peut accomplir lorsque l'Empire ne peut se permettre d'agir ouvertement.
+
+Peu savent réellement qui porte ce titre. C'est peut-être préférable ainsi : lorsque la Voleuse accomplit parfaitement son travail, il ne reste souvent derrière elle qu'un corps et des questions auxquelles personne ne pourra répondre.`}
+            pouvoirs={['Furtivité avancée', 'Garrot', 'Infiltration']}
           />
         </ClassAccordion>
 

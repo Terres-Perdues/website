@@ -6,7 +6,7 @@ import { assetPath } from '@/lib/asset-path'
 
 const scenes = [
   {
-    bg: assetPath('/backgrounds/Accueil-arriere-plan-Brujamonte.jpg'),
+    bg: assetPath('/backgrounds/brujamonte-v2.png'),
     tag: assetPath('/svg/Tag-accueil-Brujamote.svg'),
     alt: 'Brujamonte',
   },
@@ -19,11 +19,6 @@ const scenes = [
     bg: assetPath('/backgrounds/Accueil-arriere-plan-Toyalis.jpg'),
     tag: assetPath('/svg/Tag-accueil-Toyalis.svg'),
     alt: 'Toyalis',
-  },
-  {
-    bg: assetPath('/backgrounds/Nain-home-arriere-plan.jpg'),
-    tag: assetPath('/svg/Tag-accueil-Brujamote.svg'),
-    alt: 'Nains',
   },
 ]
 

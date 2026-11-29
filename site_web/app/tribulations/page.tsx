@@ -3,7 +3,7 @@ import ContentPage from '@/components/ContentPage'
 import { assetPath } from '@/lib/asset-path'
 // Textes exacts extraits des documents Word (ne pas modifier à la main : regénérer depuis le Word)
 // - Contenus/Les tribulations - L_avènement du Déchu.docx
-// - Contenus/Les tribulations - L_impact chez les différents peuples.docx
+// - Contenus/Les tribulations - VF.docx (impact chez les différents peuples)
 import blocsAvenement from './avenement.json'
 import blocsPeuples from './peuples.json'
 
@@ -31,7 +31,7 @@ export default function Page() {
       <ContentPage
         title="Les tribulations"
         subtitle={sousTitre}
-        image={assetPath('/backgrounds/Accueil-arriere-plan-Brujamonte.jpg')}
+        image={assetPath('/backgrounds/inscription.png')}
         imageSize={510}
         extraTextGap={50}
         breadcrumbs={[

@@ -259,7 +259,7 @@ export default function Page() {
 
       <div style={{ padding: '5%' }}>
 
-        <ClassAccordion label="Classes 1">
+        <ClassAccordion label="Parcours de l'archer">
           <ClassCard
             image="1classe-archer"
             name="Archer" tier="Classe 1"
@@ -269,36 +269,11 @@ Par contre, parfois, certains se démarquent et joignent les rangs de l'Heren Li
             pouvoirs={[]}
           />
           <ClassCard
-            image="1classe-epeiste"
-            name="Épéiste" tier="Classe 1"
-            description={`À l'aube des premiers jours de guerre que connurent les elfes se réunirent, sous le regard d'Illuvatar et de Gaïa, chacun des grands pratiquants de l'art sacré de la lame. Comprenant qu'individuellement, ils ne pourraient tenir en échec une légion déterminée à semer la désolation, ils se réunirent sous la bannière de l'Heren Makariva. C'est ainsi que les fondements de la première institution d'escrime furent installés.
-
-Les épéistes elfiques partagent une obsession pour l'art du combat à l'épée tel qu'il fut transmis par les plus grands maîtres de l'histoire. Ils répètent sans relâche les postures, les pas et les mouvements nécessaires à l'excellence de la lame. Agiles, coordonnés, expérimentés, il vaut mieux admirer le spectacle de loin et éviter de les croiser sur le champ de bataille. Dans un synchronisme sans faille, la force du mouvement collectif avant tout, les rangs des danseurs de lame elfiques avancent telle une vague propulsée par le courroux des dieux.
-
-Lorsqu'ils ne s'entraînent et ne guerroient pas, ils cultiveront le calme avant la tempête. Vous les verrez polissant leur lame, nettoyant leur armure et s'assurant que lorsque leur présence sera nécessaire, ils seront prêts à valser une énième fois contre l'ennemi.`}
-            pouvoirs={[]}
+            image="2classe-tireurelite"
+            name="Tireur d'Élite" tier="Classe 2"
+            description={`La vue perçante des archers elfiques, leur agilité naturelle et les siècles d'entraînement font d'eux des archers redoutables, mais ce n'est rien face à la précision des tireurs d'élite. Certains récits parlent d'orcs abattus d'une flèche en pleine tête à des centaines de mètres, de sorciers privés d'une main en pleine incantation au centre de leur garde personnelle ou encore de rangs criblés de flèches à une vitesse inimaginable alors qu'il n'y a qu'une poignée de tireurs d'élite devant eux. Telles sont la précision et la rapidité des tirs des plus fins tireurs elfiques et personne n'égale leur prouesse à l'arc chez les autres peuples, car l'arc est le cadeau d'Illuvatar pour ses enfants, et la punition offerte à ceux qui souillent sa création.`}
+            pouvoirs={['Précision de tir maximale']}
           />
-          <ClassCard
-            image="1classe-lancier"
-            name="Lancier" tier="Classe 1"
-            description={`L'Heren Nehte, l'ordre des lanciers de Toyalis, fut fondé après la chute d'Ulthuan lorsque certains courageux, devant l'arrivée des forces démoniaques, prirent les armes pour défendre la cité durant l'évacuation. Les lanciers, qui enrichissaient jadis leur connaissance martiale dans le but de fonder un art et une science du combat, portent maintenant cette mission de protéger en assemblant un régiment défensif redoutable, sous la tutelle des grands lanciers.
-
-Bien équipés pour faire face aux assauts, ils héritent de la première ligne, poste aussi honorable que dangereux, servant de barrière de protection entre l'ennemi et les archers et mages elfiques. Vous les verrez parfois user de manœuvres pour rompre l'assaut ennemi et dérouter l'adversaire avec la portée de leur arme.`}
-            pouvoirs={[]}
-          />
-          <ClassCard
-            image="1classe-mage"
-            name="Mage" tier="Classe 1"
-            description={`L'Heren Istarion est l'ordre de magie le plus ancien, aussi vieux que la magie elle-même. À l'ère d'Ulthuan, les mages accomplissaient de grandes découvertes et firent avancer divers domaines de connaissance elfique. Lorsque vint le temps de se défendre contre les forces du mal, l'ordre changea de vocation, cherchant maintenant à former les apprentis mages explorant les voies sacrées des arcanes.
-
-Aujourd'hui, par leur foi et leur profonde connaissance des forces de l'univers, les mages occupent des rôles d'influence et perfectionnent leur capacité à canaliser les énergies élémentaires de Tyleene.
-
-Le parcours des mages n'est jamais linéaire. Vous les verrez autant dans les bibliothèques, les salles d'audience, les temples et les guildes pour s'abreuver du savoir du monde que dans les forêts de Tyleene pour étudier et cueillir les réactifs nécessaires à leurs nombreux sortilèges, exemple bien concret de leur polyvalence. Ils manient autant la foudre que le feu et la glace, peuvent guérir et soigner et savent exprimer leur potentiel autant sur un champ de bataille que lorsqu'ils communient avec les dieux et la nature.`}
-            pouvoirs={['Sorts magiques elfiques']}
-          />
-        </ClassAccordion>
-
-        <ClassAccordion label="Classes 2">
           <ClassCard
             image="2classe-coureurdesbois"
             name="Coureur des Bois" tier="Classe 2"
@@ -306,75 +281,6 @@ Le parcours des mages n'est jamais linéaire. Vous les verrez autant dans les bi
 
 Leurs rapports servent l'armée elfique, mais aussi le grand cercle druidique, dont ils sont souvent très proches, indiquant les fléaux qui ravagent les forêts de Tyleene et les villages les plus éloignés du royaume des Elfes.`}
             pouvoirs={['Camouflage arbre']}
-          />
-          <ClassCard
-            image="2classe-tireurelite"
-            name="Tireur d'Élite" tier="Classe 2"
-            description={`La vue perçante des archers elfiques, leur agilité naturelle et les siècles d'entraînement font d'eux des archers redoutables, mais ce n'est rien face à la précision des tireurs d'élite. Certains récits parlent d'orcs abattus d'une flèche en pleine tête à des centaines de mètres, de sorciers privés d'une main en pleine incantation au centre de leur garde personnelle ou encore de rangs criblés de flèches à une vitesse inimaginable alors qu'il n'y a qu'une poignée de tireurs d'élite devant eux. Telles sont la précision et la rapidité des tirs des plus fins tireurs elfiques et personne n'égale leur prouesse à l'arc chez les autres peuples, car l'arc est le cadeau d'Illuvatar pour ses enfants, et la punition offerte à ceux qui souillent sa création.`}
-            pouvoirs={['Précision de tir maximale']}
-          />
-          <ClassCard
-            image="2classe-maitreepeiste"
-            name="Maître Épéiste" tier="Classe 2"
-            description={`Les plus fines lames de l'armée elfique, pris sous la tutelle des plus grands escrimeurs de Toyalis, peuvent un jour aspirer à l'ordre des Maîtres épéistes. Rares élus sélectionnés au terme d'enseignements rigoureux et d'entraînements drastiques, ils représentent l'art millésime du combat à l'épée longue. Traversant le champ de bataille avec grâce, ils esquivent les hordes ennemies qu'ils tailladent à la vitesse de l'éclair. En fait, leur agilité leur permet parfois de frapper deux fois là où l'oeil ne perçoit qu'un coup. Leur danse meurtrière n'a d'égale que leur lame forgée d'un métal inaltérable par les plus habiles forgerons du temple d'Illuvatar. Des décennies d'entraînement leur permettent de manier cette lame avec une telle précision qu'ils peuvent atteindre avec précision les organes les plus sensibles, laissant agoniser leur cible pour se tourner vers les autres ennemis.
-
-Ne vous laissez pas tromper, on serait porté à croire que ce ne sont que de simples tueurs, mais ils sont aussi porteurs des enseignements de leur ordre, qui leur recommande, oui, le sacrifice de soi, mais aussi la compassion et le contrôle de soi. Car l'ordre des maîtres épéistes a aussi la mission de partager les valeurs de rigueur, d'excellence et de foi.`}
-            pouvoirs={['Esquive de combat', 'Double Coup']}
-          />
-          <ClassCard
-            image="2classe-guerriersombre"
-            name="Guerrier Sombre" tier="Classe 2"
-            description={`Certains elfes échappent un jour au paradigme de la sagesse imperturbable des elfes. Certains guerriers, témoins de la mort de leurs confrères et de la souffrance du monde, finissent par s'enfoncer dans une compassion qui les pousse à l'extrême. Imprégnés d'une force de caractère imperturbable dont ils se vêtissent pour être plus forts pour les leurs, les guerriers sombres abandonnent les dogmes de leur peuple et s'enfoncent dans une colère sans merci pour les serviteurs du mal. Pour représenter ce schisme, ils abandonnent l'art ancestral du combat à l'épée longue et s'arment d'une hache à double tranchant, symbole des pièges tendus par la rage qui les anime.
-
-On les croirait solitaires, mais on les retrouve encore au service de l'armée elfique. Ce sont les premiers à foncer dans les rangs ennemis, imbus d'une puissance effrayante, s'entourant d'ennemis pour les pourfendre de coups larges et meurtriers.`}
-            pouvoirs={['Rage meurtrière', 'Coup Circulaire']}
-          />
-          <ClassCard
-            image="2classe-grandlancier"
-            name="Grand Lancier" tier="Classe 2"
-            description={`Aucune muraille n'est plus étanche que la ligne des grands lanciers. Ces maîtres de la lance représentent l'apothéose de la défense elfique. Puissants, agiles et dotés d'un sens aigu du combat, les grands lanciers sont capables de soutenir les assauts répétés et de parer tout en frappant l'ennemi. Ils manient leur imposant outil de guerre avec la grâce d'un finelame, parant les coups provenant de tous côtés, imperturbables défenseurs de l'armée millénaire.
-
-Hors du champ de bataille, ils deviennent aussi des figures qui imposent le respect et la retenue. Il faut dire que leur rôle au sein de l'armée demande un sang froid et une patience sans égale, même parmi les êtres millénaires. Sur le champ de bataille, ils sont, oui, le rempart qui protège des assauts, mais il n'est pas rare, lorsque le combat se calme, de les voir porter main forte aux soigneurs, guettant du coin de l'oeil l'arrivée de la prochaine salve.`}
-            pouvoirs={['Blocage de lance', 'Bloque Coup']}
-          />
-          <ClassCard
-            image="2classe-cavalier"
-            name="Cavalier" tier="Classe 2"
-            description={`Les cavaliers développent avec leur monture un lien puissant, empreint d'un respect et de codes transmis depuis des millénaires. Le cheval et l'elfe deviennent alors inséparables, capables de communiquer à travers des signes subtils que même les druides n'arrivent à déchiffrer.
-
-Épousant la vitesse de leur monture, les cavaliers de l'armée elfique sont les experts de la reconnaissance et des frappes éclair. La vivacité des montures elfiques font l'objet de maintes légendes, certains affirmant avoir vu les sabots galoper sur le vent lui-même pour atteindre des vitesses inégalées afin de surprendre les forces ennemies ou livrer un message le plus rapidement possible.
-
-Bref, l'ordre des cavaliers possède un aura bien particulier. Celui d'une relation sincère entre l'elfe et la bête et d'une rapidité inégalée sur Tyleene.`}
-            pouvoirs={['Combat monté', 'Charge']}
-          />
-          <ClassCard
-            image="2classe-hautmage"
-            name="Haut Mage" tier="Classe 2"
-            description={`Certains mages reçoivent, au terme de leur parcours académique, la possibilité de rejoindre les rangs des hauts-mages sous la tutelle du temple d'Illuvatar. Les rares élus parviendront à découvrir les secrets anciens légués par les divinités lors de l'ère de la cohabitation avec les dieux et deviendront des membres influents des différentes sphères du royaume des elfes.
-
-Leur présence sur le champ de bataille sera vite remarquée, car le ciel se couvrira rapidement de nuages chargés d'électricité. Les enseignements reçus par le Temple leur permettent en effet de se spécialiser dans la voie de la foudre, manipulant le saphir pour en faire des usages multiples. Certains se couvrent d'énergie électrique pour punir ceux qui s'en approchent ou même exploiter la vitesse de l'éclair pour éviter les coups, transformant parfois même leurs membres en la foudre elle-même, alors que d'autres manipuleront les nuages pour faire tomber la foudre elle-même sur ceux qui seront assez fous pour maintenir les rangs ennemis devant la colère d'Illuvatar.`}
-            pouvoirs={["Sorts avancés de foudre", "Sort Mouvement Rapide", "Sort Vengeance d'Illuvatar"]}
-          />
-          <ClassCard
-            image="2classe-druide"
-            name="Druide" tier="Classe 2"
-            description={`Les druides sont portés par une vision du monde et de la nature qui leur est propre. Leur vaste connaissance des phénomènes naturels et des cycles de la mort et de la vie en font des êtres spéciaux en communion particulière avec Gaia.
-
-Ils demeurent ancrés dans la vie de Toyalis. Ils deviendront de sages philosophes, des soigneurs compétents ou des combattants-magiciens redoutables. En effet, s'ils sont capables d'une compassion sans limites, ils peuvent aussi se laisser habiter d'une rage redoutable lorsque vient le temps de défendre les grands principes druidiques et la vie elle-même! Manipulant le saphir, l'émeraude, le diamant et le rubis, ils insuffleront leur foi dans leurs sortilèges pour faire déferler les éléments eux-mêmes sur l'ennemi, appelant parfois les gardiens ancestraux à leurs côtés ou canalisant en eux-même la furie du combat, s'armant de leur bâton de marche devenu un sceptre de combat ou encore de griffes et de crocs acérés. Car telle est la puissance de la nature!`}
-            pouvoirs={['Sorts druidiques (nature)']}
-          />
-        </ClassAccordion>
-
-        <ClassAccordion label="Classes 3">
-          <ClassCard
-            image="3classe-ranger"
-            name="Ranger" tier="Classe 3"
-            description={`Nul ne parcourt les territoires aussi rapidement que le Ranger, éternel voyageur de Tyleene. Étroitement lié au cercle druidique qui dépend de ses yeux omniscients, il est l'éternel voyageur qui possède un repère dans chaque forêt. Habile chasseur, ce pèlerin se débrouille aussi bien à l'arc qu'à l'épée courte, sans oublier les trappes qu'il pose pour traquer les troupes ennemies ou changer un champ de bataille en piège mortel avant que le premier coup soit porté.
-
-Il peut passer de longues semaines au même endroit, parfois caché parmi les troupes ennemies qui campent lors d'un déplacement, camouflé tel un arbre ou même un rocher, échappant aux yeux les plus alertes.
-
-Il est accueilli avec enthousiasme à Toyalis, car il apporte une information précieuse sur les terres les plus éloignées, mais il ne reste jamais longtemps, rejoignant parfois le Cercle Druidique, parfois la forêt, car l'appel de la nature est fort pour celui qui dort plus souvent sur un tapis de feuillage que sur un matelas.`}
-            pouvoirs={['Camouflage arbre conservé']}
           />
           <ClassCard
             image="3classe-archerdilluvatar"
@@ -401,16 +307,43 @@ Chose certaine, ce groupe sélect de chasseuses de morts-vivants attire la curio
             pouvoirs={["Arc Amazone : dégâts ×2 contre les morts-vivants"]}
           />
           <ClassCard
-            image="3classe-epeistedilluvatar"
-            name="Épéiste d'Illuvatar" tier="Classe 3"
-            description={`L'épéiste d'Illuvatar a répondu à l'appel du maître de la foudre, devenant un membre à part entière du Temple d'Illuvatar et défenseur des valeurs elfiques, le Quendi Axan. Pieux combattant au service de la lumière céleste, l'épéiste d'Illuvatar devient à la foi le parangon des valeurs elfiques et le bras meurtrier de la colère divine. Sous les reflets lumineux de son armure aux couleurs du ciel étoilé imbue d'une puissance divine, le guerrier de la foudre avance sur le champ de bataille, sa lame légendaire, Armorhin, à la main, et terrasse les engeances mettant en péril Tyleene, Toyalis et le peuple des éons. La lumière n'ébranle plus ce guerrier, puisque la justice émane de lui telle une sentence mortelle, et il n'est pas rare que la foudre elle-même, inspirée par la puissance de son serviteur, s'abatte là où la lame touche les impies. Ce n'est pas pour rien que les rangs se brisent lorsqu'émerge du front l'épéiste d'Illuvatar.`}
-            pouvoirs={["Résistance lumière +50", "Foudre divine", "Épée Armorhin : dégâts de lumière"]}
+            image="3classe-ranger"
+            name="Ranger" tier="Classe 3"
+            description={`Nul ne parcourt les territoires aussi rapidement que le Ranger, éternel voyageur de Tyleene. Étroitement lié au cercle druidique qui dépend de ses yeux omniscients, il est l'éternel voyageur qui possède un repère dans chaque forêt. Habile chasseur, ce pèlerin se débrouille aussi bien à l'arc qu'à l'épée courte, sans oublier les trappes qu'il pose pour traquer les troupes ennemies ou changer un champ de bataille en piège mortel avant que le premier coup soit porté.
+
+Il peut passer de longues semaines au même endroit, parfois caché parmi les troupes ennemies qui campent lors d'un déplacement, camouflé tel un arbre ou même un rocher, échappant aux yeux les plus alertes.
+
+Il est accueilli avec enthousiasme à Toyalis, car il apporte une information précieuse sur les terres les plus éloignées, mais il ne reste jamais longtemps, rejoignant parfois le Cercle Druidique, parfois la forêt, car l'appel de la nature est fort pour celui qui dort plus souvent sur un tapis de feuillage que sur un matelas.`}
+            pouvoirs={['Camouflage arbre conservé']}
+          />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours de l'épéiste">
+          <ClassCard
+            image="1classe-epeiste"
+            name="Épéiste" tier="Classe 1"
+            description={`À l'aube des premiers jours de guerre que connurent les elfes se réunirent, sous le regard d'Illuvatar et de Gaïa, chacun des grands pratiquants de l'art sacré de la lame. Comprenant qu'individuellement, ils ne pourraient tenir en échec une légion déterminée à semer la désolation, ils se réunirent sous la bannière de l'Heren Makariva. C'est ainsi que les fondements de la première institution d'escrime furent installés.
+
+Les épéistes elfiques partagent une obsession pour l'art du combat à l'épée tel qu'il fut transmis par les plus grands maîtres de l'histoire. Ils répètent sans relâche les postures, les pas et les mouvements nécessaires à l'excellence de la lame. Agiles, coordonnés, expérimentés, il vaut mieux admirer le spectacle de loin et éviter de les croiser sur le champ de bataille. Dans un synchronisme sans faille, la force du mouvement collectif avant tout, les rangs des danseurs de lame elfiques avancent telle une vague propulsée par le courroux des dieux.
+
+Lorsqu'ils ne s'entraînent et ne guerroient pas, ils cultiveront le calme avant la tempête. Vous les verrez polissant leur lame, nettoyant leur armure et s'assurant que lorsque leur présence sera nécessaire, ils seront prêts à valser une énième fois contre l'ennemi.`}
+            pouvoirs={[]}
           />
           <ClassCard
-            image="3classe-gardephoenix"
-            name="Garde Phoenix" tier="Classe 3"
-            description={`Il y a des siècles, Pukarm obtint d'Illuvatar la possibilité de choisir, parmi ses enfants, certains élus. Lorsque le maître des flammes est épaté par la conviction et la rage d'un guerrier sombre et que ce dernier rend l'âme, le corps du guerrier s'effrite en un tas de cendres. L'âme de l'elfe doit alors traverser son lot d'épreuves dans l'au-delà pour mériter une place au sein de l'ordre des Phoenix. Immortel parmi des êtres éternels, le Garde Phoenix est à la fois condamné à vivre éternellement une vie de rage et de guerre et béni par ses nouvelles capacités. Nimbé d'une aura de flammes, ce guerrier marche dans les rangs ennemis pour y semer la destruction avec sa hallebarde qui brûle les forces du mal sans égard à la puissance de l'ennemi, puisqu'il ne craint plus la mort. Lorsqu'enfin son adversaire croit l'avoir vaincu, des siècles de rage animent le phoenix dont le cadavre s'enflamme tel un brasero, répandant une furie ardente autour de lui alors que l'esprit reforme un nouveau corps dans l'antre des Phoenix. Certaines légendes racontent même que certaines armées ennemies auraient abdiqué en apercevant, des heures après avoir tué un de ces guerriers immortels, leur nemesis réapparaître à travers le front des elfes, prêt pour une deuxième ronde.`}
-            pouvoirs={["Résistance feu +50", "Mort et renaissance du Phoenix", "Rage Ardente"]}
+            image="2classe-guerriersombre"
+            name="Guerrier Sombre" tier="Classe 2"
+            description={`Certains elfes échappent un jour au paradigme de la sagesse imperturbable des elfes. Certains guerriers, témoins de la mort de leurs confrères et de la souffrance du monde, finissent par s'enfoncer dans une compassion qui les pousse à l'extrême. Imprégnés d'une force de caractère imperturbable dont ils se vêtissent pour être plus forts pour les leurs, les guerriers sombres abandonnent les dogmes de leur peuple et s'enfoncent dans une colère sans merci pour les serviteurs du mal. Pour représenter ce schisme, ils abandonnent l'art ancestral du combat à l'épée longue et s'arment d'une hache à double tranchant, symbole des pièges tendus par la rage qui les anime.
+
+On les croirait solitaires, mais on les retrouve encore au service de l'armée elfique. Ce sont les premiers à foncer dans les rangs ennemis, imbus d'une puissance effrayante, s'entourant d'ennemis pour les pourfendre de coups larges et meurtriers.`}
+            pouvoirs={['Rage meurtrière', 'Coup Circulaire']}
+          />
+          <ClassCard
+            image="2classe-maitreepeiste"
+            name="Maître Épéiste" tier="Classe 2"
+            description={`Les plus fines lames de l'armée elfique, pris sous la tutelle des plus grands escrimeurs de Toyalis, peuvent un jour aspirer à l'ordre des Maîtres épéistes. Rares élus sélectionnés au terme d'enseignements rigoureux et d'entraînements drastiques, ils représentent l'art millésime du combat à l'épée longue. Traversant le champ de bataille avec grâce, ils esquivent les hordes ennemies qu'ils tailladent à la vitesse de l'éclair. En fait, leur agilité leur permet parfois de frapper deux fois là où l'oeil ne perçoit qu'un coup. Leur danse meurtrière n'a d'égale que leur lame forgée d'un métal inaltérable par les plus habiles forgerons du temple d'Illuvatar. Des décennies d'entraînement leur permettent de manier cette lame avec une telle précision qu'ils peuvent atteindre avec précision les organes les plus sensibles, laissant agoniser leur cible pour se tourner vers les autres ennemis.
+
+Ne vous laissez pas tromper, on serait porté à croire que ce ne sont que de simples tueurs, mais ils sont aussi porteurs des enseignements de leur ordre, qui leur recommande, oui, le sacrifice de soi, mais aussi la compassion et le contrôle de soi. Car l'ordre des maîtres épéistes a aussi la mission de partager les valeurs de rigueur, d'excellence et de foi.`}
+            pouvoirs={['Esquive de combat', 'Double Coup']}
           />
           <ClassCard
             image="3classe-lionblanc"
@@ -421,12 +354,45 @@ Mais, tel le lion de la jungle, le Lion blanc doit éventuellement retourner se 
             pouvoirs={["Résistance glace +50", "Guérison de poison et paralysie au combat", "Empalement"]}
           />
           <ClassCard
-            image="3classe-garderoyal"
-            name="Garde Royal" tier="Classe 3"
-            description={`Seul le grand lancier qui se démarque par des capacités telles qu'on n'en voit qu'une poignée de cas par siècle peut aspirer aux tests de la garde royale. Ni la foi, ni les tours de magie ne peuvent paver la voie vers ce titre honorifique au sein de l'ordre qui a tenu le front lors du dernier exil du peuple elfique. Non, seulement un entraînement acharné sans égal. Armé de sa fidèle lance qui, dit-on, le suit jusqu'à la couche et vêtu d'une armure impénétrable, le garde royal est un guerrier tout simplement invincible tant sa maîtrise du combat est parfaite. Et derrière cette façade métallique se cache un combattant aux réflexes inégalés, érudit des tactiques militaires et des postures de combat. Une lance n'est pas qu'une arme, dans les mains du garde royal, c'est un outil de parade inégalable. Sur le champ de bataille, le garde royal attire les troupes vers lui et si l'ennemi commet l'erreur de l'ignorer, c'est empalé au bout d'une lance qu'il termine ses jours.
+            image="3classe-gardephoenix"
+            name="Garde Phoenix" tier="Classe 3"
+            description={`Il y a des siècles, Pukarm obtint d'Illuvatar la possibilité de choisir, parmi ses enfants, certains élus. Lorsque le maître des flammes est épaté par la conviction et la rage d'un guerrier sombre et que ce dernier rend l'âme, le corps du guerrier s'effrite en un tas de cendres. L'âme de l'elfe doit alors traverser son lot d'épreuves dans l'au-delà pour mériter une place au sein de l'ordre des Phoenix. Immortel parmi des êtres éternels, le Garde Phoenix est à la fois condamné à vivre éternellement une vie de rage et de guerre et béni par ses nouvelles capacités. Nimbé d'une aura de flammes, ce guerrier marche dans les rangs ennemis pour y semer la destruction avec sa hallebarde qui brûle les forces du mal sans égard à la puissance de l'ennemi, puisqu'il ne craint plus la mort. Lorsqu'enfin son adversaire croit l'avoir vaincu, des siècles de rage animent le phoenix dont le cadavre s'enflamme tel un brasero, répandant une furie ardente autour de lui alors que l'esprit reforme un nouveau corps dans l'antre des Phoenix. Certaines légendes racontent même que certaines armées ennemies auraient abdiqué en apercevant, des heures après avoir tué un de ces guerriers immortels, leur nemesis réapparaître à travers le front des elfes, prêt pour une deuxième ronde.`}
+            pouvoirs={["Résistance feu +50", "Mort et renaissance du Phoenix", "Rage Ardente"]}
+          />
+          <ClassCard
+            image="3classe-epeistedilluvatar"
+            name="Épéiste d'Illuvatar" tier="Classe 3"
+            description={`L'épéiste d'Illuvatar a répondu à l'appel du maître de la foudre, devenant un membre à part entière du Temple d'Illuvatar et défenseur des valeurs elfiques, le Quendi Axan. Pieux combattant au service de la lumière céleste, l'épéiste d'Illuvatar devient à la foi le parangon des valeurs elfiques et le bras meurtrier de la colère divine. Sous les reflets lumineux de son armure aux couleurs du ciel étoilé imbue d'une puissance divine, le guerrier de la foudre avance sur le champ de bataille, sa lame légendaire, Armorhin, à la main, et terrasse les engeances mettant en péril Tyleene, Toyalis et le peuple des éons. La lumière n'ébranle plus ce guerrier, puisque la justice émane de lui telle une sentence mortelle, et il n'est pas rare que la foudre elle-même, inspirée par la puissance de son serviteur, s'abatte là où la lame touche les impies. Ce n'est pas pour rien que les rangs se brisent lorsqu'émerge du front l'épéiste d'Illuvatar.`}
+            pouvoirs={["Résistance lumière +50", "Foudre divine", "Épée Armorhin : dégâts de lumière"]}
+          />
+        </ClassAccordion>
 
-Garde du corps, sentinelle de la cité, protecteur du palais royal, on retrouve ces gardes en devoir dans la cité ou en plein entraînement dans l'arène, appelant à eux des régiments de soldats elfiques entiers, par bravade ou par désir de parfaire leurs techniques, et à chaque fois, ils s'en sortent indemnes.`}
-            pouvoirs={["Empalement", "Bloque Coup hérité"]}
+        <ClassAccordion label="Parcours du lancier">
+          <ClassCard
+            image="1classe-lancier"
+            name="Lancier" tier="Classe 1"
+            description={`L'Heren Nehte, l'ordre des lanciers de Toyalis, fut fondé après la chute d'Ulthuan lorsque certains courageux, devant l'arrivée des forces démoniaques, prirent les armes pour défendre la cité durant l'évacuation. Les lanciers, qui enrichissaient jadis leur connaissance martiale dans le but de fonder un art et une science du combat, portent maintenant cette mission de protéger en assemblant un régiment défensif redoutable, sous la tutelle des grands lanciers.
+
+Bien équipés pour faire face aux assauts, ils héritent de la première ligne, poste aussi honorable que dangereux, servant de barrière de protection entre l'ennemi et les archers et mages elfiques. Vous les verrez parfois user de manœuvres pour rompre l'assaut ennemi et dérouter l'adversaire avec la portée de leur arme.`}
+            pouvoirs={[]}
+          />
+          <ClassCard
+            image="2classe-cavalier"
+            name="Cavalier" tier="Classe 2"
+            description={`Les cavaliers développent avec leur monture un lien puissant, empreint d'un respect et de codes transmis depuis des millénaires. Le cheval et l'elfe deviennent alors inséparables, capables de communiquer à travers des signes subtils que même les druides n'arrivent à déchiffrer.
+
+Épousant la vitesse de leur monture, les cavaliers de l'armée elfique sont les experts de la reconnaissance et des frappes éclair. La vivacité des montures elfiques font l'objet de maintes légendes, certains affirmant avoir vu les sabots galoper sur le vent lui-même pour atteindre des vitesses inégalées afin de surprendre les forces ennemies ou livrer un message le plus rapidement possible.
+
+Bref, l'ordre des cavaliers possède un aura bien particulier. Celui d'une relation sincère entre l'elfe et la bête et d'une rapidité inégalée sur Tyleene.`}
+            pouvoirs={['Combat monté', 'Charge']}
+          />
+          <ClassCard
+            image="2classe-grandlancier"
+            name="Grand Lancier" tier="Classe 2"
+            description={`Aucune muraille n'est plus étanche que la ligne des grands lanciers. Ces maîtres de la lance représentent l'apothéose de la défense elfique. Puissants, agiles et dotés d'un sens aigu du combat, les grands lanciers sont capables de soutenir les assauts répétés et de parer tout en frappant l'ennemi. Ils manient leur imposant outil de guerre avec la grâce d'un finelame, parant les coups provenant de tous côtés, imperturbables défenseurs de l'armée millénaire.
+
+Hors du champ de bataille, ils deviennent aussi des figures qui imposent le respect et la retenue. Il faut dire que leur rôle au sein de l'armée demande un sang froid et une patience sans égale, même parmi les êtres millénaires. Sur le champ de bataille, ils sont, oui, le rempart qui protège des assauts, mais il n'est pas rare, lorsque le combat se calme, de les voir porter main forte aux soigneurs, guettant du coin de l'oeil l'arrivée de la prochaine salve.`}
+            pouvoirs={['Blocage de lance', 'Bloque Coup']}
           />
           <ClassCard
             image="3classe-cavalierdudragon"
@@ -437,12 +403,41 @@ Une telle puissance attire inévitablement l'admiration, même chez les Elfes, q
             pouvoirs={["Immolation du dragon", "Charge montée"]}
           />
           <ClassCard
-            image="3classe-pretredilluvatar"
-            name="Prêtre d'Illuvatar" tier="Classe 3"
-            description={`Le prêtre d'Illuvatar représente la foi la plus pure du peuple elfique, véritable avatar du Créateur sur Tyleene. Par sa main, le ciel se déferle, laissant s'abattre la foudre, la lumière et la grêle sur les immondices qui envahissent Tyleene. À lui seul, le prêtre du Père de la foudre peut abattre une armée entière, canalisant Sa volonté divine en brûlant quelques saphirs et en psalmodiant d'anciennes prières léguées par Illuvatar lui-même!
+            image="3classe-garderoyal"
+            name="Garde Royal" tier="Classe 3"
+            description={`Seul le grand lancier qui se démarque par des capacités telles qu'on n'en voit qu'une poignée de cas par siècle peut aspirer aux tests de la garde royale. Ni la foi, ni les tours de magie ne peuvent paver la voie vers ce titre honorifique au sein de l'ordre qui a tenu le front lors du dernier exil du peuple elfique. Non, seulement un entraînement acharné sans égal. Armé de sa fidèle lance qui, dit-on, le suit jusqu'à la couche et vêtu d'une armure impénétrable, le garde royal est un guerrier tout simplement invincible tant sa maîtrise du combat est parfaite. Et derrière cette façade métallique se cache un combattant aux réflexes inégalés, érudit des tactiques militaires et des postures de combat. Une lance n'est pas qu'une arme, dans les mains du garde royal, c'est un outil de parade inégalable. Sur le champ de bataille, le garde royal attire les troupes vers lui et si l'ennemi commet l'erreur de l'ignorer, c'est empalé au bout d'une lance qu'il termine ses jours.
 
-Le Temple d'Illuvatar est l'institution la plus influente du peuple elfique, présent au sein du conseil royal, du palais de justice, de la bibliothèque, de l'armée… bref, partout. Le prêtre d'Illuvatar devient donc, en plus d'un représentant de la foi elfique, un des êtres les plus influents du peuple du Créateur.`}
-            pouvoirs={["Résistance lumière +50", "Sorts divins d'Illuvatar les plus puissants"]}
+Garde du corps, sentinelle de la cité, protecteur du palais royal, on retrouve ces gardes en devoir dans la cité ou en plein entraînement dans l'arène, appelant à eux des régiments de soldats elfiques entiers, par bravade ou par désir de parfaire leurs techniques, et à chaque fois, ils s'en sortent indemnes.`}
+            pouvoirs={["Empalement", "Bloque Coup hérité"]}
+          />
+        </ClassAccordion>
+
+        <ClassAccordion label="Parcours du mage">
+          <ClassCard
+            image="1classe-mage"
+            name="Mage" tier="Classe 1"
+            description={`L'Heren Istarion est l'ordre de magie le plus ancien, aussi vieux que la magie elle-même. À l'ère d'Ulthuan, les mages accomplissaient de grandes découvertes et firent avancer divers domaines de connaissance elfique. Lorsque vint le temps de se défendre contre les forces du mal, l'ordre changea de vocation, cherchant maintenant à former les apprentis mages explorant les voies sacrées des arcanes.
+
+Aujourd'hui, par leur foi et leur profonde connaissance des forces de l'univers, les mages occupent des rôles d'influence et perfectionnent leur capacité à canaliser les énergies élémentaires de Tyleene.
+
+Le parcours des mages n'est jamais linéaire. Vous les verrez autant dans les bibliothèques, les salles d'audience, les temples et les guildes pour s'abreuver du savoir du monde que dans les forêts de Tyleene pour étudier et cueillir les réactifs nécessaires à leurs nombreux sortilèges, exemple bien concret de leur polyvalence. Ils manient autant la foudre que le feu et la glace, peuvent guérir et soigner et savent exprimer leur potentiel autant sur un champ de bataille que lorsqu'ils communient avec les dieux et la nature.`}
+            pouvoirs={['Sorts magiques elfiques']}
+          />
+          <ClassCard
+            image="2classe-druide"
+            name="Druide" tier="Classe 2"
+            description={`Les druides sont portés par une vision du monde et de la nature qui leur est propre. Leur vaste connaissance des phénomènes naturels et des cycles de la mort et de la vie en font des êtres spéciaux en communion particulière avec Gaia.
+
+Ils demeurent ancrés dans la vie de Toyalis. Ils deviendront de sages philosophes, des soigneurs compétents ou des combattants-magiciens redoutables. En effet, s'ils sont capables d'une compassion sans limites, ils peuvent aussi se laisser habiter d'une rage redoutable lorsque vient le temps de défendre les grands principes druidiques et la vie elle-même! Manipulant le saphir, l'émeraude, le diamant et le rubis, ils insuffleront leur foi dans leurs sortilèges pour faire déferler les éléments eux-mêmes sur l'ennemi, appelant parfois les gardiens ancestraux à leurs côtés ou canalisant en eux-même la furie du combat, s'armant de leur bâton de marche devenu un sceptre de combat ou encore de griffes et de crocs acérés. Car telle est la puissance de la nature!`}
+            pouvoirs={['Sorts druidiques (nature)']}
+          />
+          <ClassCard
+            image="2classe-hautmage"
+            name="Haut Mage" tier="Classe 2"
+            description={`Certains mages reçoivent, au terme de leur parcours académique, la possibilité de rejoindre les rangs des hauts-mages sous la tutelle du temple d'Illuvatar. Les rares élus parviendront à découvrir les secrets anciens légués par les divinités lors de l'ère de la cohabitation avec les dieux et deviendront des membres influents des différentes sphères du royaume des elfes.
+
+Leur présence sur le champ de bataille sera vite remarquée, car le ciel se couvrira rapidement de nuages chargés d'électricité. Les enseignements reçus par le Temple leur permettent en effet de se spécialiser dans la voie de la foudre, manipulant le saphir pour en faire des usages multiples. Certains se couvrent d'énergie électrique pour punir ceux qui s'en approchent ou même exploiter la vitesse de l'éclair pour éviter les coups, transformant parfois même leurs membres en la foudre elle-même, alors que d'autres manipuleront les nuages pour faire tomber la foudre elle-même sur ceux qui seront assez fous pour maintenir les rangs ennemis devant la colère d'Illuvatar.`}
+            pouvoirs={["Sorts avancés de foudre", "Sort Mouvement Rapide", "Sort Vengeance d'Illuvatar"]}
           />
           <ClassCard
             image="3classe-discipledegaia"
@@ -451,6 +446,14 @@ Le Temple d'Illuvatar est l'institution la plus influente du peuple elfique, pr�
 
 Lorsqu'il faut agir, le disciple n'hésite pas et prend parfois les armes (son fidèle bâton) pour attaquer ou encore pour se défendre lorsqu'il soigne les soldats blessés. Et lorsque la situation le demande, le disciple combine la furie de tous les éléments et de tous les serviteurs de la nature réunis, les divinités élémentaires elles-mêmes apportant leur soutien au disciple. Terre, feu, eau et air se combinent dans une rage contrôlée par le disciple, maître des mots de pouvoir ancestraux et investi de la foi, secouant Tyleene elle-même dans un spasme de défense meurtrier.`}
             pouvoirs={["Sorts druidiques suprêmes", "Pierre d'Âme : restaure tous les HP"]}
+          />
+          <ClassCard
+            image="3classe-pretredilluvatar"
+            name="Prêtre d'Illuvatar" tier="Classe 3"
+            description={`Le prêtre d'Illuvatar représente la foi la plus pure du peuple elfique, véritable avatar du Créateur sur Tyleene. Par sa main, le ciel se déferle, laissant s'abattre la foudre, la lumière et la grêle sur les immondices qui envahissent Tyleene. À lui seul, le prêtre du Père de la foudre peut abattre une armée entière, canalisant Sa volonté divine en brûlant quelques saphirs et en psalmodiant d'anciennes prières léguées par Illuvatar lui-même!
+
+Le Temple d'Illuvatar est l'institution la plus influente du peuple elfique, présent au sein du conseil royal, du palais de justice, de la bibliothèque, de l'armée… bref, partout. Le prêtre d'Illuvatar devient donc, en plus d'un représentant de la foi elfique, un des êtres les plus influents du peuple du Créateur.`}
+            pouvoirs={["Résistance lumière +50", "Sorts divins d'Illuvatar les plus puissants"]}
           />
         </ClassAccordion>
 
