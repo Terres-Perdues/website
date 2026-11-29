@@ -10,7 +10,7 @@ export default function Page() {
       <ContentPage
         title="Évolutions"
         subtitle="Systèmes"
-        image={assetPath('/backgrounds/Accueil-arriere-plan-Toyalis.jpg')}
+        image={assetPath('/backgrounds/evolutions.png')}
         imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },

@@ -10,7 +10,7 @@ export default function Page() {
       <ContentPage
         title="Règlements"
         subtitle="Général"
-        image={assetPath('/backgrounds/inscription.png')}
+        image={assetPath('/backgrounds/reglements.jpg')}
         imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
