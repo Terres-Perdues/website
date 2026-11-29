@@ -69,12 +69,16 @@ export default function Page() {
       <ContentPage
         title="Métiers"
         subtitle="Systèmes"
+        image={assetPath('/backgrounds/Nain-page-derace.png')}
+        imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
           { label: 'Systèmes' },
           { label: 'Métiers' },
         ]}
-        bottomContent={
+        // La grille des métiers s'affiche directement sous le titre, sur toute la largeur restante
+        leftColumnMaxWidth="none"
+        leftText={
           <div
             style={{
               display: 'grid',

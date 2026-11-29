@@ -23,6 +23,8 @@ interface ContentPageProps {
   rightTextOffset?: number
   /** Espace fixe (px) entre la zone d'intro et extraText, avec clear: both. Sinon : espacement par défaut */
   extraTextGap?: number
+  /** Largeur max de la colonne du titre (défaut 400px). 'none' pour qu'elle prenne toute la place restante */
+  leftColumnMaxWidth?: number | 'none'
   children?: React.ReactNode
 }
 
@@ -40,6 +42,7 @@ export default function ContentPage({
   rightTextMaxWidth = 400,
   rightTextOffset = 115,
   extraTextGap,
+  leftColumnMaxWidth = 400,
   children,
 }: ContentPageProps) {
   return (
@@ -93,7 +96,7 @@ export default function ContentPage({
         )}
 
         {/* Colonne 2 - Titre, sous-titre, texte intro */}
-        <div style={{ width: '100%', maxWidth: 400 }}>
+        <div style={{ width: '100%', maxWidth: leftColumnMaxWidth }}>
           <h1
             className="font-title leading-tight mb-2"
             style={{ fontSize: '3rem', color: '#425d34' }}
@@ -120,21 +123,23 @@ export default function ContentPage({
           )}
         </div>
 
-        {/* Colonne 3 - Corps de texte */}
-        <div
-          className="md:pt-[var(--right-offset)]"
-          style={{ width: '100%', maxWidth: rightTextMaxWidth, ['--right-offset' as string]: `${rightTextOffset}px` }}
-        >
-          {rightText && (
-            <div
-              className="font-body leading-relaxed"
-              style={{ fontSize: 15, color: '#2a2a2a' }}
-            >
-              {rightText}
-            </div>
-          )}
-          {children}
-        </div>
+        {/* Colonne 3 - Corps de texte (affichée seulement si elle a du contenu) */}
+        {(rightText || children) && (
+          <div
+            className="md:pt-[var(--right-offset)]"
+            style={{ width: '100%', maxWidth: rightTextMaxWidth, ['--right-offset' as string]: `${rightTextOffset}px` }}
+          >
+            {rightText && (
+              <div
+                className="font-body leading-relaxed"
+                style={{ fontSize: 15, color: '#2a2a2a' }}
+              >
+                {rightText}
+              </div>
+            )}
+            {children}
+          </div>
+        )}
 
       </div>
 

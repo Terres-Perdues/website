@@ -35,7 +35,7 @@ const navItems = [
     label: 'Systèmes',
     href: '/systemes',
     children: [
-      { label: 'Évolutions', href: '/systemes/evolutions' },
+      { label: 'Points de grade', href: '/systemes/points-de-grade' },
       { label: 'Métiers', href: '/systemes/metiers' },
       { label: 'Territoires', href: '/systemes/territoires' },
       { label: 'Religions', href: '/systemes/religions' },

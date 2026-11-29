@@ -55,7 +55,7 @@ export default function Page() {
       <ContentPage
         title="Les Humains"
         subtitle="Royaumes"
-        image={assetPath('/backgrounds/Zeidenburg.jpg')}
+        image={assetPath('/backgrounds/Humains-race-2.png')}
         imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
