@@ -64,12 +64,21 @@ export default function Sidebar() {
       style={{ width: '590px', backgroundColor: '#3d572f' }}
     >
       {/* Logo */}
-      <Link href="/" className="flex hover:opacity-85 transition-opacity" style={{ padding: '90px 90px 90px' }}>
+      {/* Haut du logo aligné sur celui des pages internes (--home-logo-top, voir globals.css).
+          Taille : 381×198 (390×202 d'origine, -5 % puis +3 %).
+          Le padding du bas fixe l'espace entre le bas du logo et le menu : 100px. */}
+      <Link
+        href="/"
+        className="flex hover:opacity-85 transition-opacity"
+        style={{
+          padding: 'var(--home-logo-top) 0 100px var(--home-logo-left)',
+        }}
+      >
         <Image
           src={assetPath('/svg/TP-logo-accueil.svg')}
           alt="Terres Perdues - Accueil"
-          width={390}
-          height={390}
+          width={381}
+          height={198}
           className="object-contain"
           priority
         />

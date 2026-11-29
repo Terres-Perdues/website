@@ -51,6 +51,31 @@
   }
 }
 
+/*
+ * Position verticale du logo de l'accueil (barre latérale), alignée sur le haut
+ * du logo des pages internes (barre du haut).
+ * Haut visible du logo interne à l'écran : (hauteur barre - 102) / 2 + 8,5 px de marge du SVG,
+ * multiplié par le zoom de la barre. La barre latérale étant réduite à 75 % sous 2400px,
+ * on divise par 0,75 pour obtenir la valeur à mettre dans la barre latérale.
+ */
+/*
+ * Position horizontale (--home-logo-left) : alignée sur le bord gauche du logo interne,
+ * soit le padding de 70px de la barre du haut (52,5px à l'écran quand elle est zoomée à 0,75).
+ */
+:root {
+  --home-logo-top: 57.5px; /* 2400px+ : barre 200px, pas de réduction */
+  --home-logo-left: 70px;
+}
+@media (max-width: 2399px) {
+  :root { --home-logo-top: 76.7px; --home-logo-left: 93.3px; } /* 57,5 / 0,75 ; 70 / 0,75 */
+}
+@media (max-width: 1999px) {
+  :root { --home-logo-top: 60px; --home-logo-left: 93.3px; } /* barre 175px : 45 / 0,75 ; 70 / 0,75 */
+}
+@media (max-width: 1699px) {
+  :root { --home-logo-top: 45px; --home-logo-left: 70px; } /* zoom 0,75 : 33,75 / 0,75 ; 52,5 / 0,75 */
+}
+
 @media (max-width: 1299px) {
   .desktop-nav {
     display: none !important;
@@ -96,6 +121,11 @@ body {
     @apply font-title font-semibold text-gold-tp hover:text-gold-light transition-colors duration-200 cursor-pointer;
     font-size: 32px;
     line-height: 35px;
+  }
+
+  /* Menu principal de l'accueil (barre latérale) : hauteur de ligne +5 % (35px → 36.75px) */
+  .sidebar-responsive .nav-section {
+    line-height: 36.75px;
   }
 
   .nav-subitem {
