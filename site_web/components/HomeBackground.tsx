@@ -20,6 +20,16 @@ const scenes = [
     tag: assetPath('/svg/Tag-accueil-Toyalis.svg'),
     alt: 'Toyalis',
   },
+  {
+    bg: assetPath('/backgrounds/Accueil-arriere-plan-Vanderroche.png'),
+    tag: assetPath('/svg/Tag-accueil-Vanderroche.svg'),
+    alt: 'Vanderroche',
+  },
+  {
+    bg: assetPath('/backgrounds/Accueil-arriere-plan-mine-nain.png'),
+    tag: assetPath('/svg/Tag-accueil-mine-nain.svg'),
+    alt: 'Mine naine',
+  },
 ]
 
 export default function HomeBackground() {

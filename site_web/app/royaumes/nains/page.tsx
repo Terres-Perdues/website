@@ -55,7 +55,7 @@ export default function Page() {
       <ContentPage
         title="Les Nains"
         subtitle="Royaumes"
-        image={assetPath('/backgrounds/Nain-page-derace.png')}
+        image={assetPath('/backgrounds/Nains-page-3.png')}
         imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
