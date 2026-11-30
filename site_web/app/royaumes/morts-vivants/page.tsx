@@ -334,7 +334,7 @@ On raconte ainsi qu'affronter une Lame de sang rapidement est dangereux, mais qu
             ]}
           />
           <ClassCard
-            image="3-momie-3" imageExt="png"
+            image="3-momie-v2" imageExt="png"
             name="Momie" tier="Classe 3"
             description={`La Momie est l'une des rares Nécrophages à avoir mené sa quête jusqu'à son terme. La chair a de nouveau recouvert ses os et son corps a repris les traits qu'il possédait autrefois. Seuls son teint cadavérique et quelques marques laissées par la mort rappellent encore ce qu'elle est réellement.
 
