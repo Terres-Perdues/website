@@ -52,26 +52,46 @@ const scenes = [
   },
 ]
 
+// Mélange de Fisher-Yates : renvoie les indices des scènes dans un ordre aléatoire
+function melanger(eviterEnPremier?: number): number[] {
+  const ordre = scenes.map((_, i) => i)
+  for (let i = ordre.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[ordre[i], ordre[j]] = [ordre[j], ordre[i]]
+  }
+  // Évite de rejouer deux fois de suite la même scène entre deux tours
+  if (eviterEnPremier !== undefined && ordre.length > 1 && ordre[0] === eviterEnPremier) {
+    ;[ordre[0], ordre[1]] = [ordre[1], ordre[0]]
+  }
+  return ordre
+}
+
 export default function HomeBackground() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null)
   const [animKeys, setAnimKeys] = useState<number[]>(scenes.map(() => 0))
 
+  // Ordre mélangé à chaque visite : toutes les scènes passent une fois avant qu'une scène revienne,
+  // puis un nouvel ordre est tiré pour le tour suivant.
   useEffect(() => {
-    setActiveIndex(Math.floor(Math.random() * scenes.length))
-  }, [])
+    let ordre = melanger()
+    let position = 0
 
-  useEffect(() => {
-    if (activeIndex === null) return
-    setAnimKeys((prev) => prev.map((k, i) => (i === activeIndex ? k + 1 : k)))
+    const afficher = (index: number) => {
+      setActiveIndex(index)
+      setAnimKeys((k) => k.map((v, i) => (i === index ? v + 1 : v)))
+    }
+
+    afficher(ordre[0])
     const timer = setInterval(() => {
-      setActiveIndex((prev) => {
-        const next = ((prev ?? 0) + 1) % scenes.length
-        setAnimKeys((k) => k.map((v, i) => (i === next ? v + 1 : v)))
-        return next
-      })
+      position++
+      if (position >= ordre.length) {
+        ordre = melanger(ordre[ordre.length - 1])
+        position = 0
+      }
+      afficher(ordre[position])
     }, 6000)
     return () => clearInterval(timer)
-  }, [activeIndex === null])
+  }, [])
 
   return (
     <div className="relative w-full h-full">
