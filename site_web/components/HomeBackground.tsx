@@ -16,7 +16,7 @@ const scenes = [
     alt: 'Khislev',
   },
   {
-    bg: assetPath('/backgrounds/Accueil-arriere-plan-Toyalis.jpg'),
+    bg: assetPath('/backgrounds/Accueil-arriere-plan-Toyalis-v3.jpg'),
     tag: assetPath('/svg/Tag-accueil-Toyalis.svg'),
     alt: 'Toyalis',
   },
@@ -29,6 +29,26 @@ const scenes = [
     bg: assetPath('/backgrounds/Accueil-arriere-plan-mine-nain.png'),
     tag: assetPath('/svg/Tag-accueil-mine-nain.svg'),
     alt: 'Mine naine',
+  },
+  {
+    bg: assetPath('/backgrounds/Accueil-arriere-plan-zeidenburg.jpg'),
+    tag: assetPath('/svg/Tag-accueil-zeidenburg.svg'),
+    alt: 'Zeidenburg',
+  },
+  {
+    bg: assetPath('/backgrounds/Accueil-arriere-plan-Charna.jpg'),
+    tag: assetPath('/svg/Tag-accueil-Charna.svg'),
+    alt: 'Charnaggen Morngha',
+  },
+  {
+    bg: assetPath('/backgrounds/Accueil-arriere-plan-gnashrak.jpg'),
+    tag: assetPath('/svg/Tag-accueil-gnashrak.svg'),
+    alt: 'Gnashrak',
+  },
+  {
+    bg: assetPath('/backgrounds/Accueil-arriere-plan-sablonon.jpg'),
+    tag: assetPath('/svg/Tag-accueil-sablonon.svg'),
+    alt: 'Sablonon',
   },
 ]
 
