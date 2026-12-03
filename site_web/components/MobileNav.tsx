@@ -12,7 +12,7 @@ const navigation = [
     href: '/general',
     children: [
       { label: 'Règlements', href: '/general/reglements' },
-      { label: 'Inscriptions', href: '/inscriptions' },
+      { label: 'Inscription/téléchargement', href: '/inscriptions' },
       { label: 'Équipe et remerciements', href: '/general/equipe' },
     ],
   },
