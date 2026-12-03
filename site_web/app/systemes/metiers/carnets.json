@@ -1,0 +1,2853 @@
+{
+  "accueil": {
+    "surtitre": "Savoirs & savoir-faire",
+    "titre": "À chaque main, son métier.",
+    "accroche": "Quatorze maîtres artisans vous ouvrent les portes de leur atelier.",
+    "citation": "« Entre donc. Tu trouveras ici des mains couvertes de suie, des doigts tachés d’encre et quelques tabliers qu’il vaut mieux ne pas examiner de trop près. Chacun de nos maîtres a accepté de t’enseigner les premiers gestes de son métier. Écoute-les avant de dépenser tes dernières pièces en matériaux. »",
+    "citationSurtitre": "Bienvenue en apprentissage",
+    "grilleSurtitre": "Les ateliers des Terres Perdues",
+    "grilleTitre": "Choisissez votre voie",
+    "grilleTexte": "Du premier outil aux premiers ouvrages, apprenez auprès de ceux qui les façonnent.",
+    "lienCarte": "Ouvrir le carnet",
+    "basesSurtitre": "La première leçon",
+    "basesTitre": "Avant votre premier ouvrage",
+    "bases": [
+      {
+        "type": "p",
+        "segments": [
+          {
+            "texte": "« Commence par choisir ton métier avec la "
+          },
+          {
+            "texte": "fiche d’inscription pour les métiers",
+            "gras": true
+          },
+          {
+            "texte": ". Réfléchis bien : un changement réel, y compris ton premier choix, ramène à "
+          },
+          {
+            "texte": "25 % les neuf compétences artisanales concernées",
+            "gras": true
+          },
+          {
+            "texte": " : Alchemy, Bowcraft, Tinkering, Carpentry, Tailoring, Blacksmithing, Inscription, Herding et Taming. Reprendre le métier que tu exerces déjà conserve tes acquis. Certaines voies naines de forge et de runes ont leur propre accès à l’artisanat et ne passent pas par cette fiche."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "segments": [
+          {
+            "texte": "Dans nos carnets, un seuil de 25 % signifie que tu peux entreprendre l’ouvrage avec cette compétence. Il ne promet jamais vingt-cinq réussites sur cent, ni une réussite certaine. Tes matériaux, tes outils et les autres prérequis doivent également être réunis."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "segments": [
+          {
+            "texte": "L’apprentissage vient des "
+          },
+          {
+            "texte": "tentatives menées à leur terme",
+            "gras": true
+          },
+          {
+            "texte": ", réussies ou manquées. Ouvrir un menu, manquer d’ingrédients ou abandonner un travail ne suffit pas. Un ouvrage terminé donne une occasion d’apprendre, pas la certitude de progresser. Ta classe et tes plafonds de compétences comptent aussi."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "segments": [
+          {
+            "texte": "Enfin, lis bien le nom des matières : peau entière, peau découpée, tissu, bois commun et bois précieux ne se remplacent pas à volonté. Acheter la bonne matière à un voisin est souvent le premier geste d’un artisan avisé. »"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "italique": true,
+        "segments": [
+          {
+            "texte": "Les maîtres présentés ici sont des personnages narratifs. Leur race illustre leur voix et ne définit pas à elle seule les conditions d’accès au métier."
+          }
+        ]
+      }
+    ]
+  },
+  "metiers": [
+    {
+      "slug": "fabricant-armes",
+      "titre": "Fabricant d’armes",
+      "maitre": "Borin Brisefers, Nain",
+      "resume": "Armes de métal et accessoires de forge",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Borin Brisefers, maître artisan nain",
+      "accroche": "Armes de métal et accessoires de forge",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Approche de l’enclume, mais garde ta manche loin des braises. Une lame commence bien avant son premier combat : elle commence dans le choix du lingot et la patience de celui qui le frappe. Ici, tu apprendras à faire des couteaux, des dagues, des épées, des haches, des masses et bien d’autres armes. Notre forge produit aussi certains outils et accessoires métalliques."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "On me dit forgeron dans la conversation. Pour choisir ton métier, cherche bien "
+            },
+            {
+              "texte": "Fabricant d’armes",
+              "gras": true
+            },
+            {
+              "texte": " ; la classe naine appelée Forgeron suit sa propre voie. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "preparer-ta-forge",
+          "texte": "Préparer ta forge"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Procure-toi un "
+            },
+            {
+              "texte": "marteau de forgeron",
+              "gras": true
+            },
+            {
+              "texte": ", des lingots et l’accès à une "
+            },
+            {
+              "texte": "forge et une enclume proches",
+              "gras": true
+            },
+            {
+              "texte": ". Garde les ingrédients sur toi. Utilise ton marteau sur le métal, puis choisis l’ouvrage dans le menu. Certaines recettes d’accessoires demandent en plus des outils de bricolage : le marteau ne remplace pas tous les outils de l’atelier. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ce-qui-fait-progresser-ta-main",
+          "texte": "Ce qui fait progresser ta main"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« "
+            },
+            {
+              "texte": "Blacksmithing",
+              "gras": true
+            },
+            {
+              "texte": ", la forge, est ton savoir principal. "
+            },
+            {
+              "texte": "ArmsLore",
+              "gras": true
+            },
+            {
+              "texte": ", la connaissance des armes, peut également progresser grâce aux aides du métier ; ne la confonds pas avec le seuil de forge demandé par une recette. Ta "
+            },
+            {
+              "texte": "Force",
+              "gras": true
+            },
+            {
+              "texte": " est la caractéristique la plus favorisée par le bonus de fabrication de la forge ; Dextérité et Intelligence y ont une part plus petite."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Termine tes essais. Même une pièce ratée peut t’apprendre quelque chose, mais aucune hausse n’est promise à chaque coup de marteau. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "tes-premiers-ouvrages",
+          "texte": "Tes premiers ouvrages"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Voici trois travaux à tenter dès tes 25 % de forge. Les quantités sont celles d’un ouvrage ; prépare une réserve pour les ratés. »"
+            }
+          ]
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Forge minimale",
+            "Matières à réunir"
+          ],
+          "lignes": [
+            [
+              "Dague en fer",
+              "24,7 %",
+              "3 lingots de fer"
+            ],
+            [
+              "Dague de jet en fer",
+              "24,7 %",
+              "3 lingots de fer"
+            ],
+            [
+              "Couteau de boucher en fer",
+              "25 %",
+              "1 lingot de fer et 1 bûche de bouleau"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Pour commencer, prends trois lingots, ouvre la rubrique des armes de fer et choisis la dague. Ne confonds pas la dague de jet avec sa sœur destinée à la main : leur usage diffère même si leur coût est identique. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-borin",
+          "texte": "Le conseil de Borin"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Le métal précieux viendra plus tard. Une recette qui ressemble à celle du fer peut demander davantage de maîtrise dans un autre métal. Vérifie aussi à qui tu destines ton arme : savoir la fabriquer ne donne pas à son acheteur la force ou la classe nécessaires pour la porter. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "armurier",
+      "titre": "Armurier",
+      "maitre": "Dagna Rivet-de-Fer, Naine",
+      "resume": "Boucliers et protections métalliques",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Dagna Rivet-de-Fer, maîtresse artisane naine",
+      "accroche": "Boucliers et protections métalliques",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Borin aime raconter comment ses lames percent les cuirasses. Moi, je travaille pour ceux qui sont à l’intérieur. Installe-toi : nous allons donner une forme au métal qui laisse son porteur revenir vivant."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "L’Armurier façonne des "
+            },
+            {
+              "texte": "boucliers, casques et pièces d’armure métalliques",
+              "gras": true
+            },
+            {
+              "texte": ", depuis les premiers ouvrages de fer jusqu’aux ensembles de métaux plus exigeants. Les protections de cuir appartiennent surtout à l’atelier du Taxidermiste. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ton-necessaire",
+          "texte": "Ton nécessaire"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Il te faut un "
+            },
+            {
+              "texte": "marteau de forgeron",
+              "gras": true
+            },
+            {
+              "texte": ", une "
+            },
+            {
+              "texte": "forge",
+              "gras": true
+            },
+            {
+              "texte": ", une "
+            },
+            {
+              "texte": "enclume",
+              "gras": true
+            },
+            {
+              "texte": " et les matériaux de ta pièce. Utilise le marteau sur tes lingots, puis ouvre les rubriques d’armurerie. Garde aussi du bois lorsque tu entreprends un bouclier renforcé. Certains accessoires réclament leurs outils supplémentaires. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "tes-aptitudes",
+          "texte": "Tes aptitudes"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Développe "
+            },
+            {
+              "texte": "Blacksmithing",
+              "gras": true
+            },
+            {
+              "texte": " pour réaliser tes pièces et "
+            },
+            {
+              "texte": "ArmsLore",
+              "gras": true
+            },
+            {
+              "texte": " pour la connaissance des armes et protections. Le métier possède des aides de progression pour ces deux compétences ; elles ne montent pas nécessairement ensemble. Le bonus de caractéristiques de la forge favorise surtout la "
+            },
+            {
+              "texte": "Force",
+              "gras": true
+            },
+            {
+              "texte": ", puis la Dextérité et, plus modestement, l’Intelligence."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Un seuil atteint permet de tenter une pièce. Il ne rend pas ton métal docile à tous les coups. Tes essais terminés, réussis ou échoués, peuvent te faire progresser. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "trois-boucliers-pour-commencer",
+          "texte": "Trois boucliers pour commencer"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Forge minimale",
+            "Matières à réunir"
+          ],
+          "lignes": [
+            [
+              "Petit bouclier en fer",
+              "25 %",
+              "6 lingots de fer"
+            ],
+            [
+              "Bouclier rond en fer",
+              "30,2 %",
+              "10 lingots de fer"
+            ],
+            [
+              "Bouclier rond de métal en fer",
+              "35,3 %",
+              "14 lingots de fer"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Avec tes premiers 25 %, commence par le petit bouclier en fer : réunis six lingots et sélectionne-le dans la rubrique des boucliers. Les deux modèles ronds seront tes prochains objectifs. C’est un parcours raisonnable avant de consacrer tout ton stock à un plastron. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-dagna",
+          "texte": "Le conseil de Dagna"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Demande toujours à ton client ce qu’il peut porter. Une belle armure trop lourde pour lui ne le protégera pas davantage au fond d’un coffre. Et ne vends pas la somme des protections inscrites sur chaque pièce comme si elle était la protection finale du combattant : un ensemble se juge une fois porté. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fabricant-arcs",
+      "titre": "Fabricant d’arcs",
+      "maitre": "Eryndel, Elfe",
+      "resume": "Arcs, arbalètes et composants d’archerie",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Eryndel, maître artisan elfe",
+      "accroche": "Arcs, arbalètes et composants d’archerie",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Pose ce bois contre la lumière. Vois-tu son fil ? C’est lui que ta lame doit suivre. Un arc mal taillé apprend vite à son fabricant que le bois a une mémoire."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Nous façonnons des "
+            },
+            {
+              "texte": "arcs, arbalètes et composants d’archerie",
+              "gras": true
+            },
+            {
+              "texte": ", puis des armes utilisant des essences de bois particulières. Certaines créations avancées associent le bois à des matières élémentaires. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "la-premiere-taille",
+          "texte": "La première taille"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Munis-toi d’une "
+            },
+            {
+              "texte": "dague ou d’un couteau permettant de tailler le bois",
+              "gras": true
+            },
+            {
+              "texte": ". Utilise la lame sur des bûches dans ton sac pour ouvrir le menu. Pour un arc, prévois une "
+            },
+            {
+              "texte": "corde d’arc",
+              "gras": true
+            },
+            {
+              "texte": " ; pour la petite arbalète présentée ici, du "
+            },
+            {
+              "texte": "fil de fer",
+              "gras": true
+            },
+            {
+              "texte": ". Le Couturier et le Bricoleur seront de bons voisins. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "lil-et-la-main",
+          "texte": "L’œil et la main"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Ta compétence principale est "
+            },
+            {
+              "texte": "Bowcraft",
+              "gras": true
+            },
+            {
+              "texte": ", la fabrication d’arcs. La "
+            },
+            {
+              "texte": "Dextérité",
+              "gras": true
+            },
+            {
+              "texte": " est la caractéristique dominante de son bonus de fabrication ; Force et Intelligence y contribuent moins. Certaines aides de notre métier peuvent aussi développer ArmsLore."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Pratiquer le tir à l’arc n’est pas fabriquer un arc : ne confonds pas Archery et Bowcraft. Pour apprendre l’ouvrage, mène tes fabrications à leur terme. Une tentative ratée peut aussi servir à ta progression. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ton-premier-catalogue",
+          "texte": "Ton premier catalogue"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Bowcraft minimal",
+            "Matières à réunir"
+          ],
+          "lignes": [
+            [
+              "Arc de pratique",
+              "23,1 %",
+              "14 bûches de bouleau et 1 corde d’arc"
+            ],
+            [
+              "Arc",
+              "32,1 %",
+              "14 bûches de bouleau et 1 corde d’arc"
+            ],
+            [
+              "Petite arbalète",
+              "33,8 %",
+              "12 bûches de bouleau et 1 fil de fer"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« À 25 %, commence par l’"
+            },
+            {
+              "texte": "arc de pratique",
+              "gras": true
+            },
+            {
+              "texte": ", dans les arcs ordinaires. Les deux autres ouvrages seront tes premiers objectifs après quelques progrès. Leur coût proche ne signifie pas une difficulté identique. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-deryndel",
+          "texte": "Le conseil d’Eryndel"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Achète le bois nommé par la recette. Une essence rare n’est pas un substitut universel au bouleau. Et vérifie les munitions de l’arme que tu comptes offrir : un bel arc sans flèches fait surtout une belle histoire au coin du feu. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "menuisier",
+      "titre": "Menuisier",
+      "maitre": "Maël Aubier, Humain",
+      "resume": "Meubles, contenants, portes et armes de bois",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Maël Aubier, maître artisan humain",
+      "accroche": "Meubles, contenants, portes et armes de bois",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Assieds-toi. Oui, cette chaise est de moi ; elle a survécu à trois déménagements et à un Nain contrarié. Le bois fait vivre une maison autant qu’il équipe un voyageur."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Nous fabriquons des "
+            },
+            {
+              "texte": "meubles, coffres, portes, pièces d’assemblage et armes de bois",
+              "gras": true
+            },
+            {
+              "texte": ". Certains ouvrages mêlent planches, métal et petites fournitures : garde de bonnes relations avec le Bricoleur. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "installer-ton-etabli",
+          "texte": "Installer ton établi"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Commence avec une "
+            },
+            {
+              "texte": "scie de menuiserie",
+              "gras": true
+            },
+            {
+              "texte": " et des bûches ou planches adaptées à ta recette. Utilise la scie sur le matériau pour ouvrir le menu de travail. Les ouvrages assemblés pourront demander clous, vis, charnières ou papier sablé ; prépare toute la liste avant de commencer. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ce-qui-compte-pour-ton-apprentissage",
+          "texte": "Ce qui compte pour ton apprentissage"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« "
+            },
+            {
+              "texte": "Carpentry",
+              "gras": true
+            },
+            {
+              "texte": ", la menuiserie, commande l’essentiel de nos fabrications. Le bonus de caractéristiques de cette compétence favorise la "
+            },
+            {
+              "texte": "Force",
+              "gras": true
+            },
+            {
+              "texte": ", avec aussi de la Dextérité et de l’Intelligence. Quelques recettes particulières réclament une autre compétence : lis leurs exigences au lieu de supposer que le bois suffit."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Ta progression se joue après un travail achevé, réussite ou échec. Une scie que l’on agite dans un menu ne fait pas un artisan. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "trois-premiers-ouvrages",
+          "texte": "Trois premiers ouvrages"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Carpentry minimal",
+            "Matières à réunir"
+          ],
+          "lignes": [
+            [
+              "Dague de bois",
+              "24,7 %",
+              "3 bûches de bouleau"
+            ],
+            [
+              "Couteau de bois",
+              "25 %",
+              "2 bûches de bouleau"
+            ],
+            [
+              "Marteau de bois",
+              "25 %",
+              "4 bûches de bouleau"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Prends deux bûches, utilise ta scie et choisis le couteau dans les ouvrages de bois. Ces trois armes de bois sont destinées à l’"
+            },
+            {
+              "texte": "entraînement",
+              "gras": true
+            },
+            {
+              "texte": " ; leurs dégâts déclarés sont nuls. Le marteau de bois ne remplace pas ton marteau de forge, et le couteau ne remplace pas une lame de travail. Ces premières pièces te laissent apprendre sans acheter les ferrures d’un grand coffre. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-mael",
+          "texte": "Le conseil de Maël"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Une planche et une bûche n’ont pas toujours la même place dans une recette. Trie tes réserves. Lorsque tu passeras aux meubles et portes, prépare aussi leur installation : fabriquer l’objet et choisir où le poser sont deux gestes distincts. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bricoleur",
+      "titre": "Bricoleur",
+      "maitre": "Brokk Mille-Ressorts, Nain",
+      "resume": "Pièces, outils, instruments et machines",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Brokk Mille-Ressorts, maître artisan nain",
+      "accroche": "Pièces, outils, instruments et machines",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Ne touche pas à ce levier. Pas encore. Commence par cette petite vis : la moitié des ateliers du pays attendent quelqu’un qui sache la faire correctement."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Le Bricoleur fournit les "
+            },
+            {
+              "texte": "pièces, outils, clés, instruments, barrières et mécanismes",
+              "gras": true
+            },
+            {
+              "texte": " dont les autres ont besoin. Plus tard viennent les appareils compliqués. Une machine impressionnante commence souvent par des composants bien ordinaires. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ton-necessaire",
+          "texte": "Ton nécessaire"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Procure-toi des "
+            },
+            {
+              "texte": "outils de bricolage",
+              "gras": true
+            },
+            {
+              "texte": " et quelques lingots de fer. Utilise tes outils, cible le matériau demandé puis ouvre les rubriques du Bricoleur. Pour les sacs de petites fournitures, apporte de vrais "
+            },
+            {
+              "texte": "sacs vides",
+              "gras": true
+            },
+            {
+              "texte": " en plus du métal : ils font partie de la recette. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ta-science-des-assemblages",
+          "texte": "Ta science des assemblages"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« "
+            },
+            {
+              "texte": "Tinkering",
+              "gras": true
+            },
+            {
+              "texte": ", le bricolage, est notre compétence principale. Son bonus de caractéristiques favorise surtout l’"
+            },
+            {
+              "texte": "Intelligence",
+              "gras": true
+            },
+            {
+              "texte": " ; Force et Dextérité participent également. Certaines constructions ont des exigences supplémentaires, notamment des instruments : voir une recette dans un atelier ne signifie pas que tous ses prérequis sont déjà acquis."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Un essai terminé peut faire progresser ton savoir, qu’il réussisse ou échoue. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "les-premieres-fournitures-a-vendre",
+          "texte": "Les premières fournitures à vendre"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Tinkering minimal",
+            "Matières à réunir"
+          ],
+          "lignes": [
+            [
+              "Sac de clous",
+              "25 %",
+              "1 lingot de fer et 1 sac"
+            ],
+            [
+              "Sac de vis",
+              "25 %",
+              "1 lingot de fer et 1 sac"
+            ],
+            [
+              "Roues dentelées",
+              "25,7 %",
+              "1 lingot de fer"
+            ],
+            [
+              "Charnière",
+              "25,8 %",
+              "2 lingots de fer"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Commence par les sacs de clous ou de vis, dans les pièces et composants. Les roues et charnières suivront peu après. Vérifie le nom de ce que tu livres : un sac de vis est un composant nommé ainsi, pas une promesse de vingt objets séparés. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-brokk",
+          "texte": "Le conseil de Brokk"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Les commandes des autres artisans sont ton meilleur carnet d’adresses. Un menuisier veut des charnières, un couturier une trousse, un transcripteur une plume. Pour les barrières métalliques plus avancées, retiens qu’un délai commun de "
+            },
+            {
+              "texte": "60 secondes",
+              "gras": true
+            },
+            {
+              "texte": " empêche d’enchaîner les fabrications en changeant simplement de modèle. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "couturier",
+      "titre": "Couturier",
+      "maitre": "Lethielle Fil-d’Aube, Elfe",
+      "resume": "Vêtements, accessoires et fournitures textiles",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Lethielle Fil-d’Aube, maîtresse artisane elfe",
+      "accroche": "Vêtements, accessoires et fournitures textiles",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Viens près de la fenêtre. Une mauvaise lumière cache une couture de travers, mais seulement jusqu’au lendemain. Nous habillons les voyageurs, les dames, les soldats et ceux qui voudraient ressembler à aucun des trois."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Le Couturier crée des "
+            },
+            {
+              "texte": "vêtements, coiffes, accessoires et fournitures textiles",
+              "gras": true
+            },
+            {
+              "texte": ". Ses cordes d’arc, filets et papyrus rendent aussi service à d’autres métiers. Les armures de cuir relèvent principalement du Taxidermiste. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "prendre-laiguille",
+          "texte": "Prendre l’aiguille"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Il te faut une "
+            },
+            {
+              "texte": "trousse à coudre",
+              "gras": true
+            },
+            {
+              "texte": " ou du "
+            },
+            {
+              "texte": "fil et des aiguilles",
+              "gras": true
+            },
+            {
+              "texte": ", ainsi que le tissu demandé. Utilise l’outil sur la matière pour ouvrir les choix appropriés. Garde une trousse de rechange : nos outils peuvent se briser. Pour un premier vêtement, du tissu ordinaire vaut mieux qu’une étoffe que tu ne peux pas remplacer. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ta-main-se-forme",
+          "texte": "Ta main se forme"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Développe "
+            },
+            {
+              "texte": "Tailoring",
+              "gras": true
+            },
+            {
+              "texte": ", la couture. La "
+            },
+            {
+              "texte": "Dextérité",
+              "gras": true
+            },
+            {
+              "texte": " domine son bonus de caractéristiques, accompagnée d’Intelligence et d’une petite part de Force. Les vêtements plus élaborés demandent davantage de compétence ; certains réclament aussi des fournitures particulières."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Une couture manquée peut t’enseigner quelque chose, si la tentative est allée à son terme. Tu ne gagnes pas de savoir simplement en parcourant les modèles. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "les-premieres-pieces",
+          "texte": "Les premières pièces"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Tailoring minimal",
+            "Matières à réunir"
+          ],
+          "lignes": [
+            [
+              "Bandeau",
+              "23,1 %",
+              "2 unités de tissu"
+            ],
+            [
+              "Bandoulière",
+              "25,5 %",
+              "4 unités de tissu"
+            ],
+            [
+              "Chandail",
+              "25,7 %",
+              "8 unités de tissu"
+            ],
+            [
+              "Pantalon court",
+              "26,8 %",
+              "6 unités de tissu"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« À 25 %, commence par le bandeau : utilise ta trousse sur le tissu et choisis le modèle. La bandoulière et le chandail sont tes prochains petits objectifs. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-lethielle",
+          "texte": "Le conseil de Lethielle"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Ne sous-estime pas les fournitures. Une "
+            },
+            {
+              "texte": "corde d’arc",
+              "gras": true
+            },
+            {
+              "texte": ", accessible à 35 % de couture avec une unité de tissu, peut être plus utile à ton voisin qu’une cape de cérémonie. Et le "
+            },
+            {
+              "texte": "papyrus",
+              "gras": true
+            },
+            {
+              "texte": ", à 45,4 % avec dix unités de tissu, ouvre une belle relation avec les transcripteurs. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "taxidermiste",
+      "titre": "Taxidermiste",
+      "maitre": "Velys, Drow",
+      "resume": "Protections de cuir, peaux rares et trophées",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Velys, maîtresse artisane drow",
+      "accroche": "Protections de cuir, peaux rares et trophées",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Tu pensais trouver seulement des bêtes empaillées ? Regarde ces gants. Le chasseur qui m’a vendu la peau ne savait pas encore qu’il me les rachèterait."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Nous travaillons les "
+            },
+            {
+              "texte": "cuirs, peaux et fourrures",
+              "gras": true
+            },
+            {
+              "texte": ", réalisons des protections, des accessoires et des armures de matières rares. Nos trophées et tapis rappellent les grandes chasses, mais un débutant commence par apprendre à ne pas gâcher une peau commune. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "choisir-le-bon-cuir",
+          "texte": "Choisir le bon cuir"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Munis-toi d’une "
+            },
+            {
+              "texte": "trousse à coudre",
+              "gras": true
+            },
+            {
+              "texte": " ou de "
+            },
+            {
+              "texte": "fil et aiguilles",
+              "gras": true
+            },
+            {
+              "texte": ". Utilise-la sur la peau ou le cuir dans ton sac. La matière ciblée détermine les recettes proposées : une peau de Yéti et une peau ordinaire n’ouvrent pas les mêmes possibilités."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Sépare les "
+            },
+            {
+              "texte": "peaux entières",
+              "gras": true
+            },
+            {
+              "texte": " des "
+            },
+            {
+              "texte": "peaux découpées",
+              "gras": true
+            },
+            {
+              "texte": ". Leur ressemblance ne les rend pas interchangeables. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "tes-aptitudes",
+          "texte": "Tes aptitudes"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Notre savoir principal est "
+            },
+            {
+              "texte": "Tailoring",
+              "gras": true
+            },
+            {
+              "texte": ". Son bonus de fabrication favorise surtout la "
+            },
+            {
+              "texte": "Dextérité",
+              "gras": true
+            },
+            {
+              "texte": ", puis l’Intelligence, avec une petite contribution de Force. Ce métier n’utilise donc pas une compétence distincte appelée “Taxidermie”. Les essais de fabrication terminés peuvent faire progresser ta couture, même s’ils échouent. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "un-premier-sac-puis-une-premiere-protection",
+          "texte": "Un premier sac, puis une première protection"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Tailoring minimal",
+            "Matières à réunir"
+          ],
+          "lignes": [
+            [
+              "Sac",
+              "25 %",
+              "2 peaux entières ordinaires"
+            ],
+            [
+              "Sandales",
+              "25 %",
+              "4 peaux entières ordinaires"
+            ],
+            [
+              "Laisse de cuir",
+              "25 %",
+              "20 peaux découpées"
+            ],
+            [
+              "Cou de cuir",
+              "32 %",
+              "8 peaux entières ordinaires"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Commence par les accessoires avec tes peaux ordinaires. Pour la laisse, prépare bien des "
+            },
+            {
+              "texte": "peaux découpées",
+              "gras": true
+            },
+            {
+              "texte": ", pas du tissu. Le cou de cuir sera ton premier objectif de protection après quelques progrès. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-velys",
+          "texte": "Le conseil de Velys"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Les matières rares ne promettent pas toutes le même pouvoir. Certaines protègent du froid, d’autres servent la discrétion ; certaines créations démoniaques ont un prix plus durable que leurs ingrédients. Lis leurs propriétés avant de prendre une commande. Un trophée décoratif, lui, n’accorde pas une force cachée à son propriétaire parce que sa bête avait de grandes dents. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bijoutier",
+      "titre": "Bijoutier",
+      "maitre": "Sszareth, Drow",
+      "resume": "Bijoux sertis, bijoux à pouvoirs et verrerie",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Sszareth, maître artisan drow",
+      "accroche": "Bijoux sertis, bijoux à pouvoirs et verrerie",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Une pierre attire l’œil. Un sertissage honnête la retient. Approche, et apprends d’abord à travailler assez proprement pour que ton client ne perde pas son joyau dans l’escalier."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Nous créons des "
+            },
+            {
+              "texte": "bijoux sertis, des bijoux à pouvoirs et de la verrerie",
+              "gras": true
+            },
+            {
+              "texte": " : flacons, encriers, éprouvettes et autres contenants. Les premiers pas d’un bijoutier peuvent donc servir un alchimiste avant d’orner un noble. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ouvrir-latelier",
+          "texte": "Ouvrir l’atelier"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Prends des "
+            },
+            {
+              "texte": "outils de bricolage",
+              "gras": true
+            },
+            {
+              "texte": " pour accéder à nos recettes. Selon l’ouvrage, conserve aussi une "
+            },
+            {
+              "texte": "pince",
+              "gras": true
+            },
+            {
+              "texte": ", un "
+            },
+            {
+              "texte": "graveur",
+              "gras": true
+            },
+            {
+              "texte": ", un "
+            },
+            {
+              "texte": "ciseleur",
+              "gras": true
+            },
+            {
+              "texte": " ou un "
+            },
+            {
+              "texte": "fondeur",
+              "gras": true
+            },
+            {
+              "texte": ". Ces outils requis sont réutilisables ; les matières et les moules inscrits dans la recette sont, eux, dépensés."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Le "
+            },
+            {
+              "texte": "taille-pierre",
+              "gras": true
+            },
+            {
+              "texte": " sert à travailler les pierres brutes. Ce n’est pas l’outil qui remplace à lui seul tout le nécessaire de sertissage. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "tes-aptitudes",
+          "texte": "Tes aptitudes"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Notre compétence principale est "
+            },
+            {
+              "texte": "Tinkering",
+              "gras": true
+            },
+            {
+              "texte": ". Son bonus de caractéristiques favorise surtout l’"
+            },
+            {
+              "texte": "Intelligence",
+              "gras": true
+            },
+            {
+              "texte": ", avec une contribution de Force et de Dextérité. Les tentatives achevées, réussies ou ratées, peuvent te faire progresser. Les bijoux avancés demandent ensuite davantage de maîtrise et des outils précis. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "trois-ouvrages-dapprenti",
+          "texte": "Trois ouvrages d’apprenti"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Tinkering minimal",
+            "Matières consommées",
+            "Outils supplémentaires"
+          ],
+          "lignes": [
+            [
+              "Contenant de verre",
+              "25 %",
+              "10 unités de sable",
+              "Aucun pour cette recette"
+            ],
+            [
+              "Collier de fer avec agathe",
+              "25,2 %",
+              "1 collier de fer et 10 agathes taillées",
+              "Pince, graveur et fondeur"
+            ],
+            [
+              "Encrier vide",
+              "30 %",
+              "3 unités de sable et 1 moule à fiole",
+              "Fondeur"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Les outils de bricolage sont nécessaires pour les trois. Commence par le contenant de verre, dans la verrerie. Le collier sera accessible peu après : sa base en fer doit déjà être préparée, et dix agathes taillées ne sont pas dix pierres brutes. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-sszareth",
+          "texte": "Le conseil de Sszareth"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Un bijou serti n’est pas forcément enchanté. Promets sa beauté, puis seulement les pouvoirs qu’il possède réellement. Certains bijoux spéciaux demandent aussi de comprendre leur activation ou leur durée ; prends le temps de les expliquer à ton acheteur. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "macon",
+      "titre": "Maçon",
+      "maitre": "Haldor Taillegranit, Nain",
+      "resume": "Ouvrages de pierre, décors et installations",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Haldor Taillegranit, maître artisan nain",
+      "accroche": "Ouvrages de pierre, décors et installations",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Frappe ici. Pas plus fort : mieux placé. La pierre pardonne rarement le deuxième coup lorsque le premier était stupide."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Le Maçon façonne des "
+            },
+            {
+              "texte": "objets de pierre, meubles, décors, outils et installations d’atelier",
+              "gras": true
+            },
+            {
+              "texte": ". Avec l’expérience viennent aussi des ouvrages particuliers, des pièges et des mécanismes liés aux pierres. Notre métier ne se limite pas à dresser des murs. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "tes-premiers-outils",
+          "texte": "Tes premiers outils"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Procure-toi des "
+            },
+            {
+              "texte": "outils de bricolage",
+              "gras": true
+            },
+            {
+              "texte": " et la pierre demandée. Utilise les outils sur le matériau puis choisis la rubrique du Maçon. Les recettes peuvent demander roche, argile, marbre ou matières plus singulières : une pierre n’en remplace pas une autre parce qu’elle est lourde. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-savoir-du-tailleur",
+          "texte": "Le savoir du tailleur"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« "
+            },
+            {
+              "texte": "Tinkering",
+              "gras": true
+            },
+            {
+              "texte": " gouverne notre fabrication et notre progression artisanale. Son bonus de caractéristiques favorise principalement l’"
+            },
+            {
+              "texte": "Intelligence",
+              "gras": true
+            },
+            {
+              "texte": ", avec de la Force et de la Dextérité. Tu n’as donc pas besoin de supposer une compétence de maçonnerie séparée."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Mène tes travaux à leur terme : une réussite comme un échec normal peut t’offrir une occasion de progresser. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "les-premiers-ouvrages",
+          "texte": "Les premiers ouvrages"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Tinkering minimal",
+            "Matières à réunir"
+          ],
+          "lignes": [
+            [
+              "Caillou",
+              "25 %",
+              "1 unité de roche"
+            ],
+            [
+              "Mortier",
+              "25,1 %",
+              "3 unités de roche"
+            ],
+            [
+              "Pierre philosophale",
+              "27 %",
+              "30 unités de roche"
+            ],
+            [
+              "Banc de pierre",
+              "29,1 %",
+              "8 unités de roche"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Commence par le caillou, puis passe au mortier dès que ta maîtrise le permet. La pierre philosophale est un outil de travail pour l’Alchimiste : son nom ne signifie pas que tu peux transformer tout le pays en or. Pour le banc, choisis le modèle voulu dans les ouvrages de roche. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-haldor",
+          "texte": "Le conseil de Haldor"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Renseigne-toi sur la pose et la fixation de chaque ouvrage. Une décoration, une forge et un dispositif de voyage ne se manipulent pas de la même façon. Les installations à placer demandent un emplacement approprié ; prépare l’endroit avant de remplir ton sac de matériaux. Et garde les pièges pour le jour où tu comprendras aussi ce qu’ils feront aux passants. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculteur",
+      "titre": "Agriculteur",
+      "maitre": "Ysane des Sillons, Humaine",
+      "resume": "Fruits, légumes, coton et plantes à réactifs",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Ysane des Sillons, maîtresse cultivatrice humaine",
+      "accroche": "Fruits, légumes, coton et plantes à réactifs",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Tu vois ce petit rang ? Il nourrit des gens que je ne rencontrerai jamais. Et celui derrière fournit les plantes d’un alchimiste qui me doit encore deux paniers. La terre fait travailler tout le village."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Nous cultivons des "
+            },
+            {
+              "texte": "fruits, légumes, coton et plantes à réactifs",
+              "gras": true
+            },
+            {
+              "texte": ". Notre atelier reste dehors : une graine, du temps, puis une plante dont on recueille les ressources. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "planter-ta-premiere-graine",
+          "texte": "Planter ta première graine"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Choisis d’abord le métier "
+            },
+            {
+              "texte": "Agriculteur",
+              "gras": true
+            },
+            {
+              "texte": ". Dépose ensuite la graine "
+            },
+            {
+              "texte": "au sol",
+              "gras": true
+            },
+            {
+              "texte": " à l’endroit voulu : c’est ce geste qui la plante et la rattache à toi. Sans le métier, la graine est détruite."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Pour récolter, garde une "
+            },
+            {
+              "texte": "pelle",
+              "gras": true
+            },
+            {
+              "texte": " et un "
+            },
+            {
+              "texte": "sac de récolte accepté",
+              "gras": true
+            },
+            {
+              "texte": ". Approche-toi de la plante, à deux pas au plus et en vue, puis double-clique dessus. Un clic simple t’indique son stock. Une récolte réussie prélève "
+            },
+            {
+              "texte": "une unité",
+              "gras": true
+            },
+            {
+              "texte": " ; elle ne vide pas automatiquement toute la plante. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "les-savoirs-de-la-terre",
+          "texte": "Les savoirs de la terre"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« La compétence utilisée est "
+            },
+            {
+              "texte": "Herding",
+              "gras": true
+            },
+            {
+              "texte": ", accompagnée de ta "
+            },
+            {
+              "texte": "Dextérité",
+              "gras": true
+            },
+            {
+              "texte": ". Elles interviennent dans la germination, les chances de récolter et la résistance des cultures au dépérissement. Les plantes ont aussi leur difficulté propre."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Ta compétence peut progresser lors des tentatives de récolte terminées, réussies ou manquées. Poser des graines et attendre ne suffit pas à garantir un apprentissage. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ton-premier-carre",
+          "texte": "Ton premier carré"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Culture",
+            "Ce qu’il faut planter",
+            "Ce que tu recueilles",
+            "Pour commencer"
+          ],
+          "lignes": [
+            [
+              "Carotte",
+              "1 graine de carotte",
+              "Des carottes, une par récolte réussie",
+              "Une culture alimentaire simple"
+            ],
+            [
+              "Laitue",
+              "1 graine de laitue",
+              "Des laitues",
+              "Une autre entrée dans le potager"
+            ],
+            [
+              "Ail",
+              "1 graine d’ail",
+              "Des gousses d’ail",
+              "Une première culture de réactif"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Ces cultures n’imposent pas un seuil fixe à atteindre avant de poser leur graine. Cela ne rend pas leur récolte certaine. Commence avec quelques plants que tu pourras surveiller, plutôt qu’avec un champ entier. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "comprendre-le-temps-des-plantes",
+          "texte": "Comprendre le temps des plantes"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Pour ces graines, la germination part d’un délai de "
+            },
+            {
+              "texte": "4 à 12 jours",
+              "gras": true
+            },
+            {
+              "texte": ", raccourci par Herding et la Dextérité. La réduction peut atteindre "
+            },
+            {
+              "texte": "90 %",
+              "gras": true
+            },
+            {
+              "texte": ", jamais davantage : même avec cette réduction maximale, il reste environ "
+            },
+            {
+              "texte": "9 h 36 à 28 h 48",
+              "gras": true
+            },
+            {
+              "texte": " d’attente."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Une fois levée, la plante gagne normalement "
+            },
+            {
+              "texte": "une unité de réserve toutes les 1 à 2 heures",
+              "gras": true
+            },
+            {
+              "texte": ", jusqu’à "
+            },
+            {
+              "texte": "15 unités",
+              "gras": true
+            },
+            {
+              "texte": ". Les interactions de récolte peuvent relancer ce délai : cliquer sans cesse ne fait pas pousser plus vite."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Surtout, "
+            },
+            {
+              "texte": "une plante peut se dessécher et disparaître sans que tu l’aies récoltée",
+              "gras": true
+            },
+            {
+              "texte": ", en emportant sa réserve. Un contrôle de survie a lieu toutes les "
+            },
+            {
+              "texte": "24 pulsations",
+              "gras": true
+            },
+            {
+              "texte": ", soit environ "
+            },
+            {
+              "texte": "24 à 48 heures",
+              "gras": true
+            },
+            {
+              "texte": " si les délais ne sont pas reportés. Ce n’est pas une durée de vie fixe : un plant peut survivre à plusieurs contrôles. Même une grande compétence ne le rend pas immortel."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Une récolte manquée peut également abîmer une unité ou détruire le plant. Ta pelle peut casser. Et ne compte pas sur un arrosage pour neutraliser ce dépérissement : cette mécanique n’en prévoit pas la protection. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-dysane",
+          "texte": "Le conseil d’Ysane"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Reviens chercher ce qui est mûr, renouvelle tes semis et ne confonds jamais une réserve pleine avec une plante à l’abri. La terre donne ; elle ne garde pas indéfiniment. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "alchimiste",
+      "titre": "Alchimiste",
+      "maitre": "Séverin Vieux-Flacon, Humain",
+      "resume": "Liquides, potions, sphères et cœurs de golem",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Séverin Vieux-Flacon, maître alchimiste humain",
+      "accroche": "Liquides, potions, sphères et cœurs de golem",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Avant de sentir ce flacon, lis son étiquette. Voilà : tu viens d’apprendre ma leçon la moins coûteuse."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "L’Alchimiste prépare des "
+            },
+            {
+              "texte": "liquides intermédiaires, potions de soin, poisons, antidotes, préparations utilitaires, sphères et cœurs de golem",
+              "gras": true
+            },
+            {
+              "texte": ". Beaucoup de nos ouvrages se fabriquent en plusieurs étapes. Un liquide qui ne se boit pas peut être la moitié d’un excellent remède. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "monter-ton-laboratoire",
+          "texte": "Monter ton laboratoire"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Pour les premières réactions, procure-toi le "
+            },
+            {
+              "texte": "Traité de Bazzani",
+              "gras": true
+            },
+            {
+              "texte": ", un "
+            },
+            {
+              "texte": "chaudron de fonte servant de mijoteur",
+              "gras": true
+            },
+            {
+              "texte": " et des "
+            },
+            {
+              "texte": "contenants de verre vides",
+              "gras": true
+            },
+            {
+              "texte": ". Pour assembler les potions présentées ici, il te faudra aussi la "
+            },
+            {
+              "texte": "Pierre philosophale",
+              "gras": true
+            },
+            {
+              "texte": " et des "
+            },
+            {
+              "texte": "bouteilles vides",
+              "gras": true
+            },
+            {
+              "texte": ". Les deux sortes de flacons ne sont pas interchangeables."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Dépose dans le chaudron les ingrédients d’"
+            },
+            {
+              "texte": "une seule recette",
+              "gras": true
+            },
+            {
+              "texte": ", aux quantités exactes, sans autre objet ni sac imbriqué. Double-clique sur le traité approprié ou la pierre, puis cible le chaudron. Les flacons vides requis restent dans ton inventaire. Le chaudron doit être dans ton sac, ou t’appartenir et se trouver tout près de toi. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ce-qui-decide-du-melange",
+          "texte": "Ce qui décide du mélange"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« La réussite dépend d’"
+            },
+            {
+              "texte": "Alchemy",
+              "gras": true
+            },
+            {
+              "texte": ", de ton "
+            },
+            {
+              "texte": "Intelligence",
+              "gras": true
+            },
+            {
+              "texte": " et de la difficulté de la formule. Dans ces traités, même une grande maîtrise ne dépasse pas "
+            },
+            {
+              "texte": "90 % de réussite",
+              "gras": true
+            },
+            {
+              "texte": ". Aucun seuil unique ne rend toutes les recettes possibles ou faciles : une formule difficile peut rester hors de ta portée avec tes aptitudes actuelles."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Une réaction reconnue menée à son terme peut faire progresser Alchemy, même si elle rate. Un mélange inconnu n’est pas un exercice accompli. Prévois des pertes d’ingrédients sur un véritable échec. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "ta-premiere-chaine-de-fabrication",
+          "texte": "Ta première chaîne de fabrication"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Préparation",
+            "Ingrédients à placer dans le chaudron",
+            "Instrument à utiliser",
+            "Récipient vide à prévoir"
+          ],
+          "lignes": [
+            [
+              "Liquide de Bazzani",
+              "1 absinthe, 1 glande de Yéti, 1 contenant de boue",
+              "Traité de Bazzani",
+              "1 contenant de verre"
+            ],
+            [
+              "Liquide de Ghiskar",
+              "1 viscère d’orc, 1 férule, 1 molène",
+              "Traité de Bazzani",
+              "1 contenant de verre"
+            ],
+            [
+              "Potion de soin mineur",
+              "1 liquide de Ghiskar et 1 liquide de Bazzani",
+              "Pierre philosophale",
+              "1 bouteille vide"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Fabrique les deux liquides séparément, puis réunis-les pour le soin mineur. Les ingrédients doivent être ceux préparés pour l’alchimie : un contenant de boue n’est pas une poignée d’argile. Tu peux aussi acheter les liquides à un confrère pour commencer directement par leur assemblage."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Pour te situer, avec "
+            },
+            {
+              "texte": "25 % d’Alchemy et 50 d’Intelligence",
+              "gras": true
+            },
+            {
+              "texte": ", les chances calculées sont de "
+            },
+            {
+              "texte": "25 % pour Bazzani",
+              "gras": true
+            },
+            {
+              "texte": ", puis "
+            },
+            {
+              "texte": "20 % pour Ghiskar",
+              "gras": true
+            },
+            {
+              "texte": " et "
+            },
+            {
+              "texte": "20 % pour le soin mineur",
+              "gras": true
+            },
+            {
+              "texte": ". Ce sont des chances de mélange, pas des probabilités de progression. Les recettes sont peu avancées dans le métier, mais leurs ingrédients peuvent demander du commerce ou de la chasse. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-severin",
+          "texte": "Le conseil de Séverin"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Ne verse pas cinq recettes d’un coup dans le chaudron en espérant gagner du temps. Fais un mélange précis, range son résultat, puis recommence. Un laboratoire bien rangé coûte moins cher qu’un laboratoire courageux. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transcripteur",
+      "titre": "Transcripteur",
+      "maitre": "Aëlar, mage elfe",
+      "resume": "Encres, supports et écrits magiques",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Aëlar, mage elfe et maître transcripteur",
+      "accroche": "Encres, supports et écrits magiques",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Une parole s’évanouit ; un signe bien tracé attend celui qui saura le lire. Approche, et garde ton coude loin de l’encrier."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Le Transcripteur prépare des "
+            },
+            {
+              "texte": "encres, supports et écrits magiques",
+              "gras": true
+            },
+            {
+              "texte": ". Ses ouvrages peuvent soutenir les forces d’un allié, protéger, renforcer une aptitude, appeler une créature ou porter d’autres arcanes. Mais savoir écrire une formule et savoir la déclencher sont deux apprentissages distincts. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "choisir-ta-plume",
+          "texte": "Choisir ta plume"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Pour le parcours que je vais t’enseigner, prends la "
+            },
+            {
+              "texte": "Plume des nouveaux arcanes",
+              "gras": true
+            },
+            {
+              "texte": ". Son menu donne aussi accès aux encres et supports. La "
+            },
+            {
+              "texte": "Plume à transcription",
+              "gras": true
+            },
+            {
+              "texte": " ordinaire ouvre un autre catalogue, plus ancien : ne cherche pas nécessairement les mêmes sorts sous les deux plumes."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Prépare des "
+            },
+            {
+              "texte": "tablettes d’argile",
+              "gras": true
+            },
+            {
+              "texte": " et de l’"
+            },
+            {
+              "texte": "Encre de pieuvre",
+              "gras": true
+            },
+            {
+              "texte": ". Celle-ci se fabrique avec "
+            },
+            {
+              "texte": "un encrier vide et un poisson pieuvre",
+              "gras": true
+            },
+            {
+              "texte": ", et un pot neuf contient "
+            },
+            {
+              "texte": "25 doses",
+              "gras": true
+            },
+            {
+              "texte": ". Une dose suffit pour chacun des premiers écrits ci-dessous. Si tu achètes un pot déjà utilisé, vérifie ce qu’il contient encore. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "la-main-et-lesprit",
+          "texte": "La main et l’esprit"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« "
+            },
+            {
+              "texte": "Inscription",
+              "gras": true
+            },
+            {
+              "texte": " gouverne ta fabrication et ta progression. Ton "
+            },
+            {
+              "texte": "Intelligence",
+              "gras": true
+            },
+            {
+              "texte": " augmente les chances de réussir l’écriture. Pour les trois arcanes mineurs de ce carnet, il faut "
+            },
+            {
+              "texte": "25 % d’Inscription",
+              "gras": true
+            },
+            {
+              "texte": " ; avec 25 % et 100 d’Intelligence, tu as "
+            },
+            {
+              "texte": "50 % de chance de fabrication",
+              "gras": true
+            },
+            {
+              "texte": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Chaque tentative normale terminée dépense "
+            },
+            {
+              "texte": "une tablette et une dose",
+              "gras": true
+            },
+            {
+              "texte": ", même si l’écriture échoue. Elle donne aussi une occasion de progresser en Inscription. Un refus avant la tentative ne donne pas de progrès. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "tes-premiers-ecrits",
+          "texte": "Tes premiers écrits"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ouvrage",
+            "Inscription minimale",
+            "Matières par tentative",
+            "Ce qu’il soutient"
+          ],
+          "lignes": [
+            [
+              "Souffle vital mineur",
+              "25 %",
+              "1 tablette d’argile et 1 dose d’Encre de pieuvre",
+              "La régénération des points de vie"
+            ],
+            [
+              "Source intérieure mineure",
+              "25 %",
+              "1 tablette d’argile et 1 dose d’Encre de pieuvre",
+              "La régénération du mana"
+            ],
+            [
+              "Second souffle mineur",
+              "25 %",
+              "1 tablette d’argile et 1 dose d’Encre de pieuvre",
+              "La régénération de l’endurance"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Double-clique sur la Plume des nouveaux arcanes, ouvre "
+            },
+            {
+              "texte": "Souffles de régénération",
+              "gras": true
+            },
+            {
+              "texte": ", puis "
+            },
+            {
+              "texte": "Arcanes mineurs",
+              "gras": true
+            },
+            {
+              "texte": ", et choisis ton ouvrage. Chaque écrit réussi possède "
+            },
+            {
+              "texte": "une charge",
+              "gras": true
+            },
+            {
+              "texte": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Pour lire ces trois écrits, leur utilisateur doit avoir "
+            },
+            {
+              "texte": "25 % de Magery",
+              "gras": true
+            },
+            {
+              "texte": " et "
+            },
+            {
+              "texte": "10 points de mana",
+              "gras": true
+            },
+            {
+              "texte": " disponibles. L’effet dure "
+            },
+            {
+              "texte": "5 minutes",
+              "gras": true
+            },
+            {
+              "texte": " et ajoute une unité à la régénération naturelle concernée. Il ne rend pas tout instantanément ; la faim peut toujours empêcher la régénération naturelle. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-daelar",
+          "texte": "Le conseil d’Aëlar"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Pour ces nouveaux arcanes, une lecture qui remplit les conditions ne subit pas un second jet de chance. Cela n’efface ni le mana nécessaire, ni les règles de cible et de portée. Explique-le à ton client, et garde-toi de promettre que toute classe peut déchiffrer tout écrit avec n’importe quelle compétence."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Fais-toi des alliés : le Bijoutier fournit les encriers, le Couturier le papyrus, et d’autres artisans les supports. Une plume solitaire dépend déjà de nombreuses mains. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "elementaliste",
+      "titre": "Élémentaliste",
+      "maitre": "Neralith, Elfe",
+      "resume": "Figurines donnant vie à des golems",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Neralith, maîtresse élémentaliste elfe",
+      "accroche": "Figurines donnant vie à des golems",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Cette figurine semble inerte. Pourtant, elle garde en elle la forme d’un compagnon, sa force et le temps qu’il pourra passer à nos côtés. Nous préparons la matière à recevoir le mouvement."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "L’Élémentaliste assemble des "
+            },
+            {
+              "texte": "golems",
+              "gras": true
+            },
+            {
+              "texte": ", d’abord sous forme de figurines. Argile, boue, pierre, glace, métal ou gemmes donnent des modèles différents, avec leurs propres aptitudes. Ce métier ne t’accorde pas à lui seul une classe de mage. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "du-cur-a-la-creature",
+          "texte": "Du cœur à la créature"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Procure-toi le "
+            },
+            {
+              "texte": "cœur correspondant au modèle voulu",
+              "gras": true
+            },
+            {
+              "texte": " et ses matières. Les Alchimistes peuvent fabriquer ces cœurs ; certains se trouvent aussi parmi les butins. Garde le cœur et les composants dans ton sac, puis "
+            },
+            {
+              "texte": "double-clique sur le cœur",
+              "gras": true
+            },
+            {
+              "texte": " pour tenter l’assemblage. Aucun marteau ou établi supplémentaire n’est demandé pour cette opération."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Une réussite te donne une "
+            },
+            {
+              "texte": "figurine",
+              "gras": true
+            },
+            {
+              "texte": ". Double-clique sur elle lorsque tu veux animer le golem. La création de la figurine et son invocation sont deux étapes distinctes. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "tes-aptitudes",
+          "texte": "Tes aptitudes"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« C’est "
+            },
+            {
+              "texte": "Alchemy",
+              "gras": true
+            },
+            {
+              "texte": ", accompagnée de ton "
+            },
+            {
+              "texte": "Intelligence",
+              "gras": true
+            },
+            {
+              "texte": ", qui détermine les chances d’assemblage. Le métier fait progresser Alchemy lors des tentatives terminées. Il n’exige pas un seuil supplémentaire de compétence pour chaque cœur, mais les modèles difficiles peuvent avoir une chance nulle si ton savoir et ton Intelligence sont insuffisants."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Un échec ordinaire consomme "
+            },
+            {
+              "texte": "le cœur et les matières",
+              "gras": true
+            },
+            {
+              "texte": ". Commence petit. Ton Intelligence intervient aussi dans ta capacité de contrôle : le golem doit tenir dans la limite de compagnons partagée, calculée à raison d’une place par tranche de quinze points d’Intelligence. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "les-premiers-compagnons",
+          "texte": "Les premiers compagnons"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Modèle",
+            "Matières d’un assemblage",
+            "Chance avec Alchemy 25 % et Intelligence 50"
+          ],
+          "lignes": [
+            [
+              "Golem d’argile",
+              "1 cœur d’argile et 200 unités d’argile",
+              "35 %"
+            ],
+            [
+              "Golem de boue",
+              "1 cœur de boue et 250 unités d’argile",
+              "28 %"
+            ],
+            [
+              "Golem de pierre",
+              "1 cœur de pierre et 200 unités de roche",
+              "21 %"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Ce sont des chances d’assemblage, pas de progression. Je te conseille l’argile pour apprendre le cycle complet avant de risquer des gemmes. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "preparer-ses-forces",
+          "texte": "Préparer ses forces"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Attention à ce que tu portes : lors d’une fabrication réussie, les "
+            },
+            {
+              "texte": "sphères présentes dans tes sacs sont investies automatiquement",
+              "gras": true
+            },
+            {
+              "texte": ", jusqu’à cinq de chaque type."
+            }
+          ]
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Sphère",
+            "Apport par sphère",
+            "Maximum de ce type"
+          ],
+          "lignes": [
+            [
+              "Feu",
+              "+10 Force et +10 points de vie",
+              "5"
+            ],
+            [
+              "Acide",
+              "+10 Dextérité et +10 endurance",
+              "5"
+            ],
+            [
+              "Foudre",
+              "+10 Intelligence et +10 mana",
+              "5"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Les trois types se combinent. La glace n’entre pas dans ce renforcement. Range ailleurs les sphères que tu ne veux pas dépenser. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "prendre-soin-de-ton-golem",
+          "texte": "Prendre soin de ton golem"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Une figurine neuve reçoit une réserve de "
+            },
+            {
+              "texte": "30 à 60 minutes de vie animée",
+              "gras": true
+            },
+            {
+              "texte": ". Quand son golem faiblit, il avertit à "
+            },
+            {
+              "texte": "5 minutes",
+              "gras": true
+            },
+            {
+              "texte": ", "
+            },
+            {
+              "texte": "1 minute",
+              "gras": true
+            },
+            {
+              "texte": ", puis "
+            },
+            {
+              "texte": "30 secondes",
+              "gras": true
+            },
+            {
+              "texte": " de la fin. Réduis-le avant l’expiration grâce à son menu : les blessures et le temps restant sont conservés."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "En figurine, il regagne "
+            },
+            {
+              "texte": "10 points de vie et 10 minutes de vie disponible par heure complète de repos",
+              "gras": true
+            },
+            {
+              "texte": ", jusqu’à ses maxima. Le temps passé hors ligne compte aussi. Le clic simple sur la figurine te renseigne sur son état."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Tu peux également "
+            },
+            {
+              "texte": "fortifier",
+              "gras": true
+            },
+            {
+              "texte": " un golem animé en restant près de lui : pour l’argile et la boue, dix unités d’argile rendent un point de vie ; pour la pierre, dix unités de roche. Les autres modèles ont leur matière propre. Ce soin "
+            },
+            {
+              "texte": "ne rallonge pas sa durée de vie",
+              "gras": true
+            },
+            {
+              "texte": ". »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-de-neralith",
+          "texte": "Le conseil de Neralith"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Réduire n’est pas recréer. Si tu le ranges blessé et le rappelles aussitôt, ne t’attends pas à retrouver un compagnon neuf. Accorde-lui du repos ; tu conserveras ton travail bien plus longtemps. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dresseur",
+      "titre": "Dresseur",
+      "maitre": "Althéa des Lisières, Elfe",
+      "resume": "Compagnons apprivoisés",
+      "surtitre": "Le carnet du maître",
+      "narrateur": "Avec Althéa des Lisières, maîtresse dresseuse elfe",
+      "accroche": "Compagnons apprivoisés",
+      "sommaireTitre": "Dans ce carnet",
+      "corps": [
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Baisse la voix. Cet animal t’observe depuis ton arrivée. Avant d’obtenir qu’il te suive, il faudra lui donner des raisons de ne pas te fuir."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Le Dresseur gagne des "
+            },
+            {
+              "texte": "compagnons apprivoisés",
+              "gras": true
+            },
+            {
+              "texte": ". Il ne fabrique pas ses animaux dans un menu, et ne confectionne pas automatiquement ses propres laisses : celles-ci viennent d’autres ateliers. Son ouvrage, c’est la confiance. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "la-premiere-approche",
+          "texte": "La première approche"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Procure-toi une "
+            },
+            {
+              "texte": "laisse de cuir",
+              "gras": true
+            },
+            {
+              "texte": ". Elle convient aux animaux dont la Force ne dépasse pas "
+            },
+            {
+              "texte": "20",
+              "gras": true
+            },
+            {
+              "texte": ". Les laisses métalliques permettent ensuite d’aborder d’autres créatures, selon leurs limites propres."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Double-clique sur la laisse et cible un animal sauvage admissible, vivant et libre. Reste "
+            },
+            {
+              "texte": "à trois pas au plus",
+              "gras": true
+            },
+            {
+              "texte": ", en vue, pendant les "
+            },
+            {
+              "texte": "cinq secondes",
+              "gras": true
+            },
+            {
+              "texte": " de la tentative. Prévois au moins "
+            },
+            {
+              "texte": "5 points d’endurance",
+              "gras": true
+            },
+            {
+              "texte": " : une tentative ordinaire achevée les dépense. Une créature déjà possédée par quelqu’un d’autre ne devient pas tienne parce que tu portes une laisse. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-savoir-et-la-presence",
+          "texte": "Le savoir et la présence"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« "
+            },
+            {
+              "texte": "Taming",
+              "gras": true
+            },
+            {
+              "texte": ", l’apprivoisement, et ta "
+            },
+            {
+              "texte": "Force",
+              "gras": true
+            },
+            {
+              "texte": " interviennent dans le jet, face à la difficulté propre de l’animal. La matière de la laisse limite ce que tu peux retenir ; elle ne remplace pas ton expérience."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Les tentatives terminées peuvent faire progresser Taming. Si la cible s’éloigne et interrompt l’approche, ce n’est pas un essai accompli. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "tes-premiers-compagnons",
+          "texte": "Tes premiers compagnons"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Animal",
+            "Outil pour commencer",
+            "Pourquoi l’aborder"
+          ],
+          "lignes": [
+            [
+              "Lapin",
+              "Laisse de cuir",
+              "Sa Force de base de 10 convient à cette laisse"
+            ],
+            [
+              "Chat",
+              "Laisse de cuir",
+              "Sa Force de base de 9 convient également"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Choisis un individu sauvage de ces modèles ordinaires, approche-le calmement et répète les tentatives nécessaires. Ce sont des premiers exercices, pas des recettes à résultat garanti. Un chien ordinaire est déjà trop fort pour notre laisse de cuir : sa Force de base dépasse 20."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Pour commander une laisse de cuir à l’atelier qui la confectionne, retiens la recette : "
+            },
+            {
+              "texte": "20 peaux découpées",
+              "gras": true
+            },
+            {
+              "texte": ", "
+            },
+            {
+              "texte": "25 % de Tailoring",
+              "gras": true
+            },
+            {
+              "texte": " et une trousse à coudre. Ce sont les exigences du fabricant de la laisse, pas des compétences supplémentaires imposées au Dresseur qui l’utilise. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "la-confiance-se-construit",
+          "texte": "La confiance se construit"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Chaque animal garde une confiance propre à ton approche. Plusieurs jets favorables peuvent être nécessaires avant l’apprivoisement ; un jet raté peut faire reculer cette confiance et provoquer une attaque. Le "
+            },
+            {
+              "texte": "clic simple sur l’animal",
+              "gras": true
+            },
+            {
+              "texte": " te permet de consulter ta progression lorsqu’un lien de confiance existe."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "Cette confiance "
+            },
+            {
+              "texte": "ne diminue pas simplement avec le temps",
+              "gras": true
+            },
+            {
+              "texte": ". Tu peux revenir poursuivre ton travail. En revanche, ta laisse peut casser : le risque de bris de la laisse de cuir est de "
+            },
+            {
+              "texte": "5 % par essai traité",
+              "gras": true
+            },
+            {
+              "texte": ", et les refus de créature trop forte ne doivent pas servir de méthode pour tester gratuitement toutes les bêtes. »"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "id": "le-conseil-dalthea",
+          "texte": "Le conseil d’Althéa"
+        },
+        {
+          "type": "p",
+          "segments": [
+            {
+              "texte": "« Une fois la créature apprivoisée, utilise ses commandes de compagnon. Ne confonds pas apprivoiser et monter : seules certaines créatures se montent, et les droits de ta classe restent applicables. Le jour où un animal se retourne contre toi, recule et reprends ton souffle ; l’obstination n’est pas un outil de dressage. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Les maîtres de ces carnets sont des personnages narratifs."
+}
