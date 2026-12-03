@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import InnerLayout from '@/components/InnerLayout'
 import ContentPage from '@/components/ContentPage'
+import { assetPath } from '@/lib/asset-path'
 import TexteCarnet, { type Bloc } from '../TexteCarnet'
 // Textes exacts extraits de Contenus/metiers/metiers/*.html (texte seulement, regénérer depuis les fichiers HTML)
 import carnets from '../carnets.json'
@@ -35,72 +36,76 @@ export default function Page({ params }: { params: { slug: string } }) {
       <ContentPage
         title={metier.titre}
         subtitle={metier.surtitre}
+        // Image provisoire (inscription.png) pour les métiers qui n'ont pas encore leur propre image
+        image={assetPath(
+          ['armurier', 'fabricant-armes'].includes(metier.slug)
+            ? '/backgrounds/Nain-page-derace.png'
+            : '/backgrounds/inscription.png',
+        )}
+        imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
           { label: 'Systèmes' },
           { label: 'Métiers', href: '/systemes/metiers' },
           { label: metier.titre },
         ]}
+        // Deux colonnes : l'image à gauche, tout le contenu du carnet à droite (sous le titre)
+        leftColumnMaxWidth={1000}
         leftText={
-          <>
-            <p className="italic" style={{ color: '#425d34' }}>{metier.narrateur}</p>
-            <p style={{ fontSize: 16, color: '#7a7060', marginTop: '0.5rem' }}>{metier.accroche}</p>
-          </>
-        }
-        rightText={
-          <nav aria-label={metier.sommaireTitre}>
-            <p className="font-body uppercase" style={{ ...petit, marginBottom: '0.5rem' }}>{metier.sommaireTitre}</p>
-            <ol style={{ borderLeft: '2px solid #c0b89a', marginBottom: '1rem' }}>
-              {sommaire.map((s) => (
-                <li key={s.id}>
-                  <a href={`#${s.id}`} className="block hover:text-green-tp transition-colors" style={{ padding: '4px 0 4px 14px' }}>
-                    {s.texte}
-                  </a>
-                </li>
-              ))}
-            </ol>
-            <Link href="/systemes/metiers" className="hover:underline underline-offset-4" style={{ fontWeight: 600, color: '#425d34' }}>
-              ← Choisir un autre métier
-            </Link>
-          </nav>
+          <div style={{ fontSize: 16 }}>
+            <p className="italic" style={{ fontSize: 20, color: '#425d34' }}>{metier.narrateur}</p>
+            <p style={{ color: '#7a7060', marginTop: '0.5rem' }}>{metier.accroche}</p>
+
+            {/* Sommaire */}
+            <nav aria-label={metier.sommaireTitre} style={{ margin: '1.75rem 0 0.5rem' }}>
+              <p className="font-body uppercase" style={{ ...petit, marginBottom: '0.5rem' }}>{metier.sommaireTitre}</p>
+              <ol style={{ borderLeft: '2px solid #c0b89a', marginBottom: '1rem' }}>
+                {sommaire.map((s) => (
+                  <li key={s.id}>
+                    <a href={`#${s.id}`} className="block hover:text-green-tp transition-colors" style={{ padding: '4px 0 4px 14px', color: '#2a2a2a' }}>
+                      {s.texte}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+              <Link href='/systemes/metiers' className="hover:underline underline-offset-4" style={{ fontWeight: 600, color: '#425d34' }}>
+                ← Choisir un autre métier
+              </Link>
+            </nav>
+
+            {/* Texte du carnet */}
+            <TexteCarnet blocs={corps} />
+
+            {/* Métier précédent / suivant */}
+            <nav
+              className="flex flex-wrap justify-between gap-6"
+              style={{ marginTop: '2.5rem', paddingTop: '1.25rem', borderTop: '2px solid #c0b89a' }}
+              aria-label='Autres carnets'
+            >
+              {precedent ? (
+                <Link href={`/systemes/metiers/${precedent.slug}`} className="group">
+                  <span className="font-body uppercase block" style={petit}>Métier précédent</span>
+                  <span className="font-title group-hover:underline underline-offset-4" style={{ fontSize: '1.3rem', color: '#425d34' }}>
+                    ← {precedent.titre}
+                  </span>
+                </Link>
+              ) : (
+                <span />
+              )}
+              {suivant && (
+                <Link href={`/systemes/metiers/${suivant.slug}`} className="group text-right">
+                  <span className="font-body uppercase block" style={petit}>Métier suivant</span>
+                  <span className="font-title group-hover:underline underline-offset-4" style={{ fontSize: '1.3rem', color: '#425d34' }}>
+                    {suivant.titre} →
+                  </span>
+                </Link>
+              )}
+            </nav>
+
+            <p className="font-body italic" style={{ marginTop: '1.5rem', fontSize: 13, color: '#7a7060' }}>{note}</p>
+          </div>
         }
       />
-
-      {/* Texte du carnet */}
-      <div style={{ padding: '0 5% 5%' }}>
-        {/* Texte sur une colonne, 1000px de large au maximum */}
-        <article style={{ maxWidth: 1000 }}>
-          <TexteCarnet blocs={corps} />
-
-          {/* Métier précédent / suivant */}
-          <nav
-            className="flex flex-wrap justify-between gap-6"
-            style={{ marginTop: '2.5rem', paddingTop: '1.25rem', borderTop: '2px solid #c0b89a' }}
-            aria-label="Autres carnets"
-          >
-            {precedent ? (
-              <Link href={`/systemes/metiers/${precedent.slug}`} className="group">
-                <span className="font-body uppercase block" style={petit}>Métier précédent</span>
-                <span className="font-title group-hover:underline underline-offset-4" style={{ fontSize: '1.3rem', color: '#425d34' }}>
-                  ← {precedent.titre}
-                </span>
-              </Link>
-            ) : (
-              <span />
-            )}
-            {suivant && (
-              <Link href={`/systemes/metiers/${suivant.slug}`} className="group text-right">
-                <span className="font-body uppercase block" style={petit}>Métier suivant</span>
-                <span className="font-title group-hover:underline underline-offset-4" style={{ fontSize: '1.3rem', color: '#425d34' }}>
-                  {suivant.titre} →
-                </span>
-              </Link>
-            )}
-          </nav>
-
-          <p className="font-body italic" style={{ marginTop: '1.5rem', fontSize: 13, color: '#7a7060' }}>{note}</p>
-        </article>
-      </div>
     </InnerLayout>
   )
 }
