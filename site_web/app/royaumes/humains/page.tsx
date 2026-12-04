@@ -387,7 +387,7 @@ Leur apprentissage les pousse à développer un éventail de connaissances qui l
 La glace occupe une place particulière dans leurs études. Ils apprennent à en exploiter les propriétés pour blesser leurs adversaires, mais également pour entraver leurs mouvements et exercer un contrôle sur leur environnement.
 
 Cette approche fait des mages d'améthyste des praticiens polyvalents. Là où d'autres recherchent la maîtrise d'une facette particulière des arcanes, ils cherchent à comprendre comment chacune peut servir les autres.`}
-            pouvoirs={['Sorts de glace', 'Contrôle de terrain']}
+            pouvoirs={['Sorts de glace']}
           />
           <ClassCard
             image="2classe-magedambre"
@@ -399,7 +399,7 @@ Cette recherche ne repose pas uniquement sur la force de leurs sortilèges. Les 
 Cette orientation leur vaut une réputation de redoutables praticiens lorsque la magie doit servir au combat. Pour certains, la puissance constitue un moyen de se protéger ou de servir une cause; pour d'autres, son acquisition représente une fin en soi.
 
 Tous savent néanmoins que la recherche de puissance possède ses dangers. Plus ils cherchent à repousser les limites des arcanes, plus les conséquences d'une erreur peuvent devenir importantes.`}
-            pouvoirs={['Sorts d\'acide', 'Magie offensive']}
+            pouvoirs={['Sorts d\'acide']}
           />
           <ClassCard
             image="3classe-mageceleste"

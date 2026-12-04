@@ -309,12 +309,12 @@ Pour les Lanciers les plus ambitieux, chaque bataille devient ainsi une épreuve
             name="Maître d'Arme" tier="Classe 2"
             description={`Dans une société où la naissance, les alliances et l'influence déterminent souvent la place de chacun, les Maîtres d'arme font figure d'exception. Issus des rangs méprisés de la Troupe de choc, ils ont gagné leur ascension à la pointe de leurs armes, au terme d'innombrables batailles dont beaucoup de leurs compagnons ne sont jamais revenus.
 
-Leur maîtrise du combat rapproché est devenue redoutable. Chaque affrontement a perfectionné leurs réflexes, leur endurance et leur connaissance des armes, jusqu'à faire d'eux des adversaires que même les officiers les plus aguerris hésitent à défier. Leur puissance est telle qu'ils peuvent désormais invoquer un Ogre Drow, colosse capable de fracasser les lignes ennemies et de combattre à leurs côtés.
+Leur maîtrise du combat rapproché est devenue redoutable. Chaque affrontement a perfectionné leurs réflexes, leur endurance et leur connaissance des armes, jusqu'à faire d'eux des adversaires que même les officiers les plus aguerris hésitent à défier. Leur puissance est telle qu'ils peuvent désormais invoquer un ogre Drow, colosse capable de fracasser les lignes ennemies et de combattre à leurs côtés.
 
 Leur promotion leur accorde enfin les privilèges autrefois réservés à ceux qui les commandaient. On leur confie des guerriers, on sollicite leur expérience et leur présence sur le champ de bataille devient un atout précieux plutôt qu'une ressource sacrifiable.
 
 Pourtant, leur ascension demeure inachevée. Les Maîtres d'arme ont arraché leur place parmi les officiers, mais les plus grands honneurs militaires restent à conquérir. Et nul ne connaît mieux qu'eux le prix du sang nécessaire pour les atteindre.`}
-            pouvoirs={['Invocation d\'un Ogre Drow']}
+            pouvoirs={['Invocation d\'un ogre Drow']}
           />
           <ClassCard
             image="2classe-coureurdegouts"
@@ -340,7 +340,7 @@ Elle chevauche une créature bipède aux allures prédatrices, dont les foulées
 Certains prétendent que l'Ombre de glaces ne peut plus mourir, tandis que d'autres murmurent que sa résurrection exige un tribut que nul mortel ne pourrait concevoir.
 
 Une seule certitude demeure : la mort l'a déjà réclamée une fois. Désormais, c'est elle qui vient chercher les autres.`}
-            pouvoirs={['Murailles de glace', 'Monture bipède prédatrice', 'Résurrection mystérieuse']}
+            pouvoirs={['Murailles de glace', 'Monture bipède', 'Résurrection mystérieuse']}
           />
           <ClassCard
             image="3classe-assassin"
@@ -367,7 +367,7 @@ Formés à exploiter les moindres avantages du terrain, les Arbalétriers appren
 Cette spécialisation leur accorde une place enviable dans la hiérarchie militaire. Contrairement aux troupes envoyées au cœur de la mêlée, ils bénéficient d'une certaine protection, leur valeur justifiant qu'on évite de les exposer inutilement. Ce privilège demeure toutefois fragile : dans une société où chacun doit prouver son utilité, la moindre faiblesse peut coûter cher.
 
 Les Arbalétriers savent que leur avenir dépend de leur adresse autant que de leur jugement. Car à Charnaggen Morngha, celui qui peut abattre un ennemi sans jamais s'exposer possède déjà un avantage considérable sur celui qui doit risquer sa vie pour en faire autant.`}
-            pouvoirs={['Esquive passive', 'Poison sur arme']}
+            pouvoirs={[]}
           />
           <ClassCard
             image="2classe-arbaletrierlourd"
@@ -425,12 +425,12 @@ Car si la société Drow accorde peu de valeur à ceux qui doivent s'exposer pou
             name="Maître de Guerre" tier="Classe 2"
             description={`Les Maîtres de guerre appartiennent à cette élite forgée dans les batailles les plus sanglantes, là où des légions entières ont été anéanties sans parvenir à les faire reculer. Leur ascension ne doit rien aux intrigues ou aux privilèges : elle s'est conquise au prix d'exploits que les générations de soldats se transmettent encore.
 
-Leur maîtrise des armes et leur intelligence tactique font d'eux des commandants redoutables. Sous leurs ordres, les formations les plus éprouvées deviennent des remparts infranchissables. Lorsque les lignes menacent de céder, ils peuvent invoquer un Ogre Drow, colosse monstrueux dont la force dévastatrice suffit à renverser une charge et à semer la terreur parmi les assaillants.
+Leur maîtrise des armes et leur intelligence tactique font d'eux des commandants redoutables. Sous leurs ordres, les formations les plus éprouvées deviennent des remparts infranchissables. Lorsque les lignes menacent de céder, ils peuvent invoquer un ogre Drow, colosse monstrueux dont la force dévastatrice suffit à renverser une charge et à semer la terreur parmi les assaillants.
 
 Leur réputation leur a ouvert les portes des hautes sphères militaires. Les généraux sollicitent leurs conseils et les officiers leur confient les positions dont dépend le sort des campagnes. Leur présence sur un champ de bataille représente désormais une promesse de résistance que peu d'ennemis osent mettre à l'épreuve.
 
 On raconte que certaines forteresses ont résisté à des sièges interminables sous leur commandement, jusqu'à ce que les assiégeants renoncent, épuisés et décimés. Car lorsqu'un Maître de guerre reçoit l'ordre de tenir une position, ce n'est généralement pas lui qui finit par céder.`}
-            pouvoirs={['Invocation d\'un Ogre Drow', 'Tactique de siège']}
+            pouvoirs={['Invocation d\'un ogre Drow', 'Tactique de siège']}
           />
           <ClassCard
             image="3classe-gardenoir"
@@ -454,7 +454,7 @@ Celle qu'on nomme volontiers fille de Kcaïcos a conquis sa renommée au prix d'
 Mais sa véritable légende naît lorsque les ténèbres s'étendent. La nuit exalte sa force, ses réflexes et sa férocité, jusqu'à faire d'elle une adversaire presque surnaturelle. D'un pouvoir que nul ne sait véritablement expliquer, elle peut imposer une nuit éternelle à ses ennemis, transformant le champ de bataille en un royaume d'ombres où chaque instant lui appartient.
 
 On raconte que des cités ont ouvert leurs portes sans combattre en apprenant son approche. Que des armées ont abandonné leurs étendards lorsque le ciel s'est obscurci en plein jour. Car lorsque la Cavalière de la Main noire apporte la nuit, personne ne peut promettre le retour de l'aube.`}
-            pouvoirs={['Monture : lézard colossal', 'Nuit éternelle de zone', 'Puissance nocturne décuplée']}
+            pouvoirs={['Monture : lézard colossal', 'Nuit éternelle', 'Puissance nocturne décuplée']}
           />
         </ClassAccordion>
 
@@ -519,6 +519,17 @@ Elle conserve la maîtrise des malerunes et des rites de guérison, mais c'est d
 On raconte qu'après certaines batailles, les armes se sont tues depuis longtemps lorsque les premières victimes commencent à tomber. Car l'Encenseuse n'a pas besoin de remporter tous ses combats : il lui suffit parfois d'avoir traversé le champ de bataille pour que la peste achève son œuvre.`}
             pouvoirs={['Encensoir de pestilence', 'Nuages de spores toxiques', 'Soins de Pochas']}
           />
+        </ClassAccordion>
+
+        <ClassAccordion label="Pouvoirs de race">
+          <div style={{ maxWidth: 700 }}>
+            <div>
+              <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Esquive passive</p>
+              <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Poison sur arme</p>
+            </div>
+          </div>
         </ClassAccordion>
 
       </div>
