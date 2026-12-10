@@ -305,7 +305,7 @@ Chaque morceau de chair consommé semble les rapprocher de l'être qu'ils furent
           />
           <ClassCard
             image="3-seigneur-3" imageExt="JPG"
-            name="Seigneur des Ténèbres" tier="Classe 3"
+            name="Seigneur des ténèbres" tier="Classe 3"
             description={`Le Seigneur des ténèbres compte parmi les plus terribles serviteurs de Shakoyolin. Général suprême des légions de Brujamonte, il ne commande plus quelques rangs de morts : des armées entières avancent sous ses ordres. Drapé d'une armure d'ébène et monté sur son destrier, son apparition suffit parfois à annoncer la chute d'une cité.
 
 La noirceur imprègne désormais son existence. Là où il avance, la lumière elle-même semble reculer. Il peut étendre autour de lui des zones de ténèbres où ses ennemis perdent leurs repères, tandis qu'une aura obscure accompagne chacun de ses pas. Ceux qui osent l'approcher doivent lutter contre une peur qui dépasse souvent leur propre volonté.
@@ -320,7 +320,7 @@ Rares sont les êtres à recevoir autant de pouvoir de Shakoyolin et plus rares 
           />
           <ClassCard
             image="3-lamesang-3" imageExt="JPG"
-            name="Lame de Sang" tier="Classe 3"
+            name="Lame de sang" tier="Classe 3"
             description={`Il arrive parfois qu'une Wight se distingue moins par ses talents de commandement que par le nombre d'ennemis tombés sous ses coups. Lorsque ses prouesses deviennent impossibles à ignorer, elle peut délaisser les rangs de la légion pour suivre une voie autrement plus sanglante. C'est ainsi que naissent les Lames de sang.
 
 Redoutable duelliste, la Lame de sang recherche les adversaires capables de mettre son talent à l'épreuve. Peu lui importe alors le nombre de soldats qui s'affrontent autour d'elle : lorsqu'elle désigne sa proie, le reste du champ de bataille semble perdre toute importance.
@@ -411,11 +411,13 @@ Certains y voient une nouvelle forme d'existence. D'autres commencent plutôt à
               'Touche spectrale',
               'Adaptation spectrale',
               'Invisibilité amélioré',
+              'Jet d\'ectoplasme',
+              'Possession',
             ]}
           />
           <ClassCard
             image="3-chasseur-3" imageExt="JPG"
-            name="Chasseur Invisible" tier="Classe 3"
+            name="Chasseur invisible" tier="Classe 3"
             description={`Il existe des histoires de guerriers ayant survécu à des armées, de rois protégés derrière des murailles et de fugitifs ayant traversé le monde pour échapper à leurs ennemis. Certaines de ces histoires se terminent pourtant de la même manière : un jour, leur ombre cesse d'être seule.
 
 Le Chasseur invisible est ce que devient la traque lorsqu'on ne connaît plus ni repos ni frontières. Dès que Shakoyolin lui confie une proie, les distances et les refuges perdent peu à peu leur sens. Il peut suivre sa victime pendant des jours sans se montrer, laissant parfois pour seule preuve de sa présence cette certitude grandissante que quelque chose marche derrière elle.
@@ -492,7 +494,7 @@ Leurs recherches les entraînent vers des connaissances que peu d'érudits accep
 
 Mais leurs recherches les conduisent inévitablement vers une dernière question. Après avoir appris à rappeler les morts, à manipuler leurs restes et à contraindre leurs âmes, pourquoi devraient-ils accepter qu'un jour leur propre existence prenne fin?`}
             pouvoirs={[
-              'Sorts de nécromancie de base',
+              'Sorts de nécromancie de base : blessure, amplification, vieillesse, appel à la nuit, invocation mineure, rituel obscur, influx obscur, malédictions feu/glace/foudre/acide, lance d\'os, intelligence, damation, barrière d\'ossement.',
             ]}
           />
           <ClassCard
@@ -524,7 +526,7 @@ Même parmi les plus grands serviteurs de Brujamonte, la Liche occupe une place 
 
 Car contempler une Liche, c'est entrevoir ce qu'un mortel peut devenir lorsqu'il étudie assez longtemps l'œuvre de Shakoyolin pour commencer à lui ressembler.`}
             pouvoirs={[
-              'Sorts de nécromancie avancés',
+              'Sorts de nécromancie avancés : animation des morts, appel au sang, armure d\'os, demi, frappe mortelle, frappe obscure, implosion, invocation majeure, invocation multiple, zombie dragon, vague impure.',
             ]}
           />
           <ClassCard

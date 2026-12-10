@@ -306,7 +306,7 @@ Pour les Lanciers les plus ambitieux, chaque bataille devient ainsi une épreuve
           />
           <ClassCard
             image="2classe-maitredarme"
-            name="Maître d'Arme" tier="Classe 2"
+            name="Maître d'arme" tier="Classe 2"
             description={`Dans une société où la naissance, les alliances et l'influence déterminent souvent la place de chacun, les Maîtres d'arme font figure d'exception. Issus des rangs méprisés de la Troupe de choc, ils ont gagné leur ascension à la pointe de leurs armes, au terme d'innombrables batailles dont beaucoup de leurs compagnons ne sont jamais revenus.
 
 Leur maîtrise du combat rapproché est devenue redoutable. Chaque affrontement a perfectionné leurs réflexes, leur endurance et leur connaissance des armes, jusqu'à faire d'eux des adversaires que même les officiers les plus aguerris hésitent à défier. Leur puissance est telle qu'ils peuvent désormais invoquer un ogre Drow, colosse capable de fracasser les lignes ennemies et de combattre à leurs côtés.
@@ -314,11 +314,11 @@ Leur maîtrise du combat rapproché est devenue redoutable. Chaque affrontement 
 Leur promotion leur accorde enfin les privilèges autrefois réservés à ceux qui les commandaient. On leur confie des guerriers, on sollicite leur expérience et leur présence sur le champ de bataille devient un atout précieux plutôt qu'une ressource sacrifiable.
 
 Pourtant, leur ascension demeure inachevée. Les Maîtres d'arme ont arraché leur place parmi les officiers, mais les plus grands honneurs militaires restent à conquérir. Et nul ne connaît mieux qu'eux le prix du sang nécessaire pour les atteindre.`}
-            pouvoirs={['Invocation d\'un ogre Drow']}
+            pouvoirs={['Domination']}
           />
           <ClassCard
             image="2classe-coureurdegouts"
-            name="Coureur d'Égouts" tier="Classe 2"
+            name="Coureur d'égouts" tier="Classe 2"
             description={`Sous les rues de Charnaggen Morngha s'étend un dédale de galeries, de conduits oubliés et de passages dont bien peu connaissent les secrets. C'est dans cet univers hostile que les Coureurs d'égouts perfectionnent leur art, abandonnant la discipline des formations militaires pour embrasser une guerre où la discrétion vaut davantage que la force.
 
 Leur agilité exceptionnelle leur permet d'esquiver instinctivement les attaques et de se faufiler là où leurs adversaires peinent à les suivre. Passés maîtres dans l'art de la dissimulation, ils peuvent également masquer leur identité, circulant parmi les étrangers sans éveiller les soupçons. Leur connaissance des souterrains en fait des éclaireurs, des espions et des messagers particulièrement recherchés.
@@ -326,7 +326,7 @@ Leur agilité exceptionnelle leur permet d'esquiver instinctivement les attaques
 Leurs services sont précieux aux autorités Drows, qui leur confient des missions dont l'existence même doit parfois demeurer secrète. Leur rang leur accorde une liberté inconnue des Lanciers ordinaires, mais les expose également aux intrigues et aux rivalités qui agitent les profondeurs de la cité.
 
 Certains se contentent de cette existence dans l'ombre. D'autres découvrent que les secrets qu'ils rapportent peuvent leur ouvrir les portes d'un cercle autrement plus redouté, où l'art de disparaître n'est que le prélude à celui de tuer.`}
-            pouvoirs={['Esquive instinctive', 'Déguisement', 'Furtivité souterraine']}
+            pouvoirs={['Esquive', 'Poison automatique des dagues']}
           />
           <ClassCard
             image="3classe-ombre-de-glace"
@@ -340,7 +340,7 @@ Elle chevauche une créature bipède aux allures prédatrices, dont les foulées
 Certains prétendent que l'Ombre de glaces ne peut plus mourir, tandis que d'autres murmurent que sa résurrection exige un tribut que nul mortel ne pourrait concevoir.
 
 Une seule certitude demeure : la mort l'a déjà réclamée une fois. Désormais, c'est elle qui vient chercher les autres.`}
-            pouvoirs={['Murailles de glace', 'Monture bipède', 'Résurrection mystérieuse']}
+            pouvoirs={['Murailles de glace', 'Monture bipède', 'Résurrection mystérieuse', 'Résistance au froid']}
           />
           <ClassCard
             image="3classe-assassin"
@@ -352,7 +352,7 @@ Jadis maître de l'infiltration, il a perfectionné son art jusqu'à devenir une
 Mais sa plus grande force réside peut-être dans l'impossibilité de le reconnaître. Capable de disparaître à volonté, de changer de nom et d'endosser de nouvelles identités, il traverse les royaumes sous mille visages. Nul ne saurait dire combien de vies il a vécues, combien de cours il a infiltrées ou combien de souverains ont déjà partagé leur table avec leur futur bourreau.
 
 Les plus puissants s'entourent de gardes, multiplient les précautions et condamnent parfois leurs propres serviteurs au moindre soupçon. Pourtant, pour l'Assassin, rien ne peut garantir leur sécurité. Car lorsqu'il a choisi sa cible, le véritable mystère n'est plus de savoir comment il parviendra jusqu'à elle, mais depuis combien de temps il se trouve déjà à ses côtés.`}
-            pouvoirs={['Disparition à volonté', 'Frappe mortelle unique', 'Multiples identités']}
+            pouvoirs={['Esquive héritée', 'Changement de nom', 'Changement de titre', 'Livre des assassins']}
           />
         </ClassAccordion>
 
@@ -371,7 +371,7 @@ Les Arbalétriers savent que leur avenir dépend de leur adresse autant que de l
           />
           <ClassCard
             image="2classe-arbaletrierlourd"
-            name="Arbalétrier Lourd" tier="Classe 2"
+            name="Arbalétrier lourd" tier="Classe 2"
             description={`Les Arbalétriers lourds comptent parmi les combattants les plus redoutés des armées Drows. Leur maîtrise de l'arbalète leur a permis de s'élever au-dessus des simples tireurs et d'obtenir une place enviable dans la hiérarchie militaire. Peu d'adversaires peuvent se vanter d'avoir survécu à leurs carreaux, et moins encore d'avoir découvert leur position avant qu'il ne soit trop tard.
 
 Leur arme, d'une puissance exceptionnelle, peut transpercer les armures les plus résistantes et abattre des ennemis à des distances considérables. Lorsqu'une formation adverse menace de submerger leurs rangs, ils peuvent également déchaîner une véritable pluie de carreaux, transformant une avancée ennemie en un massacre.
@@ -379,11 +379,11 @@ Leur arme, d'une puissance exceptionnelle, peut transpercer les armures les plus
 Leur réputation leur accorde des privilèges que les soldats ordinaires ne peuvent qu'envier. On leur réserve les positions les plus avantageuses et leur laisse une liberté considérable dans la conduite de leurs engagements. Après tout, un Arbalétrier lourd vaut souvent davantage à l'abri des regards qu'au milieu d'une mêlée.
 
 Leur adresse est devenue une arme aussi précieuse que leur arbalète. Certains finiront par servir les plus hautes instances de la Main noire, tandis que d'autres découvriront que les profondeurs abritent des créatures capables de rendre leurs embuscades plus terribles encore.`}
-            pouvoirs={['Perce-armure', 'Pluie de carreaux']}
+            pouvoirs={['Pluie de carreaux']}
           />
           <ClassCard
             image="3classe-arbaletrierdelamainnoire"
-            name="Arbalétrier de la Main Noire" tier="Classe 3"
+            name="Arbalétrier main noire" tier="Classe 3"
             description={`Au sein des armées Drows, la Main noire rassemble des combattants dont la réputation dépasse les frontières de leur cité. Parmi eux, les Arbalétriers occupent une place à part. Leur adresse est devenue si redoutable que certains récits leur attribuent des exploits qu'aucun tireur ordinaire ne saurait reproduire.
 
 L'Arbalétrier de la Main noire a porté son art à des sommets presque inconcevables. Entre ses mains, l'arbalète devient un instrument de mort auquel peu d'armures peuvent résister. Son regard distingue les faiblesses d'une défense, ses carreaux trouvent leur cible au milieu du chaos et les arcanes viennent désormais renforcer un arsenal déjà terrifiant.
@@ -391,11 +391,11 @@ L'Arbalétrier de la Main noire a porté son art à des sommets presque inconcev
 Sa présence sur un champ de bataille suffit parfois à bouleverser les plans d'une armée entière. Les officiers ennemis apprennent à craindre les hauteurs, les passages obscurs et jusqu'aux silhouettes immobiles qui se dessinent au loin. Car nul ne peut savoir avec certitude où se trouve un tel tireur, ni quel adversaire il a déjà choisi d'abattre.
 
 Son rang lui confère une autorité et une liberté rarement accordées aux autres guerriers. Il n'est plus question de lui dicter où se placer ou quand ouvrir le feu. Ceux qui sollicitent son intervention savent qu'ils disposent d'une arme exceptionnelle, mais que son jugement demeure aussi précieux que ses carreaux.`}
-            pouvoirs={['Carreaux magiques perce-armure', 'Tir de précision surnaturel']}
+            pouvoirs={['Pluie de traits', 'Combat monté']}
           />
           <ClassCard
             image="3classe-cavaleriescorpion"
-            name="Cavalerie Scorpion" tier="Classe 3"
+            name="Cavalerie scorpion" tier="Classe 3"
             description={`Les récits des guerres souterraines évoquent parfois une cavalière surgissant des ténèbres, accompagnée d'une créature dont la taille et la férocité semblent appartenir aux cauchemars. Ceux qui ont affronté une membre de la Cavalerie scorpion savent désormais qu'ils ne rendent pas justice à la terreur de son apparition.
 
 Montée sur son destrier, elle manœuvre avec une rapidité déconcertante, harcelant ses adversaires de carreaux enduits de poisons mortels. Mais son véritable pouvoir réside dans l'invocation d'un scorpion gigantesque, compagnon de combat dont les pinces broient les armures et dont le dard fait trembler les guerriers les plus aguerris. Ensemble, ils peuvent briser des formations entières et transformer une retraite en déroute.
@@ -403,14 +403,14 @@ Montée sur son destrier, elle manœuvre avec une rapidité déconcertante, harc
 La cavalière s'est également forgé une réputation sinistre auprès des Nains. Elle connaît les faiblesses de leurs grandes machines de guerre et sait compromettre les mécanismes de leurs redoutables canons. Plus d'une forteresse réputée imprenable aurait ainsi vu ses défenses réduites au silence avant même le premier assaut.
 
 Rares sont les ennemis qui oublient la rencontre d'une telle cavalière. Car lorsque les sabots résonnent dans les galeries et qu'une silhouette monstrueuse émerge à ses côtés, ce n'est plus une simple escarmouche qui s'annonce. C'est le souvenir d'une catastrophe que les survivants transmettront à leurs descendants.`}
-            pouvoirs={['Carreaux empoisonnés', 'Invocation du scorpion géant', 'Sabotage des canons nains']}
+            pouvoirs={['Pluie de traits', 'Invocation de scorpion', 'Poison des carreaux', 'Combat monté']}
           />
         </ClassAccordion>
 
         <ClassAccordion label="Parcours de la troupe de choc">
           <ClassCard
             image="1classe-troupedechoc"
-            name="Troupe de Choc" tier="Classe 1"
+            name="Troupe de choc" tier="Classe 1"
             description={`Dans les armées Drows, la gloire appartient rarement à ceux qui versent le plus de sang. Les membres de la Troupe de choc le savent mieux que quiconque. Envoyés au cœur des affrontements, là où les lignes se brisent et où les pertes sont les plus lourdes, ils occupent une place peu enviable dans la hiérarchie militaire. Aux yeux des officiers, ils ne sont souvent guère plus que de la chair à canon.
 
 Armés pour le combat rapproché, ils apprennent à supporter la violence des charges et à poursuivre l'offensive malgré les blessures. Leur entraînement est brutal, mais l'expérience des batailles forge des guerriers capables de tenir tête à des adversaires autrement mieux considérés.
@@ -418,11 +418,11 @@ Armés pour le combat rapproché, ils apprennent à supporter la violence des ch
 Pour beaucoup, cette condition nourrit une ambition tenace. Chaque victoire, chaque exploit et chaque bataille traversée représente une occasion de se distinguer de la masse et d'échapper au sort réservé aux soldats ordinaires.
 
 Car si la société Drow accorde peu de valeur à ceux qui doivent s'exposer pour combattre, elle sait aussi reconnaître la puissance de ceux qui survivent assez longtemps pour devenir impossibles à ignorer.`}
-            pouvoirs={[]}
+            pouvoirs={['Sabotage de canon']}
           />
           <ClassCard
             image="2classe-maitredeguerre"
-            name="Maître de Guerre" tier="Classe 2"
+            name="Maître de guerre" tier="Classe 2"
             description={`Les Maîtres de guerre appartiennent à cette élite forgée dans les batailles les plus sanglantes, là où des légions entières ont été anéanties sans parvenir à les faire reculer. Leur ascension ne doit rien aux intrigues ou aux privilèges : elle s'est conquise au prix d'exploits que les générations de soldats se transmettent encore.
 
 Leur maîtrise des armes et leur intelligence tactique font d'eux des commandants redoutables. Sous leurs ordres, les formations les plus éprouvées deviennent des remparts infranchissables. Lorsque les lignes menacent de céder, ils peuvent invoquer un ogre Drow, colosse monstrueux dont la force dévastatrice suffit à renverser une charge et à semer la terreur parmi les assaillants.
@@ -430,11 +430,11 @@ Leur maîtrise des armes et leur intelligence tactique font d'eux des commandant
 Leur réputation leur a ouvert les portes des hautes sphères militaires. Les généraux sollicitent leurs conseils et les officiers leur confient les positions dont dépend le sort des campagnes. Leur présence sur un champ de bataille représente désormais une promesse de résistance que peu d'ennemis osent mettre à l'épreuve.
 
 On raconte que certaines forteresses ont résisté à des sièges interminables sous leur commandement, jusqu'à ce que les assiégeants renoncent, épuisés et décimés. Car lorsqu'un Maître de guerre reçoit l'ordre de tenir une position, ce n'est généralement pas lui qui finit par céder.`}
-            pouvoirs={['Invocation d\'un ogre Drow', 'Tactique de siège']}
+            pouvoirs={['Invocation d\'un ogre Drow', 'Sabotage de canon']}
           />
           <ClassCard
             image="3classe-gardenoir"
-            name="Garde Noir" tier="Classe 3"
+            name="Garde noir de Naggaroth" tier="Classe 3"
             description={`Il fut un temps où le Garde noir combattait parmi les soldats dont personne ne retenait le nom. De cette existence sacrifiable, il s'est élevé par des prouesses martiales si extraordinaires que les plus puissants dignitaires Drows lui confient désormais leur propre sécurité. Son ascension représente l'un des honneurs les plus difficiles à conquérir dans la hiérarchie militaire.
 
 Sa maîtrise des armes est devenue légendaire, mais son véritable pouvoir dépasse les limites du combat ordinaire. Par un art mystérieux, il peut marquer des individus et des lieux, puis franchir instantanément les distances qui l'en séparent. Aucune muraille ne garantit son absence, aucun éloignement ne l'empêche de rejoindre celui qu'il protège ou poursuit.
@@ -442,11 +442,11 @@ Sa maîtrise des armes est devenue légendaire, mais son véritable pouvoir dép
 Cette faculté fait de lui un gardien sans pareil, mais également une arme stratégique redoutable. Il peut surgir au cœur d'une forteresse, rejoindre un commandant menacé ou apparaître là où l'ennemi se croyait hors d'atteinte. Sa seule existence suffit à remettre en question les certitudes des plus grands stratèges.
 
 Autrefois envoyé mourir pour protéger les puissants, le Garde noir est désormais celui dont ils espèrent la venue lorsque tout semble perdu. Et nul ne peut savoir si, quelque part dans les ombres, il n'a pas déjà marqué l'endroit où se jouera leur destin.`}
-            pouvoirs={['Téléportation par marquage', 'Combat de garde d\'élite']}
+            pouvoirs={['Téléportation par marquage','Invocation d\'un ogre Drow', 'Sabotage de canon']}
           />
           <ClassCard
             image="3classe-cavalieredelamainnoire"
-            name="Cavalière de la Main Noire" tier="Classe 3"
+            name="Cavalier main noire" tier="Classe 3"
             description={`Les plus anciennes chroniques militaires Drows racontent des batailles où le jour disparut soudainement, engloutissant des armées entières dans une obscurité sans fin. Au cœur de ces récits apparaît une cavalière montée sur un lézard colossal, dont les griffes éventrent la pierre et dont la silhouette domine les champs de bataille.
 
 Celle qu'on nomme volontiers fille de Kcaïcos a conquis sa renommée au prix d'innombrables affrontements. Sa monture et elle parcourent désormais des distances impossibles, surgissant sur des fronts que l'ennemi croyait hors de leur portée.
@@ -454,7 +454,7 @@ Celle qu'on nomme volontiers fille de Kcaïcos a conquis sa renommée au prix d'
 Mais sa véritable légende naît lorsque les ténèbres s'étendent. La nuit exalte sa force, ses réflexes et sa férocité, jusqu'à faire d'elle une adversaire presque surnaturelle. D'un pouvoir que nul ne sait véritablement expliquer, elle peut imposer une nuit éternelle à ses ennemis, transformant le champ de bataille en un royaume d'ombres où chaque instant lui appartient.
 
 On raconte que des cités ont ouvert leurs portes sans combattre en apprenant son approche. Que des armées ont abandonné leurs étendards lorsque le ciel s'est obscurci en plein jour. Car lorsque la Cavalière de la Main noire apporte la nuit, personne ne peut promettre le retour de l'aube.`}
-            pouvoirs={['Monture : lézard colossal', 'Nuit éternelle', 'Puissance nocturne décuplée']}
+            pouvoirs={['Combat monté', 'Invocation d\'un ogre Drow', 'Sabotage de canon']}
           />
         </ClassAccordion>
 
@@ -469,11 +469,11 @@ Leurs premières incantations révèlent toute l'étrangeté de cette magie. Ils
 Malgré leurs connaissances, les Prophètes demeurent au commencement d'un long apprentissage. La malepierre peut se révéler aussi imprévisible que puissante, et chaque nouvelle découverte les rapproche de forces qu'ils ne comprennent pas encore entièrement. Leur talent leur ouvre néanmoins des perspectives enviables dans une société où le savoir magique constitue une source d'influence considérable.
 
 Certains consacreront leur existence à percer les secrets des arcanes, tandis que d'autres chercheront dans les rites et les enseignements religieux une compréhension plus profonde des puissances qu'ils manipulent. Tous savent cependant qu'au-delà des premiers sortilèges se trouvent des connaissances que les maîtres de leur art ne partagent qu'avec les plus dignes.`}
-            pouvoirs={['Malepierre et malerune de base', 'Invocation de rats et corbeaux pestilents']}
+            pouvoirs={['Malerunes : odeur, feu, protection, protection poison, malesoin, corbeau, rats.']}
           />
           <ClassCard
             image="2classe-sorciergris"
-            name="Sorcier Gris" tier="Classe 2"
+            name="Sorcier gris" tier="Classe 2"
             description={`Les Sorciers gris ont franchi les premières frontières des arts occultes pour accéder à des connaissances que peu de Drows osent approfondir. Leur maîtrise de la malepierre et de la malerune leur confère une place enviable parmi les adeptes des arcanes, mais leur réputation repose surtout sur les manifestations terrifiantes de leur magie.
 
 Entre leurs mains, les malesphères libèrent d'épais nuages de vapeurs toxiques capables d'empoisonner des groupes entiers. Leur aura du Mali trouble les sens et les mouvements de leurs adversaires, rendant leurs attaques incertaines, jusqu'à parfois les paralyser complètement. Plus redoutable encore, leur furie démoniaque inflige des blessures dont le sang refuse de cesser de couler.
@@ -481,7 +481,7 @@ Entre leurs mains, les malesphères libèrent d'épais nuages de vapeurs toxique
 Sur les champs de bataille, les Sorciers gris sont autant recherchés que redoutés. Leur présence peut briser une offensive sans qu'ils aient à croiser le fer, tandis que leurs connaissances leur assurent une influence grandissante dans les cercles occultes.
 
 Pourtant, les secrets qu'ils possèdent ne représentent qu'une fraction des puissances dissimulées dans les profondeurs de leur art. Au-delà de leur savoir se trouvent des mystères dont la maîtrise pourrait faire d'eux les plus terribles sorciers de leur peuple.`}
-            pouvoirs={['Malesphères de zone', 'Aura du Mali', 'Furie démoniaque']}
+            pouvoirs={['Malrunes acides : toile, folie, jet acide, robe acide, flétrissure, bain d\'acide, destruction de poison, peau de Pochas (+75 acide), homme-serpent, corruption, malédiction, déformation, protection démoniaque.']}
           />
           <ClassCard
             image="2classe-moine"
@@ -493,11 +493,11 @@ Armés de lourdes masses d'armes, ils avancent au milieu des combattants, répan
 Leur proximité avec Pochas leur confère une autorité particulière auprès des fidèles. On recherche leurs bénédictions autant qu'on redoute leur contact, car les forces qu'ils invoquent peuvent préserver une vie ou la condamner à une lente agonie.
 
 Au sein des armées Drows, le Moine incarne une présence que les armes seules ne sauraient remplacer : celle d'un dieu dont les faveurs et les châtiments empruntent parfois le même visage.`}
-            pouvoirs={['Malesphères toxiques', 'Soins de Pochas', 'Corruption divine']}
+            pouvoirs={['Vapeurs nocives', 'Protection nocive', 'Vapeur de malepierre', 'Malerunes : odeur, feu, protection, protection poison, malesoin, rats.']}
           />
           <ClassCard
             image="3classe-sorciernoir"
-            name="Sorcier Noir" tier="Classe 3"
+            name="Sorcier noir" tier="Classe 3"
             description={`Certains secrets de la malepierre ne devraient jamais quitter les profondeurs où ils furent découverts. Le Sorcier noir les a pourtant arrachés aux ténèbres, au prix d'une existence consacrée à des arts que même les plus grands érudits Drows redoutent d'étudier. Il est devenu une anomalie vivante, une présence devant laquelle la magie elle-même semble perdre ses limites.
 
 À son approche, la lumière décline et l'air se charge d'une odeur de soufre et de chair corrompue. La foudre déchire les voûtes souterraines, des pluies acides rongent la pierre et des rivières de corruption engloutissent les armées. Il peut libérer des pestilences dont les victimes deviennent les instruments de leur propre destruction. Mais parmi ses incantations, aucune n'inspire autant d'effroi que le Sang de Pochas, manifestation d'une puissance divine dont les véritables effets demeurent entourés de mystère.
@@ -505,11 +505,11 @@ Au sein des armées Drows, le Moine incarne une présence que les armes seules n
 Son existence bouleverse les rapports de force au sein de la société Drow. Les puissantes dirigeantes recherchent ses faveurs sans jamais prétendre le contrôler, tandis que les armées ennemies préfèrent abandonner leurs positions plutôt que de risquer sa colère.
 
 Là où le Sorcier noir a exercé son art, les blessures du monde ne guérissent pas. Des siècles plus tard, certaines galeries continuent de suinter l'acide, et nul ne sait si les murmures qui s'en échappent appartiennent aux morts ou à quelque chose qui attend encore d'être libéré.`}
-            pouvoirs={['Foudre souterraine', 'Pluie acide', 'Sang de Pochas']}
+            pouvoirs={['Malrunes acides avancées : pluie acide, malefoudre, peste, protection de peste, créature de poison, sang de Pochas, vision de Kcaios, rivière acide, assaut putride, aura du malin, furie démoniaque, drain de l\'âme.']}
           />
           <ClassCard
             image="3classe-encenseuse"
-            name="Encenseuse" tier="Classe 3"
+            name="Encenseur" tier="Classe 3"
             description={`Lorsque les armées Drows marchent sous les auspices de Pochas, il arrive qu'une silhouette portant un encensoir colossal prenne place parmi leurs rangs. L'Encenseuse est l'une des plus hautes incarnations du culte de la pestilence, une figure dont les bénédictions sont recherchées avec ferveur et dont les ennemis prononcent le nom avec effroi.
 
 Son arme sacrée renferme une corruption que nul alchimiste ne saurait reproduire. Chaque coup peut transmettre une peste dévastatrice, tandis que ses mouvements libèrent d'épais nuages de spores toxiques qui enveloppent les combattants. Sous les volutes de son encensoir, les armures deviennent inutiles contre un ennemi qui s'insinue dans les poumons et le sang.
@@ -517,7 +517,7 @@ Son arme sacrée renferme une corruption que nul alchimiste ne saurait reproduir
 Elle conserve la maîtrise des malerunes et des rites de guérison, mais c'est désormais à travers son arme que s'exprime la véritable étendue de sa puissance. Pour les fidèles, les vapeurs qui l'entourent sont le souffle même de Pochas, et son passage annonce autant la faveur divine que le jugement du dieu.
 
 On raconte qu'après certaines batailles, les armes se sont tues depuis longtemps lorsque les premières victimes commencent à tomber. Car l'Encenseuse n'a pas besoin de remporter tous ses combats : il lui suffit parfois d'avoir traversé le champ de bataille pour que la peste achève son œuvre.`}
-            pouvoirs={['Encensoir de pestilence', 'Nuages de spores toxiques', 'Soins de Pochas']}
+            pouvoirs={['Encensoir de pestilence', 'Vapeurs nocives', 'Protection nocive', 'Vapeur de malepierre', 'Malerunes : odeur, feu, protection, protection poison, malesoin, rats.']}
           />
         </ClassAccordion>
 
@@ -525,9 +525,13 @@ On raconte qu'après certaines batailles, les armes se sont tues depuis longtemp
           <div style={{ maxWidth: 700 }}>
             <div>
               <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
-              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Esquive passive</p>
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Parade raciale dans l&apos;obscurité</p>
               <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
-              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Poison sur arme</p>
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Résistance acide</p>
+              <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Malepierre</p>
+              <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Poisons drows</p>
             </div>
           </div>
         </ClassAccordion>
