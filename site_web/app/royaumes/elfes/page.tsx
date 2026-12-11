@@ -314,7 +314,7 @@ Chose certaine, ce groupe sélect de chasseuses de morts-vivants attire la curio
 Il peut passer de longues semaines au même endroit, parfois caché parmi les troupes ennemies qui campent lors d'un déplacement, camouflé tel un arbre ou même un rocher, échappant aux yeux les plus alertes.
 
 Il est accueilli avec enthousiasme à Toyalis, car il apporte une information précieuse sur les terres les plus éloignées, mais il ne reste jamais longtemps, rejoignant parfois le Cercle Druidique, parfois la forêt, car l'appel de la nature est fort pour celui qui dort plus souvent sur un tapis de feuillage que sur un matelas.`}
-            pouvoirs={['Camouflage arbre conservé']}
+            pouvoirs={['Pièges elfiques', 'Camouflage arbre']}
           />
         </ClassAccordion>
 
