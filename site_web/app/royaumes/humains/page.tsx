@@ -336,7 +336,7 @@ Celui qui survit a appris que la force ne réside pas uniquement dans la puissan
 Les épreuves éveillent également en lui un lien avec l'ours polaire, incarnation de la puissance qui règne sur ces terres. Lorsqu'il en adopte la forme, il ne semble plus simplement emprunter celle de la bête : il devient pour un temps quelque chose que les terres de Khislev elles-mêmes semblent avoir enfanté.
 
 Peu peuvent prétendre avoir survécu à cette voie. Lorsque l'un d'eux quitte le royaume de glace, les récits de son passage voyagent souvent plus vite que lui.`}
-            pouvoirs={['Résistance froid +50', 'Forme de l\'ours polaire']}
+            pouvoirs={['Résistance froid', 'Forme de l\'ours polaire']}
           />
           <ClassCard
             image="3classe-gardeimperial"
