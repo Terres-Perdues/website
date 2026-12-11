@@ -315,7 +315,7 @@ Autrefois Marteleur, il connaît les métaux, leurs résistances et les contrain
 Devenu maître de l'artillerie, il peut manœuvrer les plus imposantes pièces de Vanderroche et en exploiter toute la puissance. Ses connaissances lui valent une place privilégiée auprès des commandants militaires, qui savent qu'un seul de ses tirs peut accomplir ce que des centaines de soldats ne pourraient obtenir au terme d'un long siège.
 
 Sa réputation est telle qu'on lui confie volontiers la destruction des fortifications les plus résistantes. Il faut dire que lorsqu'un Canonnier du tonnerre affirme pouvoir abattre une muraille, peu de Nains songent à le contredire. Ils préfèrent généralement s'éloigner et profiter du spectacle.`}
-            pouvoirs={['Artillerie lourde', 'Canon à foudre']}
+            pouvoirs={['Résistance à la foudre', 'Canon à foudre', 'Tambours de guerre et de fureur']}
           />
           <ClassCard
             image="3classe-canonnierdebrume" imageExt="png"
@@ -327,7 +327,7 @@ Issu des Marteleurs de brume, il connaît les propriétés des minerais, des aci
 Son habileté à manœuvrer ces machines de guerre lui a valu le respect des ingénieurs et des officiers. Patient dans ses préparatifs, il étudie les distances, les angles et les faiblesses des fortifications avant d'ordonner le tir. Sa réputation repose moins sur le nombre de projectiles employés que sur les résultats obtenus.
 
 Les plus anciens artilleurs affirment qu'il suffit parfois d'un seul coup pour reconnaître la main d'un véritable maître. Quant aux ennemis qui ont eu l'occasion de vérifier cette affirmation, bien peu ont conservé des remparts suffisamment intacts pour en discuter.`}
-            pouvoirs={['Artillerie lourde', 'Canon à acide']}
+            pouvoirs={['Résistance à l\'acide', 'Canon à acide', 'Tambours de guerre et de fureur']}
           />
         </ClassAccordion>
 
@@ -390,7 +390,7 @@ Son savoir des profondeurs et des anciennes traditions naines lui a permis de pe
 Malgré son caractère emporté, son expérience et ses connaissances lui valent une place parmi les figures les plus respectées de Vanderroche. Ses conseils sont précieux, ses jugements souvent éclairés, même si la manière dont il les exprime laisse parfois à désirer. Les chefs de clan ont appris qu'il est généralement préférable de supporter ses éclats de voix plutôt que de se priver de son savoir.
 
 Car si le Nain blanc enseigne que la patience peut venir à bout des plus grandes difficultés, le Pyromancien rappelle volontiers qu'un bon brasier permet parfois d'obtenir le même résultat beaucoup plus rapidement.`}
-            pouvoirs={['Résistance feu', 'Globe de déflagration', 'Explosion de gemme', 'Le vieux roc : bouclier de clan', 'Détection des pièges']}
+            pouvoirs={['Résistance feu', 'Globe de déflagration', 'Explosion de gemme', 'Le vieux roc : bouclier de clan']}
           />
           <ClassCard
             image="3classe-nainguerrier" imageExt="png"
@@ -429,7 +429,7 @@ Loin des tavernes de Vanderroche, ils deviennent de redoutables chasseurs. Ils a
 La hache demeure leur arme de prédilection, et ils ont développé une technique particulière leur permettant de s'en servir autant pour se protéger que pour frapper.
 
 Les Tueurs sont accueillis avec un mélange d'admiration et d'inquiétude lorsqu'ils reviennent à Vanderroche. Leurs exploits alimentent les conversations, mais leurs anciennes blessures rappellent le prix de cette existence. Plusieurs ont déjà vaincu des monstres que des compagnies entières refusaient d'approcher. Pourtant, il semble toujours leur manquer quelque chose, puisqu'à peine revenus, ils cherchent déjà une proie plus terrible que la précédente.`}
-            pouvoirs={['Esquive ivre', 'Ivrognerie', 'Coup hachoir', 'Parade à la hache']}
+            pouvoirs={['Parade à la hache', 'Esquive ivre', 'Ivrognerie', 'Coup hachoir']}
           />
           <ClassCard
             image="3classe-sanguinaire"

@@ -340,7 +340,7 @@ Elle chevauche une créature bipède aux allures prédatrices, dont les foulées
 Certains prétendent que l'Ombre de glaces ne peut plus mourir, tandis que d'autres murmurent que sa résurrection exige un tribut que nul mortel ne pourrait concevoir.
 
 Une seule certitude demeure : la mort l'a déjà réclamée une fois. Désormais, c'est elle qui vient chercher les autres.`}
-            pouvoirs={['Murailles de glace', 'Monture bipède', 'Résurrection mystérieuse', 'Résistance au froid']}
+            pouvoirs={['Murailles de glace', 'Monture bipède', 'Chute de glace', 'Résistance au froid']}
           />
           <ClassCard
             image="3classe-assassin"
@@ -352,7 +352,7 @@ Jadis maître de l'infiltration, il a perfectionné son art jusqu'à devenir une
 Mais sa plus grande force réside peut-être dans l'impossibilité de le reconnaître. Capable de disparaître à volonté, de changer de nom et d'endosser de nouvelles identités, il traverse les royaumes sous mille visages. Nul ne saurait dire combien de vies il a vécues, combien de cours il a infiltrées ou combien de souverains ont déjà partagé leur table avec leur futur bourreau.
 
 Les plus puissants s'entourent de gardes, multiplient les précautions et condamnent parfois leurs propres serviteurs au moindre soupçon. Pourtant, pour l'Assassin, rien ne peut garantir leur sécurité. Car lorsqu'il a choisi sa cible, le véritable mystère n'est plus de savoir comment il parviendra jusqu'à elle, mais depuis combien de temps il se trouve déjà à ses côtés.`}
-            pouvoirs={['Esquive héritée', 'Changement de nom', 'Changement de titre', 'Livre des assassins']}
+            pouvoirs={['Assassinat', 'Camouflage', 'Changement de nom et de titre', 'Accès aux autres villes', 'Esquive', 'Poison automatique des dagues']}
           />
         </ClassAccordion>
 

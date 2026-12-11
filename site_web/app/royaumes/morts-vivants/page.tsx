@@ -346,6 +346,7 @@ Shakoyolin lui a également laissé un dernier présent. Sa chair se reconstitue
             pouvoirs={[
               'Assimilation des morts Shakoyolin',
               'Arme de classe : drain de mana',
+              'Régénération',
             ]}
           />
           <ClassCard

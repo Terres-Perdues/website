@@ -249,7 +249,7 @@ Leur propre corps devient parfois l'instrument de cette conviction. Par la doule
 Cette conception de la foi les mène souvent loin des temples, là où les préceptes de Caria doivent être défendus par les armes. Ils traquent les manifestations du mal et affrontent ceux qu'ils considèrent comme une menace pour les fidèles.
 
 Respectés pour leur dévotion autant que redoutés pour leurs méthodes, les flagellants rappellent que servir Caria peut parfois exiger de verser son propre sang avant celui de l'ennemi.`}
-            pouvoirs={['Pouvoirs de Caria : toucher paralysant, protection contre le mal']}
+            pouvoirs={['Flagellation', 'Pouvoirs de Caria : toucher paralysant, protection contre le mal']}
           />
           <ClassCard
             image="3classe-cardinal"
@@ -462,7 +462,7 @@ Cette connaissance de leurs adversaires constitue leur plus grand avantage. En o
 Leur maîtrise de la discrétion et de l'assassinat leur permet également d'éliminer une cible avant qu'elle ne puisse donner l'alerte. Habitués à opérer seuls, ils savent approcher leurs ennemis sans être remarqués et disparaître lorsque leur tâche est accomplie.
 
 Éclaireurs, chasseurs ou assassins, les rôdeurs sont rarement les premiers que l'ennemi remarque. Ils sont plutôt ceux qui l'observent depuis assez longtemps pour savoir exactement où frapper.`}
-            pouvoirs={['Esquive', 'Coup dans le dos', 'Furtivité']}
+            pouvoirs={['Esquive', 'Grappin', 'Crochetage']}
           />
           <ClassCard
             image="3classe-conteur"
@@ -486,7 +486,7 @@ Là où la lumière se fait rare, sa présence devient presque impossible à sui
 La Voleuse demeure également une agente de l'ombre. Espionnage, infiltration, sabotage et assassinat comptent parmi les missions que la Guilde des voleurs peut accomplir lorsque l'Empire ne peut se permettre d'agir ouvertement.
 
 Peu savent réellement qui porte ce titre. C'est peut-être préférable ainsi : lorsque la Voleuse accomplit parfaitement son travail, il ne reste souvent derrière elle qu'un corps et des questions auxquelles personne ne pourra répondre.`}
-            pouvoirs={['Furtivité avancée', 'Coup dans le dos', 'Infiltration']}
+            pouvoirs={['Coup dans le dos', 'Garrot', 'Esquive', 'Grappin', 'Crochetage']}
           />
         </ClassAccordion>
 

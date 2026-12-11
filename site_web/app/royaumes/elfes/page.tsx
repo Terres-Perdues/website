@@ -288,7 +288,7 @@ Leurs rapports servent l'armée elfique, mais aussi le grand cercle druidique, d
             description={`L'archer d'Illuvatar ne tient plus qu'une simple flèche sur la corde tendue de son arc, il dépose, sur l'empennage de ses flèches, la foi d'un peuple aussi vieux que le monde lui-même. Décochant sur l'ennemi une salve de foudre avec la précision des plus grands tireurs qui soient, l'archer d'Illuvatar est une puissance redoutable à lui seul. Habité par la puissance du Créateur, l'archer céleste est nimbé d'une aura d'esquive qui le rend difficile à stopper et il dégage même, lorsqu'on le frappe, une énergie divine qui terrasse parfois l'assaillant.
 
 À Toyalis, l'archer d'Illuvatar est un représentant du Temple d'Illuvatar et protecteur des valeurs du Quendi Axan, en plus de superviser la formation des archers. Il forme, avec l'épéiste d'Illuvatar, la branche martiale du clergé du Créateur et s'assure que les dogmes elfiques sont respectés.`}
-            pouvoirs={["Résistance à la foudre", "Tir précis", "Arc d'Illuvatar : dégâts de lumière"]}
+            pouvoirs={["Résistance à la foudre", "Tir précis", "Arc d'Illuvatar : dégâts de foudre"]}
           />
           <ClassCard
             image="3classe-assassin"
@@ -304,7 +304,7 @@ Leurs rapports servent l'armée elfique, mais aussi le grand cercle druidique, d
             description={`Seules les tireuses au cœur dénué de tout vice peuvent aspirer à rejoindre le clan des Amazones. Experte dans l'éradication des créatures mortes-vivantes, l'Amazone peut sentir les profanateurs de la vie grâce à la pureté de son âme. Une fois qu'elle a identifié sa proie, rien ne peut l'empêcher de vaincre sa cible, son arc enchanté dotant chaque flèche d'une puissance de lumière destructrice pour toute créature revenant d'outre tombe. On raconte aussi que la pureté de l'Amazone lui permet de résister à certains fléaux.
 
 Chose certaine, ce groupe sélect de chasseuses de morts-vivants attire la curiosité, même parmi les elfes, puisque l'Amazone a complètement épousé la soif de tuer les immondices sans égard au contrôle habituel chez les Elfes. Chez les serviteurs de Shakoyolin, ces guerrières de la rédemption sont sources de légendes terrifiantes, même pour les liches les plus aguerries.`}
-            pouvoirs={["Arc Amazone : dégâts ×2 contre les morts-vivants"]}
+            pouvoirs={["Arc de la Rédemption : contre les morts-vivants"]}
           />
           <ClassCard
             image="3classe-ranger"
@@ -351,19 +351,19 @@ Ne vous laissez pas tromper, on serait porté à croire que ce ne sont que de si
             description={`Le lion blanc a trouvé le calme dans les landes glaciales de Khislev. Le vent frigide, les arbres dénudés et le silence absolu ont apporté un baume sur les souffrances qui mènent à la voie du guerrier sombre. Véritable ermite, la venue d'un lion blanc dans Toyalis ou sur le champ de bataille est un événement en soi, car il a fait son nid parmi les géants de glace et les ettins qu'il chasse sans relâche et n'en sort que lorsque le devoir l'appelle. On raconte en fait qu'il s'abreuve de la froideur des steppes pour calmer ses douleurs et emplir son coeur d'une conviction inébranlable. Il n'est pas rare de voir le Lion blanc se remettre instantanément de coups subis ou de sorts lancés ou alors utiliser les techniques transmises par tous les corps martiaux elfiques qu'il a perfectionnées sur Khislev. Sa hache, Imhlaril, est aussi une légende à elle seule, faisant rayonner sa rage meurtrière partout autour du guerrier.
 
 Mais, tel le lion de la jungle, le Lion blanc doit éventuellement retourner se reposer au sein de son repère frigide, car le froid vient à lui manquer cruellement.`}
-            pouvoirs={["Résistance glace", "Guérison de poison et paralysie au combat", "Purification", "Rage meurtrière", "Coup Circulaire"]}
+            pouvoirs={["Imhlaril : coup du lion", "Résistance glace", "Guérison de poison et paralysie au combat", "Rage meurtrière", "Coup Circulaire"]}
           />
           <ClassCard
             image="3classe-gardephoenix"
             name="Garde Phoenix" tier="Classe 3"
             description={`Il y a des siècles, Pukarm obtint d'Illuvatar la possibilité de choisir, parmi ses enfants, certains élus. Lorsque le maître des flammes est épaté par la conviction et la rage d'un guerrier sombre et que ce dernier rend l'âme, le corps du guerrier s'effrite en un tas de cendres. L'âme de l'elfe doit alors traverser son lot d'épreuves dans l'au-delà pour mériter une place au sein de l'ordre des Phoenix. Immortel parmi des êtres éternels, le Garde Phoenix est à la fois condamné à vivre éternellement une vie de rage et de guerre et béni par ses nouvelles capacités. Nimbé d'une aura de flammes, ce guerrier marche dans les rangs ennemis pour y semer la destruction avec sa hallebarde qui brûle les forces du mal sans égard à la puissance de l'ennemi, puisqu'il ne craint plus la mort. Lorsqu'enfin son adversaire croit l'avoir vaincu, des siècles de rage animent le phoenix dont le cadavre s'enflamme tel un brasero, répandant une furie ardente autour de lui alors que l'esprit reforme un nouveau corps dans l'antre des Phoenix. Certaines légendes racontent même que certaines armées ennemies auraient abdiqué en apercevant, des heures après avoir tué un de ces guerriers immortels, leur nemesis réapparaître à travers le front des elfes, prêt pour une deuxième ronde.`}
-            pouvoirs={["Résistance au feu", "Mort et renaissance du Phoenix", "Rage meurtrière", "Coup Circulaire"]}
+            pouvoirs={["Rage Ardente", "Résistance au feu", "Mort et renaissance du Phoenix", "Rage meurtrière", "Coup Circulaire"]}
           />
           <ClassCard
             image="3classe-epeistedilluvatar"
             name="Épéiste d'Illuvatar" tier="Classe 3"
             description={`L'épéiste d'Illuvatar a répondu à l'appel du maître de la foudre, devenant un membre à part entière du Temple d'Illuvatar et défenseur des valeurs elfiques, le Quendi Axan. Pieux combattant au service de la lumière céleste, l'épéiste d'Illuvatar devient à la foi le parangon des valeurs elfiques et le bras meurtrier de la colère divine. Sous les reflets lumineux de son armure aux couleurs du ciel étoilé imbue d'une puissance divine, le guerrier de la foudre avance sur le champ de bataille, sa lame légendaire, Armorhin, à la main, et terrasse les engeances mettant en péril Tyleene, Toyalis et le peuple des éons. La lumière n'ébranle plus ce guerrier, puisque la justice émane de lui telle une sentence mortelle, et il n'est pas rare que la foudre elle-même, inspirée par la puissance de son serviteur, s'abatte là où la lame touche les impies. Ce n'est pas pour rien que les rangs se brisent lorsqu'émerge du front l'épéiste d'Illuvatar.`}
-            pouvoirs={["Résistance à la foudre", "Double coup", "Épée Armorhin : dégâts de lumière"]}
+            pouvoirs={["Résistance à la foudre", "Double coup", "Épée Armorhin : dégâts de foudre"]}
           />
         </ClassAccordion>
 
@@ -408,7 +408,7 @@ Une telle puissance attire inévitablement l'admiration, même chez les Elfes, q
             description={`Seul le grand lancier qui se démarque par des capacités telles qu'on n'en voit qu'une poignée de cas par siècle peut aspirer aux tests de la garde royale. Ni la foi, ni les tours de magie ne peuvent paver la voie vers ce titre honorifique au sein de l'ordre qui a tenu le front lors du dernier exil du peuple elfique. Non, seulement un entraînement acharné sans égal. Armé de sa fidèle lance qui, dit-on, le suit jusqu'à la couche et vêtu d'une armure impénétrable, le garde royal est un guerrier tout simplement invincible tant sa maîtrise du combat est parfaite. Et derrière cette façade métallique se cache un combattant aux réflexes inégalés, érudit des tactiques militaires et des postures de combat. Une lance n'est pas qu'une arme, dans les mains du garde royal, c'est un outil de parade inégalable. Sur le champ de bataille, le garde royal attire les troupes vers lui et si l'ennemi commet l'erreur de l'ignorer, c'est empalé au bout d'une lance qu'il termine ses jours.
 
 Garde du corps, sentinelle de la cité, protecteur du palais royal, on retrouve ces gardes en devoir dans la cité ou en plein entraînement dans l'arène, appelant à eux des régiments de soldats elfiques entiers, par bravade ou par désir de parfaire leurs techniques, et à chaque fois, ils s'en sortent indemnes.`}
-            pouvoirs={["Bloque coup", "Empalement"]}
+            pouvoirs={["Bloque coup", "Empalement", "Lance de Garde royal : saignement"]}
           />
         </ClassAccordion>
 
@@ -445,7 +445,7 @@ Leur présence sur le champ de bataille sera vite remarquée, car le ciel se cou
             description={`Dans chaque terre, dans chaque forêt, auprès de chaque clairière ou rivière, toujours, un disciple est aux aguets. Rien qui ne constitue une menace pour le cycle et l'équilibre n'échappe à l'attention constante du Cercle Druidique grâce au Disciple de Gaia, reconnu comme véritable maître d'œuvre du Cercle. Maître d'un ordre dont les ramifications sont diverses, s'étendant partout sur Tyleene, le Disciple de Gaïa, à la fois voix de la sagesse et représentant de la piété, devient un conseiller indispensable pour les factions de Toyalis.
 
 Lorsqu'il faut agir, le disciple n'hésite pas et prend parfois les armes (son fidèle bâton) pour attaquer ou encore pour se défendre lorsqu'il soigne les soldats blessés. Et lorsque la situation le demande, le disciple combine la furie de tous les éléments et de tous les serviteurs de la nature réunis, les divinités élémentaires elles-mêmes apportant leur soutien au disciple. Terre, feu, eau et air se combinent dans une rage contrôlée par le disciple, maître des mots de pouvoir ancestraux et investi de la foi, secouant Tyleene elle-même dans un spasme de défense meurtrier.`}
-            pouvoirs={["Sorts druidiques suprêmes"]}
+            pouvoirs={["Sorts druidiques avancés : monstre de vent, tremblement de terre, iceberg, fusion avec la nature, armure de feuille, protection naturelle."]}
           />
           <ClassCard
             image="3classe-pretredilluvatar"
@@ -453,7 +453,7 @@ Lorsqu'il faut agir, le disciple n'hésite pas et prend parfois les armes (son f
             description={`Le prêtre d'Illuvatar représente la foi la plus pure du peuple elfique, véritable avatar du Créateur sur Tyleene. Par sa main, le ciel se déferle, laissant s'abattre la foudre, la lumière et la grêle sur les immondices qui envahissent Tyleene. À lui seul, le prêtre du Père de la foudre peut abattre une armée entière, canalisant Sa volonté divine en brûlant quelques saphirs et en psalmodiant d'anciennes prières léguées par Illuvatar lui-même!
 
 Le Temple d'Illuvatar est l'institution la plus influente du peuple elfique, présent au sein du conseil royal, du palais de justice, de la bibliothèque, de l'armée… bref, partout. Le prêtre d'Illuvatar devient donc, en plus d'un représentant de la foi elfique, un des êtres les plus influents du peuple du Créateur.`}
-            pouvoirs={["Résistance à la foudre", "Sorts divins d'Illuvatar les plus puissants"]}
+            pouvoirs={["Résistance à la foudre", "Sorts de foudre : esprit de foudre, coup de foudre, malédiction d'Illuvatar, tempête d'Illuvatar, grand éclair d'Illuvatar, appel d'une créature d'éclair, bâton d'Illuvatar, création d'un arc d'Illuvatar."]}
           />
         </ClassAccordion>
 
