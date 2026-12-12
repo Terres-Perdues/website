@@ -55,7 +55,7 @@ export default function Page() {
       <ContentPage
         title="Les Drows"
         subtitle="Royaumes"
-        image={assetPath('/backgrounds/Delgaia.jpg')}
+        image={assetPath('/backgrounds/Accueil-arriere-plan-Charna.jpg')}
         imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },

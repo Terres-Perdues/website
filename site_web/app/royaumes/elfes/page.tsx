@@ -55,8 +55,11 @@ export default function Page() {
       <ContentPage
         title="Les Elfes"
         subtitle="Royaumes"
-        image={assetPath('/backgrounds/portrait-elfes.png')}
+        image={assetPath('/backgrounds/Accueil-arriere-plan-Toyalis-v3.jpg')}
         imageSize={510}
+        // Zoom de 50 % centré sur le personnage en brun (à gauche du bassin)
+        imageScale={1.5}
+        imageOrigin="45.5% 34%"
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
           { label: 'Royaumes' },

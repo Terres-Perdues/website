@@ -13,6 +13,10 @@ interface ContentPageProps {
   image?: string
   imageSize?: number
   imageScale?: number
+  /** Point vers lequel le zoom (imageScale) se fait, ex. '45% 34%' (défaut : centre) */
+  imageOrigin?: string
+  /** Cadrage de l'image dans le cercle (object-position), ex. '0% 50%' (défaut : centre) */
+  imagePosition?: string
   breadcrumbs?: Breadcrumb[]
   leftText?: React.ReactNode
   rightText?: React.ReactNode
@@ -34,6 +38,8 @@ export default function ContentPage({
   image,
   imageSize = 280,
   imageScale = 1,
+  imageOrigin,
+  imagePosition,
   breadcrumbs,
   leftText,
   rightText,
@@ -90,7 +96,7 @@ export default function ContentPage({
                 position: 'relative',
               }}
             >
-              <Image src={image} alt={title} fill className="object-cover" style={{ transform: `scale(${imageScale})` }} />
+              <Image src={image} alt={title} fill className="object-cover" style={{ transform: `scale(${imageScale})`, transformOrigin: imageOrigin, objectPosition: imagePosition }} />
             </div>
           </div>
         )}
