@@ -19,6 +19,17 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   return { title: `${metier?.titre ?? 'Métiers'} - Terres Perdues` }
 }
 
+// Image ronde de chaque métier (les autres utilisent l'image provisoire)
+const imagesMetiers: Record<string, string> = {
+  armurier: '/backgrounds/Nain-page-derace.png',
+  'fabricant-armes': '/backgrounds/Nain-page-derace.png',
+  'fabricant-arcs': '/backgrounds/metier-fabricant-arcs.jpg',
+  menuisier: '/backgrounds/metier-menuisier.jpg',
+  bijoutier: '/backgrounds/metier-bijoutier.jpg',
+  agriculteur: '/backgrounds/metier-agriculteur.jpg',
+  alchimiste: '/backgrounds/metier-alchimiste.jpg',
+}
+
 const petit = { fontSize: 11, letterSpacing: '0.18em', color: '#7a7060' }
 
 export default function Page({ params }: { params: { slug: string } }) {
@@ -36,12 +47,8 @@ export default function Page({ params }: { params: { slug: string } }) {
       <ContentPage
         title={metier.titre}
         subtitle={metier.surtitre}
-        // Image provisoire (inscription.png) pour les métiers qui n'ont pas encore leur propre image
-        image={assetPath(
-          ['armurier', 'fabricant-armes'].includes(metier.slug)
-            ? '/backgrounds/Nain-page-derace.png'
-            : '/backgrounds/inscription.png',
-        )}
+        // Image propre au métier si elle existe, sinon image provisoire (inscription.png)
+        image={assetPath(imagesMetiers[metier.slug] ?? '/backgrounds/inscription.png')}
         imageSize={510}
         breadcrumbs={[
           { label: 'Accueil', href: '/' },
