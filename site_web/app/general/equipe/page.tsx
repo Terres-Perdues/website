@@ -26,7 +26,7 @@ const equipe = [
     noms: [
       'ZarGood', 'Drimacus', 'Le roi des koopas', 'Loerin', 'Lesmirald', 'Einalem58', 'Moca',
       'Berger du feu', 'JHONNYBEGOOD88', 'Luwi', 'Sibibi', 'Thomas De La Skeuil', 'Morath',
-      'KingPin', 'Moica', 'Deraniel', 'Lock', 'Arctus',
+      'KingPin', 'Moica', 'Deraniel', 'Lock', 'Arctus', 'Marco Landry',
     ],
   },
 ].map((groupe) => ({ ...groupe, noms: alphabetique(groupe.noms) }))
