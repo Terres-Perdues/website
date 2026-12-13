@@ -2,6 +2,7 @@ import InnerLayout from '@/components/InnerLayout'
 import ContentPage from '@/components/ContentPage'
 // Texte exact extrait de Contenus/Mythologie.docx (ne pas modifier à la main : regénérer depuis le Word)
 import blocs from './mythologie.json'
+import { faveurs, effetsDe } from './faveurs'
 
 export const metadata = { title: 'Religions - Terres Perdues' }
 
@@ -110,6 +111,21 @@ export default function Page() {
                   {t}
                 </p>
               ))}
+              {faveurs[d.nom] && (
+                <div style={{ marginTop: '1rem', backgroundColor: '#f3efe2', borderRadius: 10, padding: '0.75rem 1rem' }}>
+                  <p className="font-body uppercase" style={{ fontSize: 11, letterSpacing: '0.18em', color: '#7a7060', marginBottom: 6 }}>
+                    Faveurs à la sollicitation
+                  </p>
+                  <ul className="font-body list-disc pl-5" style={{ fontSize: 14, color: '#2a2a2a', lineHeight: 1.6 }}>
+                    {effetsDe(faveurs[d.nom].effets).map((e) => (
+                      <li key={e.effet}>{e.effet.charAt(0).toUpperCase() + e.effet.slice(1)}</li>
+                    ))}
+                  </ul>
+                  {faveurs[d.nom].note && (
+                    <p className="font-body italic" style={{ fontSize: 14, color: '#2a2a2a', marginTop: 6 }}>{faveurs[d.nom].note}</p>
+                  )}
+                </div>
+              )}
             </div>
           ))}
         </div>

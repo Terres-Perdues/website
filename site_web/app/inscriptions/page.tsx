@@ -29,7 +29,7 @@ export default function Page() {
               ['99', 'classes', ''],
               ['14', 'métiers', '/systemes/metiers'],
               ['13', 'spécialisations', '/systemes/specialisations'],
-              ['8', 'religions', '/systemes/religions'],
+              ['20', 'religions', '/systemes/religions'],
               ['58', 'territoires', '/systemes/territoires/atlas'],
             ].map(([nombre, libelle, lien]) => {
               const contenu = (

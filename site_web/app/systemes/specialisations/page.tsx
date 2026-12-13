@@ -1,4 +1,5 @@
 import InnerLayout from '@/components/InnerLayout'
+import Link from 'next/link'
 import ContentPage from '@/components/ContentPage'
 import TexteEnLigne, { type Segment } from '@/components/TexteEnLigne'
 import { assetPath } from '@/lib/asset-path'
@@ -28,6 +29,20 @@ export default function Page() {
         leftColumnMaxWidth={1000}
         leftText={
           <div className="font-body" style={{ fontSize: 16 }}>
+            {/* Mention spéciale : lien avec les points de grade */}
+            <aside style={{ ...st.encadre, backgroundColor: '#f3efe2', borderColor: '#d7ae5d', marginBottom: '1.75rem' }}>
+              <strong className="font-title" style={{ fontSize: '1.15rem', color: '#425d34', fontWeight: 400 }}>
+                Spécialisations, une autre manière de dépenser les PDGs
+              </strong>
+              <p style={{ ...st.paragraphe, fontSize: 15, marginTop: 4 }}>
+                Vos{' '}
+                <Link href="/systemes/points-de-grade" className="underline underline-offset-4" style={{ color: '#425d34', fontWeight: 600 }}>
+                  points de grade
+                </Link>{' '}
+                ne servent pas qu&apos;à gravir les classes : vous pouvez aussi les investir dans une spécialisation pour donner à votre personnage un savoir-faire bien à lui.
+              </p>
+            </aside>
+
             {/* En-tête : accroche à gauche, citation à droite */}
             <div className="flex flex-col lg:flex-row gap-6 lg:gap-12">
               <div style={{ flex: '1 1 0' }}>
