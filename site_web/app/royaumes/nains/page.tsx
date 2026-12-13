@@ -279,7 +279,7 @@ Maîtres des flammes et des métaux, ils connaissent les secrets de la matière 
 Mais lorsque les tambours de guerre retentissent, les Marteleurs quittent leurs enclumes pour rejoindre leurs frères d'armes. Leurs percussions résonnent comme les battements du cœur de la montagne, enveloppant les guerriers d'une protection mystérieuse qui atténue les coups ennemis et leur permet de tenir face aux assauts les plus violents.
 
 Tant que résonneront leurs tambours, les enfants de Yuro plieront, mais ne se briseront jamais.`}
-            pouvoirs={['Tambour : réduction des dégâts alliés']}
+            pouvoirs={['Tambour : réduction des dégâts alliés', 'Fonte du minerai']}
           />
           <ClassCard
             image="2classe-marteleurdutonnerre"
@@ -291,7 +291,7 @@ Leurs corps endurcis résistent aux décharges les plus violentes, tandis que le
 Mais c'est lorsque résonne leur Tambour des fureurs que leur véritable puissance se manifeste. Ses battements éveillent une ardeur guerrière irrésistible chez leurs compagnons, décuplant la violence de leurs assauts et transformant chaque charge en un déferlement de fer et de foudre.
 
 Les vétérans racontent que certaines batailles furent remportées avant même que les premières lignes ne s'entrechoquent, tant le tonnerre de leurs tambours avait ébranlé le courage adverse. Car lorsque les Marteleurs du tonnerre marchent à la guerre, c'est la colère de Vanderroche qui gronde sous la terre.`}
-            pouvoirs={['Résistance foudre', 'Tambours de guerre et de fureur']}
+            pouvoirs={['Résistance foudre', 'Tambours de guerre et de fureur', 'Éclair de foudre via l\'arme']}
           />
           <ClassCard
             image="2classe-marteleurdebrume"
@@ -303,7 +303,7 @@ Leur chair résiste désormais aux acides les plus virulents, et leurs attaques 
 Leur Tambour des fureurs résonne au milieu des brumes corrosives, attisant la puissance des guerriers nains qui avancent sous son appel. Derrière le voile des vapeurs, le martèlement des armes annonce une offensive que peu de formations peuvent soutenir.
 
 Certains récits évoquent des forteresses dont les portes furent rongées jusqu'aux gonds et des armées contraintes d'abandonner leurs remparts devant l'avancée de ces artisans de la destruction. Les Marteleurs de brume ont fait de la corrosion une arme de guerre, et nul ne sait mieux qu'eux que les ouvrages les plus solides finissent toujours par céder.`}
-            pouvoirs={['Résistance acide', 'Tambours de guerre et de fureur']}
+            pouvoirs={['Résistance acide', 'Tambours de guerre et de fureur', 'Armure qui reflète les dégats']}
           />
           <ClassCard
             image="3classe-canonnierdutonnerre" imageExt="png"
@@ -327,7 +327,7 @@ Issu des Marteleurs de brume, il connaît les propriétés des minerais, des aci
 Son habileté à manœuvrer ces machines de guerre lui a valu le respect des ingénieurs et des officiers. Patient dans ses préparatifs, il étudie les distances, les angles et les faiblesses des fortifications avant d'ordonner le tir. Sa réputation repose moins sur le nombre de projectiles employés que sur les résultats obtenus.
 
 Les plus anciens artilleurs affirment qu'il suffit parfois d'un seul coup pour reconnaître la main d'un véritable maître. Quant aux ennemis qui ont eu l'occasion de vérifier cette affirmation, bien peu ont conservé des remparts suffisamment intacts pour en discuter.`}
-            pouvoirs={['Résistance à l\'acide', 'Canon à acide', 'Tambours de guerre et de fureur']}
+            pouvoirs={['Résistance à l\'acide', 'Canon à acide', 'Tambours de guerre et de fureur', 'Tambour protecteur magique']}
           />
         </ClassAccordion>
 
@@ -354,7 +354,7 @@ Au fil de leurs aventures, ils ont appris à manier plusieurs armes, à suivre l
 Leur familiarité avec les secrets de la montagne leur a également permis de développer une résistance remarquable à la magie. Ils savent graver des runes sur leurs armes et leurs pièces d'armure, perpétuant un savoir ancien qui leur offre des protections et des avantages précieux au combat.
 
 Respectés pour leur expérience, les Longues barbes sont souvent consultés avant les expéditions les plus périlleuses. Leurs conseils ne sont pas toujours accueillis avec enthousiasme, particulièrement lorsqu'ils commencent par rappeler comment les choses se faisaient autrefois. Mais il est rare qu'un jeune Nain ayant ignoré leurs avertissements commette deux fois la même erreur.`}
-            pouvoirs={['Explosion de gemme', 'Le vieux roc : bouclier de clan', 'Détection des pièges']}
+            pouvoirs={['Explosion de gemme', 'Le vieux roc : bouclier de clan', 'Détection des pièges', 'Bonus au mining']}
           />
           <ClassCard
             image="2classe-briseurdefer" imageExt="png"
@@ -378,7 +378,7 @@ Là où tant de Nains se laissent emporter par leur orgueil, il a appris à maî
 Mais derrière cette sérénité se cache une puissance que peu osent défier. Son toucher peut glacer la chair, ses armes portent la morsure du froid et, lorsqu'il invoque la grêle mythique, une tempête implacable s'abat sur ses ennemis. Même les plus farouches adversaires de Vanderroche ont appris à redouter cet ancien qui ne semble jamais céder à la colère.
 
 Les légendes racontent qu'un Nain blanc peut traverser les plus terribles batailles sans jamais hausser la voix. Il faut dire qu'après avoir vu tomber tant de royaumes et s'éteindre tant de générations, il sait qu'il n'est nul besoin de s'emporter pour faire trembler le monde.`}
-            pouvoirs={['Grêle mythique', 'Explosion de gemme', 'Le vieux roc : bouclier de clan', 'Détection des pièges']}
+            pouvoirs={['Grêle mythique', 'Explosion de gemme', 'Le vieux roc : bouclier de clan', 'Détection des pièges', 'Résistance au froid', 'Attaques glacées']}
           />
           <ClassCard
             image="3classe-pyromancien"
@@ -402,7 +402,7 @@ Autrefois Briseur de fer, il a consacré sa vie à comprendre les faiblesses des
 Certains récits lui attribuent également le pouvoir de faire surgir de formidables enclumes au-dessus de ses adversaires, comme si les forges de Vanderroche elles-mêmes venaient lui prêter main-forte. Les plus vieux guerriers jurent avoir vu des champions ennemis disparaître sous ces masses de métal, sans jamais comprendre d'où elles provenaient.
 
 Son nom figure parmi les plus illustres défenseurs du peuple de Yuro. On lui confie les passages qu'aucune armée ne doit franchir et les combats dont dépend parfois la survie du royaume. Quant aux ennemis assez téméraires pour le défier, ils découvrent qu'il existe une différence considérable entre parvenir à frapper un Nain guerrier et réussir à le vaincre.`}
-            pouvoirs={['Rune de l\'enclume', 'Renvoi des sorts', 'Brise armure', 'Brise arme', 'Explosion de gemme']}
+            pouvoirs={['Rune de l\'enclume', 'Armure qui reflète les sorts', 'Brise armure', 'Brise arme', 'Explosion de gemme']}
           />
         </ClassAccordion>
 
@@ -429,7 +429,7 @@ Loin des tavernes de Vanderroche, ils deviennent de redoutables chasseurs. Ils a
 La hache demeure leur arme de prédilection, et ils ont développé une technique particulière leur permettant de s'en servir autant pour se protéger que pour frapper.
 
 Les Tueurs sont accueillis avec un mélange d'admiration et d'inquiétude lorsqu'ils reviennent à Vanderroche. Leurs exploits alimentent les conversations, mais leurs anciennes blessures rappellent le prix de cette existence. Plusieurs ont déjà vaincu des monstres que des compagnies entières refusaient d'approcher. Pourtant, il semble toujours leur manquer quelque chose, puisqu'à peine revenus, ils cherchent déjà une proie plus terrible que la précédente.`}
-            pouvoirs={['Parade à la hache', 'Esquive ivre', 'Ivrognerie', 'Coup hachoir']}
+            pouvoirs={['Parade à la hache', 'Esquive ivre', 'Ivrognerie', 'Coup hachoir', 'Coup critique']}
           />
           <ClassCard
             image="3classe-sanguinaire"
@@ -441,7 +441,7 @@ Il ne cherche plus à déjouer son adversaire ni à ménager ses forces. Ses cou
 C'est lorsqu'on croit enfin l'avoir terrassé que tout bascule. Animé d'une rage primitive, il déploie une puissance que nul guerrier raisonnable ne saurait égaler. Les récits abondent de Sanguinaires ayant poursuivi le combat alors que leurs blessures auraient dû les condamner depuis longtemps. Plusieurs ne survivent d'ailleurs pas à leurs propres victoires.
 
 À Vanderroche, leurs noms figurent parmi ceux des plus grands combattants du royaume. Pourtant, les rares Sanguinaires qui reviennent de leurs expéditions accueillent les honneurs avec une indifférence troublante. Il semble que les louanges des vivants ne puissent satisfaire des Nains qui, depuis bien longtemps, n'ont cessé d'appeler la mort.`}
-            pouvoirs={['Rage ultime', 'Coup de décapitation', 'Esquive ivre', 'Ivrognerie', 'Coup hachoir', 'Parade à la hache']}
+            pouvoirs={['Rage ultime', 'Coup de décapitation', 'Esquive ivre', 'Ivrognerie', 'Coup hachoir', 'Parade à la hache', 'Hache qui produit un saignement']}
           />
           <ClassCard
             image="3classe-championtueur" imageExt="png"
@@ -453,7 +453,7 @@ Il a fait de la chasse aux créatures légendaires la raison même de son existe
 Les dépouilles de ses victimes lui permettent de confectionner des pièces d'armure aux propriétés exceptionnelles. Écailles de wyvernes ou os de démons deviennent autant de trophées que les plus grands seigneurs de Vanderroche lui envient.
 
 Son peuple admire son courage, mais les anciens reconnaissent dans cette quête une folie qu'aucune victoire ne semble pouvoir apaiser. Le Champion tueur a depuis longtemps reconquis l'honneur qu'il croyait perdu, sans jamais parvenir à s'en convaincre. On raconte que certains ont fini par trouver la mort en affrontant des créatures que nul autre Nain n'aurait osé provoquer. Quant aux autres, ils poursuivent leurs exploits avec la même ardeur, persuadés qu'après tant de victoires, la prochaine sera enfin celle qui leur apportera satisfaction.`}
-            pouvoirs={['Armure de trophées légendaires', 'Esquive ivre', 'Ivrognerie', 'Coup hachoir', 'Parade à la hache']}
+            pouvoirs={['Armure de trophées légendaires', 'Esquive ivre', 'Ivrognerie', 'Coup hachoir', 'Parade à la hache', 'Coups critiques accrus', 'Coup hachoir accru']}
           />
         </ClassAccordion>
 
@@ -468,7 +468,7 @@ Héritiers d'un savoir transmis depuis des générations, ils transforment les m
 Sa connaissance des équipements est d'ailleurs si complète qu'il peut manier toutes les armes et revêtir toutes les armures, y compris les imposantes armures de plates que les autres jeunes guerriers nains ne sauraient encore porter.
 
 Les seigneurs de Vanderroche recherchent leurs services, les guerriers portent fièrement leurs créations et les apprentis rêvent un jour d'égaler leur talent. Il faut toutefois une certaine prudence lorsqu'on complimente un Forgeron sur son dernier ouvrage : il pourrait bien entreprendre d'en expliquer chaque détail, et il serait fort impoli de l'interrompre avant la fin.`}
-            pouvoirs={['Port de toutes armures']}
+            pouvoirs={['Port de toutes armures', 'Bonus de gain de skills armurier et fabricant d\'armes']}
           />
           <ClassCard
             image="2classe-poseurderunes"
@@ -480,7 +480,7 @@ Leur métier exige une connaissance remarquable des métaux, mais également une
 Les combattants recherchent leurs services avant les expéditions périlleuses, tandis que les collectionneurs et les nobles rivalisent pour acquérir leurs créations. Il n'est d'ailleurs pas rare qu'un Poseur de runes consacre davantage de temps à perfectionner une inscription qu'à forger l'objet destiné à la recevoir.
 
 Malgré leur renommée, ces artisans savent que les secrets de leur discipline dépassent largement les connaissances d'un seul Nain. Avares de leurs secrets, ils sauront immédiatement reconnaître un confrère, avec lequel ils pourront passer des lunes entières à perfectionner leur art, non sans une saine pointe de compétition.`}
-            pouvoirs={['Gravure de runes sur armes et armures']}
+            pouvoirs={['Runes mineures : bannissement, combustion, tranchante, blessure ouverte, glace, corrosion, puissance, mange-sort, foudre.']}
           />
           <ClassCard
             image="3classe-maitredesrunes"
@@ -492,7 +492,7 @@ Après une vie consacrée à l'étude des métaux et des inscriptions anciennes,
 Sa renommée lui vaut une admiration presque religieuse. Les apprentis étudient ses créations, les nobles recherchent ses faveurs et les artisans les plus expérimentés viennent solliciter ses conseils. Pourtant, il demeure profondément attaché à son atelier, où chaque nouvel ouvrage représente l'occasion de perfectionner un art auquel il a consacré son existence.
 
 On raconte que certains Maîtres des runes ont refusé des fortunes et fait patienter des rois pour achever une simple inscription. Il faut dire qu'à leurs yeux, les couronnes changent de tête bien plus souvent qu'une rune correctement gravée ne perd son pouvoir.`}
-            pouvoirs={['Runes majeures']}
+            pouvoirs={['Runes majeures : pierre, bannissement, vie, maux, kabale, foudre, trépas.', 'Port des armes et armures des autres 3e classes', 'Chances accrues de création de runes']}
           />
         </ClassAccordion>
 
@@ -505,6 +505,9 @@ On raconte que certains Maîtres des runes ont refusé des fortunes et fait pati
               <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Bières naines</p>
               <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
               <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Runes, tambours, canons</p>
+              <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 2 }}>Mousquet</p>
+              <p className="font-body" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Fabriqué par les bricoleurs, avec balles de plomb et soufre.</p>
             </div>
           </div>
         </ClassAccordion>

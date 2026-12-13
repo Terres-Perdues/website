@@ -1,0 +1,503 @@
+{
+  "surtitre": "Treize voies · Un choix personnel",
+  "titre": [
+    {
+      "t": "Ce qui vous rend"
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "singulier.",
+      "i": true
+    }
+  ],
+  "accroche": "Au-delà de votre classe et de votre métier, une spécialisation façonne votre manière de parcourir les Terres Perdues.",
+  "citation": "« On reconnaît un compagnon à ce qu’il sait faire lorsque les autres hésitent. »",
+  "citationNote": "Rencontrez treize personnages, écoutez leur expérience et choisissez la voie qui donnera du relief à la vôtre.",
+  "regles": [
+    {
+      "titre": "Un seul choix",
+      "texte": [
+        {
+          "t": "Choisissez depuis le bouton Spécialisation de "
+        },
+        {
+          "t": ".statut",
+          "b": true
+        },
+        {
+          "t": ". La spécialisation reste distincte du métier."
+        }
+      ]
+    },
+    {
+      "titre": "Dix niveaux",
+      "texte": [
+        {
+          "t": "Niveau 1 : 5 PDG, après confirmation. Puis 10, 15… jusqu’à 50 PDG par montée : 275 PDG au total. Délai de progression de sept jours."
+        }
+      ]
+    },
+    {
+      "titre": "Changer de voie",
+      "texte": [
+        {
+          "t": "Abandonner sa spécialisation ouvre un délai de trente jours avant un nouveau choix. Sa progression n’est pas conservée."
+        }
+      ]
+    }
+  ],
+  "catalogueTitre": "À chacun sa voie",
+  "catalogueTexte": "Ouvrez un portrait pour lire son récit et ses usages.",
+  "recherche": {
+    "label": "Trouver une spécialisation, un personnage ou un usage",
+    "placeholder": "Ex. : récolte, stamina, elfe…",
+    "effacer": "Effacer",
+    "vide": "Aucune spécialisation ne correspond. Essayez un autre mot."
+  },
+  "fiches": [
+    {
+      "id": "bestiariste",
+      "icone": "2249.png",
+      "nom": "Bestiariste",
+      "etiquette": "Nouvelle spécialisation",
+      "devise": "Comprendre avant d’affronter.",
+      "voix": "Une voix de exploration",
+      "temoignage": [
+        "« Vous voyez une flamme qui marche. Moi, je vois une question à laquelle il faut répondre avant de décocher la première flèche. La brûler davantage ? Voilà une excellente manière de mourir instruit trop tard. Je prends le temps d’observer, de comparer, de noter. Au début, je distinguais seulement ce qui craignait le feu ou supportait le froid. Avec les années, mes relevés sont devenus plus précis. Mes compagnons se moquent de mes carnets jusqu’au jour où trois lignes leur épargnent un combat désastreux. Gardez vos yeux ouverts ; le courage ne dispense jamais de réfléchir. »"
+      ],
+      "auteur": "Thélian Sylveronce",
+      "auteurClasse": "Ranger · Elfe",
+      "pratiqueTitre": "En pratique",
+      "commande": ".bestiariste",
+      "points": [
+        [
+          {
+            "t": "Observer un PNJ vivant et visible, à six cases au plus. Les joueurs ne peuvent pas être étudiés."
+          }
+        ],
+        [
+          {
+            "t": "Niveaux 1–3 : affinités au feu et au froid ; niveau 4 : ajout de l’acide et de la foudre."
+          }
+        ],
+        [
+          {
+            "t": "Niveau 7 : valeurs élémentaires chiffrées ; niveau 10 : compétences de résistance magique et de magie. Les immunités de nature sont signalées."
+          }
+        ],
+        [
+          {
+            "t": "Délai entre observations : de 19 secondes au niveau 1 à 10 secondes au niveau 10. L’examen ne révèle pas tous les pouvoirs de la créature."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "depeceur",
+      "icone": "2272.png",
+      "nom": "Dépeceur",
+      "etiquette": "Nouvelle spécialisation",
+      "devise": "Ne rien gaspiller de ce que la chasse a coûté.",
+      "voix": "Une voix de récolte",
+      "temoignage": [
+        "« Les vivants détournent les yeux, puis viennent acheter ce que mes mains ont préservé. Une peau, un os, quelques gouttes de sang : tout n’a pas la même valeur, et tout ne supporte pas la même maladresse. Je travaille sans hâte. Il arrive que la pièce soit perdue malgré mes soins ; on ne recommence pas indéfiniment sur une matière déjà abîmée. Mais lorsque mon prélèvement réussit, un artisan aura de quoi travailler un peu plus longtemps. Vous appelez cela répugnant ? Je trouve plus répugnant de laisser pourrir ce dont quelqu’un pourrait encore faire usage. »"
+      ],
+      "auteur": "Varkesh Ossebrun",
+      "auteurClasse": "Nécrophage · Mort-vivant",
+      "pratiqueTitre": "En pratique",
+      "commande": ".depecer",
+      "points": [
+        [
+          {
+            "t": "Cibler à deux cases au plus un cadavre admissible issu d’une nouvelle chasse, après activation du système."
+          }
+        ],
+        [
+          {
+            "t": "Le prélèvement revient au chasseur crédité de la mort ou à un membre de son groupe actuel."
+          }
+        ],
+        [
+          {
+            "t": "Une seule tentative par cadavre, partagée entre tous les Dépeceurs, réussie ou non. Chance de réussite : 2 % par niveau, jusqu’à 20 %."
+          }
+        ],
+        [
+          {
+            "t": "Un succès ajoute une unité d’un composant sélectionné au cadavre. Aucun or, équipement ou trophée de boss supplémentaire ; les corps de joueurs, familiers et invocations sont exclus."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "porte-etendard",
+      "icone": "2284.png",
+      "nom": "Porte-Étendard",
+      "etiquette": "Nouvelle spécialisation",
+      "devise": "Donner au groupe un endroit où reprendre souffle.",
+      "voix": "Une voix de soutien",
+      "temoignage": [
+        "« Une marche se juge à ceux qui en reviennent, pas à celui qui arrive le premier. Lorsque les épaules s’affaissent et que les pas traînent, je plante notre bannière. Chacun sait alors où se rassembler et reprendre souffle. Je reste auprès d’elle ; un étendard abandonné n’a jamais rassuré personne. Ne lui prêtez pas le pouvoir d’arrêter une épée ni de refermer une blessure. Ce que j’offre est plus humble : une halte tenue, quelques instants de répit et la certitude que personne ne repartira seul. Nous avancerons ensemble lorsque les jambes pourront de nouveau nous porter. »"
+      ],
+      "auteur": "Hadrien de Vauclerc",
+      "auteurClasse": "Chevalier · Humain",
+      "pratiqueTitre": "En pratique",
+      "commande": ".etendard · .etendardretirer",
+      "points": [
+        [
+          {
+            "t": "Chaque déploiement consomme cinq tissus et une bûche. Attendre cinq minutes avant un nouveau déploiement, même après un retrait anticipé."
+          }
+        ],
+        [
+          {
+            "t": "Durée : 60 + 6 × niveau secondes. Le porteur doit rester sur place, connecté, vivant et hors combat."
+          }
+        ],
+        [
+          {
+            "t": "Niveaux 1–3 : rayon de 3 cases, +1 stamina par pulsation ; 4–6 : 4 cases/+2 ; 7–9 : 5 cases/+3 ; 10 : 6 cases/+4. Une pulsation toutes les cinq secondes."
+          }
+        ],
+        [
+          {
+            "t": "Effet sur le porteur et son groupe actuel, en ligne de vue, hors combat et après vingt secondes sans coup porté ou reçu. Aucun cumul entre bannières, aucun dépassement de stamina maximale. Aucun soin de PV ou de mana."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "soigneur",
+      "icone": "2243.png",
+      "nom": "Soigneur",
+      "devise": "Une main ferme lorsque les autres tremblent.",
+      "voix": "Une voix de soutien",
+      "temoignage": [
+        "« Posez cette arme et laissez-moi voir. Non, serrer les dents ne ferme pas une plaie. J’ai appris que chaque peuple a ses remèdes et ses habitudes ; on ne les traite pas tous avec le même geste. Mon travail consiste à tirer le meilleur de ceux que je sais employer. Je ne promets pas de miracle, encore moins de vous rendre prudent. Mais quand un compagnon croit ses forces épuisées, quelques soins bien donnés peuvent lui permettre de rentrer. Vous me remercierez en cessant de courir tête baissée vers la prochaine hache. »"
+      ],
+      "auteur": "Alix de Montfaucon",
+      "auteurClasse": "Chevalier · Humaine",
+      "pratiqueTitre": "En pratique",
+      "commande": "Effet passif sur les soins concernés",
+      "points": [
+        [
+          {
+            "t": "Bonus de soin de 10 % par niveau, jusqu’à +100 % au niveau 10."
+          }
+        ],
+        [
+          {
+            "t": "Concerne les voies de soin TP prévues : bière naine, potion de vigueur humaine, noirceur, maleplasme et soins de blessures par bandages elfes."
+          }
+        ],
+        [
+          {
+            "t": "Selon le remède, la spécialisation prise en compte est celle du consommateur ou du soigneur."
+          }
+        ],
+        [
+          {
+            "t": "N’augmente pas globalement tous les sorts de soin et ne garantit pas la réussite d’un traitement."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enchanteur",
+      "icone": "2244.png",
+      "nom": "Enchanteur",
+      "devise": "Faire durer dans la matière une volonté précise.",
+      "voix": "Une voix de artisanat",
+      "temoignage": [
+        "« Une lame bien forgée mérite mieux qu’un propriétaire impatient. Apportez l’instrument approprié, puis laissez-moi travailler. L’enchantement progresse par degrés : vouloir sauter les étapes est le privilège des imbéciles riches. Même une tentative infructueuse consume ce que vous avez préparé. Quant aux tatouages, ils exigent davantage qu’une peau libre et une jolie idée ; tous les corps ne peuvent recevoir les mêmes marques. Je peux vous apprendre la discipline. Pour la patience, je crains que vous ne deviez commencer seul. »"
+      ],
+      "auteur": "Sszareth Vhaldrin",
+      "auteurClasse": "Sorcier gris · Drow",
+      "pratiqueTitre": "En pratique",
+      "commande": "Utiliser les objets d’enchantement et les tatouages",
+      "points": [
+        [
+          {
+            "t": "Le niveau améliore les chances d’enchanter ; les étapes avancées restent plus difficiles."
+          }
+        ],
+        [
+          {
+            "t": "Objets mineurs et majeurs ont des limites distinctes. Arme ou armure et outil doivent être dans l’inventaire de l’utilisateur."
+          }
+        ],
+        [
+          {
+            "t": "Une tentative valide consomme l’objet d’enchantement, même en cas d’échec."
+          }
+        ],
+        [
+          {
+            "t": "La pose des tatouages dépend aussi du corps, des compétences et des marques déjà portées par le bénéficiaire."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "culturiste",
+      "icone": "2246.png",
+      "nom": "Culturiste",
+      "devise": "Le souffle se travaille aussi sûrement que les bras.",
+      "voix": "Une voix de endurance",
+      "temoignage": [
+        "« Encore une longueur ! Vous pourrez vous plaindre quand nous aurons fini. On s’imagine que mon secret est dans mes bras ; il est surtout dans les exercices que personne ne voit. J’apprends à retrouver mon souffle plus vite, à ne pas céder dès que le corps se raidit. Certaines entraves finissent par lâcher lorsqu’on leur oppose assez de ténacité. Toutes ? Bien sûr que non. Si mes épaules pouvaient résoudre chaque malheur, je n’aurais pas besoin de compagnons. Allez, relevez-vous : je vous accompagne pour la dernière longueur. »"
+      ],
+      "auteur": "Borin Rochevive",
+      "auteurClasse": "Longue Barbe · Nain",
+      "pratiqueTitre": "En pratique",
+      "commande": "Effet passif",
+      "points": [
+        [
+          {
+            "t": "Récupère deux points de stamina à intervalles variables, de plus en plus courts avec le niveau."
+          }
+        ],
+        [
+          {
+            "t": "Chance de se libérer lors des contrôles de certaines paralysies TP : 10 % par niveau."
+          }
+        ],
+        [
+          {
+            "t": "Ne donne pas de bonus permanent de force et ne protège pas contre toutes les formes d’immobilisation."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "acrobate",
+      "icone": "2248.png",
+      "nom": "Acrobate",
+      "devise": "Ne plus être là où le coup devait tomber.",
+      "voix": "Une voix de endurance",
+      "temoignage": [
+        "« Vous avez vu ce pavé ? Moi aussi. La différence, c’est que j’en ai fait un appui avant que votre ami ne termine son grand mouvement d’épée. Je travaille l’équilibre, les chutes et cette décision minuscule qui consiste à céder un pas plutôt qu’une côte. Parfois cela suffit, parfois je prends le coup comme tout le monde. Ne confondez jamais adresse et invulnérabilité. Une bonne acrobate connaît surtout le prix d’une sortie oubliée. Et maintenant, si vous voulez poursuivre cette conversation, il faudra me suivre. »"
+      ],
+      "auteur": "Lyss Veldrane",
+      "auteurClasse": "Coureur d’égout · Drow",
+      "pratiqueTitre": "En pratique",
+      "commande": "Effet passif",
+      "points": [
+        [
+          {
+            "t": "Chance d’annuler un impact traité par l’événement d’esquive : environ 1,33 % par niveau, jusqu’à 13,33 %."
+          }
+        ],
+        [
+          {
+            "t": "Peut concerner des impacts magiques empruntant ce même traitement."
+          }
+        ],
+        [
+          {
+            "t": "N’annule pas automatiquement toutes les sources de dégâts et n’accorde aucun déplacement spécial."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "devot",
+      "icone": "2254.png",
+      "nom": "Dévot",
+      "devise": "Entretenir sa foi, même dans le silence.",
+      "voix": "Une voix de soutien",
+      "temoignage": [
+        "« Vous venez demander une faveur ; je viens entretenir une fidélité. La différence ne tient pas à la richesse de notre bourse, mais au soin que nous apportons à nos gestes. Mes offrandes et mes sollicitations bénéficient de cette pratique patiente. Pourtant, je ne vous dirai jamais que les dieux nous doivent une réponse. Il arrive que la flamme vacille et que rien ne change. Je reviens alors le lendemain. Une foi qui ne connaît que les jours favorables n’a pas encore appris à se tenir debout. »"
+      ],
+      "auteur": "Elarion Aubeclaire",
+      "auteurClasse": "Prêtre d’Illuvatar · Elfe",
+      "pratiqueTitre": "En pratique",
+      "commande": "Offrandes et sollicitations divines",
+      "points": [
+        [
+          {
+            "t": "Majoration de 5 % par niveau des valeurs prises en compte pour certaines offrandes et sollicitations, jusqu’à +50 %."
+          }
+        ],
+        [
+          {
+            "t": "Les plafonds, coûts et possibilités d’indifférence du système religieux continuent de s’appliquer."
+          }
+        ],
+        [
+          {
+            "t": "Ne garantit ni une récompense précise ni une amplification des dégâts sacrés."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "chercheur",
+      "icone": "2270.png",
+      "nom": "Chercheur",
+      "devise": "Accorder au savoir le temps qu’il réclame.",
+      "voix": "Une voix de exploration",
+      "temoignage": [
+        "« Vous appelez cela attendre. J’appelle cela vérifier. Les textes se contredisent, les témoins oublient et les certitudes vieillissent souvent plus mal que leurs auteurs. Dans un lieu propice à l’étude, je rassemble ce qui peut l’être et laisse les questions mûrir. L’expérience rend ces heures plus fécondes ; elle ne transforme pas chaque découverte en trésor. Si vous cherchez une fortune immédiate, la porte est derrière vous. Si vous cherchez à comprendre, prenez une chaise et commencez par expliquer pourquoi votre première hypothèse pourrait être fausse. »"
+      ],
+      "auteur": "Séverin Valombre",
+      "auteurClasse": "Liche · Mort-vivant",
+      "pratiqueTitre": "En pratique",
+      "commande": ".recherche",
+      "points": [
+        [
+          {
+            "t": "S’emploie dans les régions prévues pour la recherche, avec des périodes d’étude de cinq à quinze minutes."
+          }
+        ],
+        [
+          {
+            "t": "Le supplément de points tiré par période va de zéro à niveau − 1 ; le niveau 1 n’ajoute donc pas encore de points."
+          }
+        ],
+        [
+          {
+            "t": "Les points de recherche ne constituent pas une promesse de recette ou de récompense automatique."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "naturaliste",
+      "icone": "2280.png",
+      "nom": "Naturaliste",
+      "devise": "Connaître ce qui empoisonne pour mieux lui résister.",
+      "voix": "Une voix de endurance",
+      "temoignage": [
+        "« Ne touchez pas cette sève. Son parfum est agréable, n’est-ce pas ? La forêt n’a jamais promis que ce qui plaît serait sans danger. J’ai appris à reconnaître certaines agressions et à leur opposer une résistance que l’habitude a renforcée. Cela ne m’autorise pas à boire n’importe quoi ni à rire devant chaque venin. Mon premier conseil reste de ne pas s’empoisonner. Le second est de garder un remède à portée. Tout ce que je sais vient ensuite, lorsque les deux premiers n’ont pas suffi. »"
+      ],
+      "auteur": "Saëlorn Feuilledambre",
+      "auteurClasse": "Druide · Elfe",
+      "pratiqueTitre": "En pratique",
+      "commande": "Effet passif",
+      "points": [
+        [
+          {
+            "t": "Chance de neutraliser certains poisons TP : 10 % par niveau, jusqu’à 100 % sur les contrôles couverts."
+          }
+        ],
+        [
+          {
+            "t": "Concerne notamment le poison mineur et des voies de poison du Moine et des pièges du Maçon."
+          }
+        ],
+        [
+          {
+            "t": "Ne confère pas une immunité universelle aux poisons, à l’acide ou à la magie."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "prospecteur",
+      "icone": "2296.png",
+      "nom": "Prospecteur",
+      "devise": "Lire la roche avant de lever la pioche.",
+      "voix": "Une voix de récolte",
+      "temoignage": [
+        "« Frappez là. Pas plus fort : mieux. Le minerai n’a que faire de votre impatience. J’ai passé assez d’heures dans la poussière pour reconnaître la différence entre une veine prometteuse et une belle perte de temps. Ma spécialisation me permet de pousser plus loin l’apprentissage du minage, mais aucune inscription ne met le métier dans vos mains. Il faut descendre, travailler, recommencer. Le jour où vous écouterez la roche avant de lui donner des ordres, nous pourrons parler de progrès. »"
+      ],
+      "auteur": "Dagna Brisefil",
+      "auteurClasse": "Mineur · Naine",
+      "pratiqueTitre": "En pratique",
+      "commande": "Pratiquer le minage TP",
+      "points": [
+        [
+          {
+            "t": "Ouvre un plafond de progression spécialisé de 32,5 % au niveau 1, augmenté de 7,5 points par niveau jusqu’à 100 %."
+          }
+        ],
+        [
+          {
+            "t": "Les gains doivent être obtenus en pratiquant ; choisir la spécialisation n’accorde pas directement ce niveau de compétence."
+          }
+        ],
+        [
+          {
+            "t": "Sur les parcours TP raccordés, un plafond de classe supérieur conserve sa progression. Aucun bonus automatique de quantité récoltée."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "bucheron",
+      "icone": "2291.png",
+      "nom": "Bûcheron",
+      "devise": "Un bon coup de hache commence par un regard.",
+      "voix": "Une voix de récolte",
+      "temoignage": [
+        "« Au camp, on remarquait mes bras. Dans les bois, mon maître remarquait surtout mes erreurs. Il m’a appris à placer mes pieds, à choisir mon angle et à ne jamais laisser la fatigue décider du prochain coup. J’ai poursuivi cet apprentissage après avoir pris les armes. Une troupe a besoin de bois aussi sûrement que de courage, et j’aime savoir que mes mains peuvent servir aux deux. N’attendez pas que votre titre abatte l’arbre : il vous donne la possibilité d’apprendre davantage. Le reste vous appartient. »"
+      ],
+      "auteur": "Ronan Valdebrume",
+      "auteurClasse": "Soldat · Humain",
+      "pratiqueTitre": "En pratique",
+      "commande": "Pratiquer la coupe de bois TP",
+      "points": [
+        [
+          {
+            "t": "Ouvre un plafond de progression spécialisé de 32,5 % au niveau 1, augmenté de 7,5 points par niveau jusqu’à 100 %."
+          }
+        ],
+        [
+          {
+            "t": "La compétence progresse par la pratique, sans gain immédiat à l’inscription."
+          }
+        ],
+        [
+          {
+            "t": "Sur les parcours TP raccordés, un plafond de classe supérieur conserve sa progression. Aucun bonus automatique de quantité récoltée."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "gouteur",
+      "icone": "2241.png",
+      "nom": "Goûteur",
+      "devise": "Mettre un nom sur ce qu’on vous sert.",
+      "voix": "Une voix de exploration",
+      "temoignage": [
+        "« La couleur est charmante. Ce n’est malheureusement pas une identification. J’ai goûté assez de préparations pour reconnaître certaines signatures, mais mes premières certitudes auraient mérité moins d’assurance et davantage de prudence. Aujourd’hui, mon palais me renseigne mieux. Je vous conseille tout de même de consulter un véritable artisan lorsque votre vie dépend du contenu du flacon. Deux dégustations ne font pas une connaissance infinie ; elles épuisent seulement ce qu’une potion accepte de vous apprendre. Et non, je ne goûterai pas votre soupe pour le même tarif. »"
+      ],
+      "auteur": "Néris de Clairval",
+      "auteurClasse": "Troubadour · Humaine",
+      "pratiqueTitre": "En pratique",
+      "commande": ".gouter",
+      "points": [
+        [
+          {
+            "t": "Identifie les potions TP compatibles avec une chance de réponse correcte de 10 % par niveau."
+          }
+        ],
+        [
+          {
+            "t": "En cas d’échec, l’identification peut être erronée : elle n’est pas nécessairement annoncée comme incertaine."
+          }
+        ],
+        [
+          {
+            "t": "Une potion accepte au plus deux dégustations. Ce pouvoir ne couvre pas automatiquement tous les objets ou aliments."
+          }
+        ]
+      ]
+    }
+  ],
+  "note": [
+    {
+      "t": "Terres Perdues · Les spécialisations"
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "Personnages et témoignages fictifs créés pour présenter les mécaniques du jeu."
+    }
+  ]
+}

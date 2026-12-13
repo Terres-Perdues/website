@@ -1,0 +1,417 @@
+{
+  "surtitre": "Le carnet pratique",
+  "titre": [
+    {
+      "t": "Le bon mot,"
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "au bon moment.",
+      "i": true
+    }
+  ],
+  "intro": "Consulter votre statut, retrouver vos pouvoirs ou rappeler un compagnon : les commandes qui vous accompagnent dans les Terres Perdues.",
+  "instruction": [
+    {
+      "t": "Commencez chaque commande par un "
+    },
+    {
+      "t": "point",
+      "b": true
+    },
+    {
+      "t": ", puis validez avec Entrée."
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "Par exemple : "
+    },
+    {
+      "t": ".statut",
+      "code": true
+    },
+    {
+      "t": ". Remplacez les indications entre chevrons par votre valeur ; les crochets indiquent un paramètre facultatif."
+    }
+  ],
+  "outils": {
+    "label": "Trouver une commande",
+    "placeholder": "Statut, animal, faveurs…",
+    "options": [
+      {
+        "valeur": "all",
+        "texte": "Tous les accès"
+      },
+      {
+        "valeur": "communes",
+        "texte": "Tous les joueurs"
+      },
+      {
+        "valeur": "specifiques",
+        "texte": "Selon votre voie"
+      },
+      {
+        "valeur": "roles",
+        "texte": "Rôles et appartenances"
+      }
+    ],
+    "vide": "Aucune commande ne correspond à votre recherche. Essayez un autre mot."
+  },
+  "sections": [
+    {
+      "id": "communes",
+      "numero": "01",
+      "titre": "Pour tous les voyageurs",
+      "texte": "Les gestes utiles au quotidien, sans condition de race ou de classe.",
+      "commandes": [
+        {
+          "code": ".statut",
+          "copie": ".statut",
+          "texte": [
+            {
+              "t": "Affiche votre statut, recalcule vos résistances et convertit les points de combat disponibles en grades."
+            }
+          ]
+        },
+        {
+          "code": ".istatut",
+          "copie": ".istatut",
+          "texte": [
+            {
+              "t": "Affiche le statut avec un fond invisible, avec les mêmes traitements que .statut."
+            }
+          ]
+        },
+        {
+          "code": ".territoire",
+          "copie": ".territoire",
+          "texte": [
+            {
+              "t": "Ouvre la carte des territoires ; les actions disponibles dépendent de vos droits."
+            }
+          ]
+        },
+        {
+          "code": ".regions",
+          "copie": ".regions",
+          "texte": [
+            {
+              "t": "Indique quelle race possède la région actuelle, ou précise qu’elle est libre."
+            }
+          ]
+        },
+        {
+          "code": ".saison",
+          "copie": ".saison",
+          "texte": [
+            {
+              "t": "Affiche la saison du secteur où vous vous trouvez."
+            }
+          ]
+        },
+        {
+          "code": ".hungry",
+          "copie": ".hungry",
+          "texte": [
+            {
+              "t": "Affiche votre état de satiété."
+            }
+          ]
+        },
+        {
+          "code": ".where",
+          "copie": ".where",
+          "texte": [
+            {
+              "t": "Affiche le nom de votre région et vos coordonnées."
+            }
+          ]
+        },
+        {
+          "code": ".desarme",
+          "copie": ".desarme",
+          "texte": [
+            {
+              "t": "Déséquipe les objets tenus dans vos deux mains."
+            }
+          ]
+        },
+        {
+          "code": ".retirer_bijoux",
+          "copie": ".retirer_bijoux",
+          "texte": [
+            {
+              "t": "Déséquipe vos bagues, bracelets, colliers et boucles d’oreilles."
+            }
+          ]
+        },
+        {
+          "code": ".lancer",
+          "copie": ".lancer",
+          "texte": [
+            {
+              "t": "Permet de sélectionner un objet porté puis une cible pour tenter un lancer, avec une main libre et assez de stamina."
+            }
+          ]
+        },
+        {
+          "code": ".trainer_bete",
+          "copie": ".trainer_bete",
+          "texte": [
+            {
+              "t": "Range votre animal ou monstre possédé dans une statuette ; double-cliquez dessus depuis votre sac pour le rappeler."
+            }
+          ]
+        },
+        {
+          "code": ".recherche",
+          "copie": ".recherche",
+          "texte": [
+            {
+              "t": "Commence une recherche dans un lieu autorisé et accumule des points tant que vous restez disponible."
+            }
+          ]
+        },
+        {
+          "code": ".necromancien",
+          "copie": ".necromancien",
+          "texte": [
+            {
+              "t": "Affiche votre valeur actuelle de nécromancie, quelle que soit votre classe."
+            }
+          ]
+        },
+        {
+          "code": ".anim <numéro>",
+          "copie": ".anim",
+          "texte": [
+            {
+              "t": "Joue une animation dont le rendu dépend de votre corps et du numéro choisi."
+            }
+          ]
+        },
+        {
+          "code": ".bark [numéro]",
+          "copie": ".bark",
+          "texte": [
+            {
+              "t": "Joue un cri ou un son correspondant à votre corps."
+            }
+          ]
+        },
+        {
+          "code": ".resend",
+          "copie": ".resend",
+          "texte": [
+            {
+              "t": "Actualise les informations et l’affichage transmis à votre client."
+            }
+          ]
+        },
+        {
+          "code": ".fix",
+          "copie": ".fix",
+          "texte": [
+            {
+              "t": "Rafraîchit l’affichage du personnage pour corriger certains défauts visuels."
+            }
+          ]
+        },
+        {
+          "code": ".self",
+          "copie": ".self",
+          "texte": [
+            {
+              "t": "Applique le ciblage en cours à votre propre personnage."
+            }
+          ]
+        },
+        {
+          "code": ".last",
+          "copie": ".last",
+          "texte": [
+            {
+              "t": "Applique le ciblage en cours à la dernière cible mémorisée."
+            }
+          ]
+        },
+        {
+          "code": ".helppage",
+          "copie": ".helppage",
+          "texte": [
+            {
+              "t": "Ouvre le panneau d’aide."
+            }
+          ]
+        },
+        {
+          "code": ".detail",
+          "copie": ".detail",
+          "texte": [
+            {
+              "t": "Active ou désactive le mode d’informations détaillées."
+            }
+          ]
+        },
+        {
+          "code": ".suicide",
+          "copie": ".suicide",
+          "texte": [
+            {
+              "t": "Met vos points de vie à zéro et déclenche la mort de votre personnage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specifiques",
+      "numero": "02",
+      "titre": "Selon votre voie",
+      "texte": "Des commandes liées à votre classe, votre spécialisation, votre foi ou votre état.",
+      "commandes": [
+        {
+          "code": ".pouvoirs",
+          "copie": ".pouvoirs",
+          "texte": [
+            {
+              "t": "Redonne les objets de pouvoirs manquants prévus pour votre classe et certains pouvoirs hérités."
+            }
+          ],
+          "acces": "Classes possédant des pouvoirs récupérables"
+        },
+        {
+          "code": ".corps",
+          "copie": ".corps",
+          "texte": [
+            {
+              "t": "Alterne entre les deux apparences corporelles prévues pour votre classe."
+            }
+          ],
+          "acces": "Morts-vivants : Squelette, Fantôme, Spectre, Banshee et Âme errante"
+        },
+        {
+          "code": ".lionblanc",
+          "copie": ".lionblanc",
+          "texte": [
+            {
+              "t": "Affiche le nombre de tokens dont vous disposez."
+            }
+          ],
+          "acces": "Lion blanc"
+        },
+        {
+          "code": ".faveurs",
+          "copie": ".faveurs",
+          "texte": [
+            {
+              "t": "Affiche vos faveurs de Caria disponibles et leur maximum."
+            }
+          ],
+          "acces": "Personnages disposant du compteur de faveurs"
+        },
+        {
+          "code": ".gouter",
+          "copie": ".gouter",
+          "texte": [
+            {
+              "t": "Tente d’identifier une potion, avec une fiabilité dépendant de votre niveau de spécialisation."
+            }
+          ],
+          "acces": "Spécialisation Goûteur"
+        },
+        {
+          "code": ".lycanthropie",
+          "copie": ".lycanthropie",
+          "texte": [
+            {
+              "t": "Déclenche votre transformation animale lorsque la lumière, votre état et la récupération le permettent."
+            }
+          ],
+          "acces": "Personnages atteints de lycanthropie"
+        },
+        {
+          "code": ".solicite",
+          "copie": ".solicite",
+          "texte": [
+            {
+              "t": "Tente d’obtenir une intervention divine selon votre divinité, votre dévotion et le hasard."
+            }
+          ],
+          "acces": "Personnages liés à une divinité"
+        },
+        {
+          "code": ".shrink",
+          "copie": ".shrink",
+          "texte": [
+            {
+              "t": "Range votre cheval dans une figurine ; vous pouvez vous cibler lorsque vous le montez."
+            }
+          ],
+          "acces": "Cavalier elfe et Dragone"
+        }
+      ]
+    },
+    {
+      "id": "roles",
+      "numero": "03",
+      "titre": "Vos responsabilités",
+      "texte": "Des commandes réservées à votre rôle ou à votre appartenance.",
+      "commandes": [
+        {
+          "code": ".possesseur",
+          "copie": ".possesseur",
+          "texte": [
+            {
+              "t": "Affiche le propriétaire référencé par l’objet ciblé."
+            }
+          ],
+          "acces": "Chefs de race"
+        },
+        {
+          "code": ".groster",
+          "copie": ".groster",
+          "texte": [
+            {
+              "t": "Ouvre le panneau de votre guilde."
+            }
+          ],
+          "acces": "Membres et maîtres de guilde"
+        }
+      ]
+    }
+  ],
+  "compagnon": {
+    "surtitre": "Voyager avec un compagnon",
+    "titre": "Une statuette, le même compagnon.",
+    "paragraphes": [
+      [
+        {
+          "t": "Avec "
+        },
+        {
+          "t": ".trainer_bete",
+          "code": true
+        },
+        {
+          "t": ", ciblez votre animal ou monstre vivant à trois cases maximum, en vue directe. Sa statuette rejoint votre sac. Son propriétaire peut ensuite la double-cliquer depuis son sac pour faire réapparaître la même créature."
+        }
+      ],
+      [
+        {
+          "t": "Aucun métier ni niveau de dressage n’est exigé. Descendez de votre monture avant de la ranger. Les invocations temporaires ne peuvent pas être conservées ainsi ; les golems utilisent leur propre menu de réduction. Les vendeurs et banquiers ne sont pas concernés."
+        }
+      ],
+      [
+        {
+          "t": "Le personnage doit être vivant, libre de ses mouvements et posséder un sac. Une statuette ramassée par un autre joueur ne lui permet pas de récupérer votre créature."
+        }
+      ]
+    ]
+  },
+  "fin": "Un point. Une commande. À vous de jouer."
+}

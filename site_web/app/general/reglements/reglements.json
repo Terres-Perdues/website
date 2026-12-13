@@ -1,0 +1,293 @@
+{
+  "surtitre": "Le pacte de la communauté",
+  "titre": [
+    {
+      "t": "Un monde partagé."
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "Des règles communes.",
+      "i": true
+    }
+  ],
+  "intro": "Le respect, le jeu de rôle et l’entraide sont au cœur des Terres Perdues. Ces règles sont obligatoires pour tous, en jeu et sur le forum.",
+  "reperes": [
+    {
+      "nombre": "1",
+      "texte": "compte par personne"
+    },
+    {
+      "nombre": "2",
+      "texte": "personnages maximum"
+    },
+    {
+      "nombre": "1",
+      "texte": "même race par compte"
+    }
+  ],
+  "boutonInscription": "Préparer mon inscription →",
+  "articles": [
+    {
+      "id": "respect",
+      "numero": "Article 01",
+      "titre": "Respect et comportement",
+      "regles": [
+        [
+          {
+            "t": "Respectez tous les joueurs et les membres de l’équipe. Cette obligation est réciproque."
+          }
+        ],
+        [
+          {
+            "t": "Les insultes hors jeu, le harcèlement, les règlements de comptes, les propos racistes, sexistes ou offensants, la pornographie et le cybersexe sont interdits."
+          }
+        ],
+        [
+          {
+            "t": "Distinguez le personnage de son joueur : les conflits en jeu ne doivent jamais devenir des conflits personnels."
+          }
+        ],
+        [
+          {
+            "t": "Utilisez le français dans les échanges sur le serveur et le forum."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "role",
+      "numero": "Article 02",
+      "titre": "Jeu de rôle et communauté",
+      "regles": [
+        [
+          {
+            "t": "Incarnez toujours votre personnage et faites-le interagir avec le monde de façon cohérente, même lorsque vous jouez seul. L’absence d’autres joueurs ne suspend pas les obligations de jeu de rôle (RP)."
+          }
+        ],
+        [
+          {
+            "t": "Respectez le RP dans les sections du forum qui lui sont réservées. Utilisez les espaces appropriés pour les échanges hors jeu (HRP)."
+          }
+        ],
+        [
+          {
+            "t": "Prenez connaissance de l’univers, de votre race, de votre classe et des informations publiées sur le forum."
+          }
+        ],
+        [
+          {
+            "t": "Contribuez à la vie de votre communauté et à l’entraide. Une classe malveillante ne justifie pas de nuire gratuitement aux autres."
+          }
+        ],
+        [
+          {
+            "t": "Respectez la hiérarchie et les procédures de votre race. Les titres et responsabilités s’acquièrent par l’implication."
+          }
+        ],
+        [
+          {
+            "t": "Accordez aux nouveaux joueurs le même respect qu’aux autres, sans leur garantir un statut particulier en jeu."
+          }
+        ],
+        [
+          {
+            "t": "Jouez les désaccords, crimes et rébellions de façon cohérente et acceptez leurs conséquences RP."
+          }
+        ],
+        [
+          {
+            "t": "Ne sabotez pas gratuitement les événements, les organisations ou le travail des autres joueurs."
+          }
+        ],
+        [
+          {
+            "t": "Il est interdit de tuer un personnage joueur sans interaction de jeu de rôle préalable (« instant kill »), sans justification RP, de manière abusive ou pour un motif HRP."
+          }
+        ],
+        [
+          {
+            "t": "N’imposez pas les actions, les pensées ou les réactions d’un autre personnage. Les scènes de violence sexuelle sont interdites."
+          }
+        ],
+        [
+          {
+            "t": "Ne vous déconnectez pas volontairement pour échapper à un combat, une arrestation ou aux conséquences d’une scène. En cas de problème technique, prévenez les participants ou l’équipe dès que possible."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "equipe",
+      "numero": "Article 03",
+      "titre": "Organisation et impartialité",
+      "regles": [
+        [
+          {
+            "t": "Respectez l’autonomie des races dans le choix de leurs dirigeants, leur organisation, la distribution de leurs richesses et l’administration de leurs territoires."
+          }
+        ],
+        [
+          {
+            "t": "Les responsables des races doivent éviter tout favoritisme qui lèse les joueurs. L’équipe peut intervenir dans ce cas."
+          }
+        ],
+        [
+          {
+            "t": "Aucun favoritisme entre les conseillers, les gestionnaires du jeu et les joueurs ne sera toléré. Les décisions, interventions, récompenses et sanctions doivent être impartiales."
+          }
+        ],
+        [
+          {
+            "t": "Les membres de l’équipe ne doivent pas utiliser ni transmettre des informations obtenues dans leurs fonctions pour avantager un joueur ou leur propre personnage."
+          }
+        ],
+        [
+          {
+            "t": "Adressez les plaintes et contestations en privé à l’équipe, avec les faits et les preuves disponibles. Les accusations publiques et le harcèlement sont interdits."
+          }
+        ],
+        [
+          {
+            "t": "Signalez tout soupçon de triche, de favoritisme ou d’abus de pouvoir à un gestionnaire non impliqué, avec les preuves disponibles."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "vols",
+      "numero": "Article 04",
+      "titre": "Vols, furtivité et espionnage",
+      "regles": [
+        [
+          {
+            "t": "Préparez tout vol ou toute opération d’espionnage par un RP cohérent, proportionné à son importance."
+          }
+        ],
+        [
+          {
+            "t": "Consignez les préparatifs et les actions sur le forum, public ou privé. Les conseillers évaluent si la préparation est suffisante."
+          }
+        ],
+        [
+          {
+            "t": "Une occasion fortuite, comme des clés tombées, un coffre non verrouillé ou un ennemi rencontré par hasard, peut être exploitée sans préparation. Un compte rendu RP reste obligatoire après l’action."
+          }
+        ],
+        [
+          {
+            "t": "N’utilisez jamais en jeu une information connue uniquement hors jeu, notamment un plan publié sur le forum."
+          }
+        ],
+        [
+          {
+            "t": "Utilisez les pouvoirs de furtivité et de passage en territoire ennemi dans un contexte RP cohérent."
+          }
+        ],
+        [
+          {
+            "t": "Un vol non conforme entraîne la restitution des objets et des sanctions."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "comptes",
+      "numero": "Article 05",
+      "titre": "Comptes et personnages",
+      "regles": [
+        [
+          {
+            "t": "Un seul compte par personne est autorisé. Les comptes multiples entraînent le bannissement."
+          }
+        ],
+        [
+          {
+            "t": "Chaque compte peut contenir un maximum de deux personnages, obligatoirement de la même race."
+          }
+        ],
+        [
+          {
+            "t": "Chaque personnage doit faire l’objet d’un formulaire d’inscription distinct et être accepté avant de pouvoir être joué."
+          }
+        ],
+        [
+          {
+            "t": "Ne transférez pas automatiquement les connaissances, les relations ou les conflits d’un personnage à l’autre. N’utilisez pas votre second personnage pour venger le premier ou contourner une sanction."
+          }
+        ],
+        [
+          {
+            "t": "Il est interdit d’acheter, de vendre ou d’échanger des comptes, des personnages, des objets ou des services en jeu contre de l’argent réel ou des avantages extérieurs au jeu."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sanctions",
+      "numero": "Article 06",
+      "titre": "Triche et sanctions",
+      "regles": [
+        [
+          {
+            "t": "L’utilisation de scripts, de macros ou de logiciels permettant d’automatiser des actions en jeu est interdite, que le joueur soit présent ou absent."
+          }
+        ],
+        [
+          {
+            "t": "Signalez toute anomalie à l’équipe. Tout joueur surpris à exploiter un bug sera sanctionné, qu’il en tire un avantage pour lui-même ou pour autrui. La sanction peut aller jusqu’au bannissement."
+          }
+        ],
+        [
+          {
+            "t": "Il est interdit de contourner une restriction ou une sanction en utilisant un autre personnage, un autre compte ou l’aide d’un tiers."
+          }
+        ],
+        [
+          {
+            "t": "Trois avertissements entraînent un bannissement immédiat. Certaines infractions, notamment les comptes multiples, peuvent entraîner un bannissement direct."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "acceptation",
+      "numero": "Article 07",
+      "titre": "Acceptation et responsabilité",
+      "regles": [
+        [
+          {
+            "t": "En acceptant de jouer sur Terres Perdues, chaque joueur reconnaît avoir lu et accepté l’ensemble du présent règlement et s’engage à le respecter. Ces obligations s’appliquent à tous ses personnages et à sa participation au forum."
+          }
+        ],
+        [
+          {
+            "t": "Le non-respect du règlement peut entraîner les sanctions prévues, notamment une suspension ou un bannissement."
+          }
+        ],
+        [
+          {
+            "t": "La disponibilité du serveur et la conservation des personnages, objets et données de progression ne sont pas garanties. Des interruptions, corrections techniques ou pertes de données peuvent survenir."
+          }
+        ],
+        [
+          {
+            "t": "Dans les limites permises par la loi applicable, les responsables de Terres Perdues excluent leur responsabilité pour les dommages matériels résultant d’interruptions du service, de défaillances techniques ou de pertes de données."
+          }
+        ],
+        [
+          {
+            "t": "Aucune disposition du présent règlement ne supprime les droits ou recours auxquels un joueur ne peut légalement renoncer, ni n’exclut une responsabilité que la loi interdit d’exclure."
+          }
+        ]
+      ]
+    }
+  ],
+  "fin": {
+    "titre": "Prêt à rejoindre l’histoire ?",
+    "texte": "Chaque personnage doit être accepté avant de pouvoir être joué.",
+    "bouton": "Créer mon dossier →"
+  },
+  "version": "Règlement du 12 décembre 2026 · version 1.0"
+}

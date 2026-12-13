@@ -1,0 +1,1696 @@
+{
+  "surtitre": "Une chronique des territoires",
+  "titre": [
+    {
+      "t": "Le Conseil des"
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "trois couronnes",
+      "i": true
+    }
+  ],
+  "accroche": [
+    {
+      "t": "Les astres calculent."
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "Le roc se souvient."
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "Les racines réclament leur dû."
+    }
+  ],
+  "intro": "Dans une salle où l’on entend encore la pluie, trois souverains décident de ce qu’il faut pour tenir une terre. Aucun ne confond le pouvoir avec la même chose.",
+  "lienAtlas": {
+    "titre": "Explorer la carte interactive",
+    "texte": "Territoires, frontières et routes"
+  },
+  "lienLecture": "Prendre place au conseil",
+  "devise": "Un empire à mesurer. Un royaume à préserver. Un monde à laisser vivre.",
+  "souverains": [
+    {
+      "qui": "emperor",
+      "surtitre": "Zeidenburg · Les humains",
+      "titre": "L’Empereur",
+      "classe": "Mage Céleste",
+      "texte": "Son calme ressemble au ciel avant l’orage. Il calcule les délais, mesure les pertes et n’élève jamais la voix pour rappeler sa puissance. Il voit dans chaque route une possibilité, dans chaque promesse une condition."
+    },
+    {
+      "qui": "dwarf",
+      "surtitre": "Vanderroche · Les nains",
+      "titre": "Le Roi",
+      "classe": "Nain Blanc",
+      "texte": "La barbe claire, le regard taillé dans le givre. Héritier des anciennes barbes, il respecte les serments qui tiennent et les ouvrages qui durent. Son humour est sec ; sa patience, immense — sauf devant un mauvais compte."
+    },
+    {
+      "qui": "queen",
+      "surtitre": "Toyalis · Les elfes",
+      "titre": "La Reine",
+      "classe": "Disciple de Gaia",
+      "texte": "Elle écoute avant de parler, comme si les racines lui répondaient sous la pierre. Elle protège le vivant avec une douceur exigeante. Mais qui prend sa retenue pour de la faiblesse ignore ce que peuvent le vent et la terre."
+    }
+  ],
+  "barre": {
+    "texte": "Le récit et les règles, à la même table.",
+    "bouton": "Afficher les règles seules",
+    "lien": "Explorer la carte"
+  },
+  "sommaireTitre": "Les paroles du conseil",
+  "retourHaut": "Revenir en haut",
+  "chapitres": [
+    {
+      "id": "conseil",
+      "surtitre": "Des bannières et des frontières",
+      "titre": "Le monde ne tient pas dans une couronne",
+      "blocs": [
+        {
+          "type": "scene",
+          "s": [
+            {
+              "t": "La reine pose un gland sur la carte. L’empereur y avait déjà disposé cinq pierres de couleur. Le roi nain approche sa chaise : ses pieds ne grincent pas, mais le dallage craque."
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Cinquante-huit territoires. Soixante-seize liaisons. Cinq possessions sur notre carte de départ. J’ai connu des empires plus grands, et beaucoup moins bien ordonnés. Zeidenburg aux humains ; Toyalis aux elfes ; Vanderroche aux nains. Luccini porte les couleurs drows, Brujamonte celles des morts-vivants. Les autres terres sont libres. Pour l’instant. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Libres de nos couleurs, Empereur. Vous trouverez commode de ne pas confondre cela avec vides. Une rivière ne commence pas à couler le jour où votre scribe lui donne un nom. Nous devons connaître les habitants, les ressources et les chemins avant de prétendre gouverner. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Et reconnaître le bon drapeau. Si vous commandez une fortification sur la mauvaise colline, les pierres ne viendront pas s’excuser. Une terre, une bannière, des limites. Commençons par regarder où nous mettons les bottes. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Le premier geste du joueur",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "La commande "
+                },
+                {
+                  "t": ".territoire",
+                  "code": true
+                },
+                {
+                  "t": " ouvre la carte en jeu pour tous. Survolez un repère pour lire son nom, puis sélectionnez-le pour consulter ses détails. Les vues de surface et de souterrains donnent accès aux différents territoires. La carte indique les possessions par race, leur total et les états de guerre, avec les délais avant les prochaines étapes. Un seul clic sur un territoire révèle à tous son "
+                },
+                {
+                  "t": "nombre de soldats",
+                  "b": true
+                },
+                {
+                  "t": " et son "
+                },
+                {
+                  "t": "niveau de fortification",
+                  "b": true
+                },
+                {
+                  "t": ", même s’il appartient à une autre race."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Chaque territoire possède un nom, un drapeau, une zone géographique et une ancienneté d’occupation. Lorsque la date historique est inconnue, le menu le précise."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Ouvrir l’Atlas des royaumes",
+                  "href": "/systemes/territoires/atlas"
+                },
+                {
+                  "t": " pour explorer les zones, les voisins, les sens de passage et préparer un parcours. Sa répartition initiale est "
+                },
+                {
+                  "t": "statique",
+                  "b": true
+                },
+                {
+                  "t": " : 53 territoires libres et les cinq villes ci-dessus. Elle n’est pas reliée au serveur en direct."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "couronnes",
+      "surtitre": "Du dirigeant et des généraux",
+      "titre": "Confier une terre, garder sa charge",
+      "blocs": [
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Je veux savoir qui répond de chaque frontière. Que mon général dispose des moyens d’agir ; je conserverai ceux de le remplacer. Déléguer ma vigilance serait une faiblesse. Déléguer mes ordres est une nécessité. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Un général pour une terre, donc. Pas une poignée de titres jetés comme des clous dans un seau. Le responsable doit connaître la garnison, la réserve et le nom de celui qui ferme la porte le soir. J’aime les charges qu’on peut peser. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Le dirigeant conserve la charge de toutes les terres de son peuple. Son général reçoit la confiance d’en administrer une, ou plusieurs si elles lui sont confiées. Le titre seul ne fait pas de toutes les forêts son domaine. Et si un autre peuple prend la place, l’ancien mandat s’éteint avec l’ancienne bannière. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Qui peut gérer quoi ?",
+          "blocs": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "t": "Le dirigeant",
+                    "b": true
+                  },
+                  {
+                    "t": " garde le contrôle complet de tous les territoires de sa race."
+                  }
+                ],
+                [
+                  {
+                    "t": "Le général responsable",
+                    "b": true
+                  },
+                  {
+                    "t": " gère les territoires qui lui sont personnellement attribués."
+                  }
+                ],
+                [
+                  {
+                    "t": "Le bouton "
+                  },
+                  {
+                    "t": "« Ajouter un général à la gestion de ce territoire »",
+                    "b": true
+                  },
+                  {
+                    "t": " permet au dirigeant de choisir un général de sa race, connecté ou non. Il n’y a qu’un responsable par territoire ; une nouvelle nomination remplace la précédente."
+                  }
+                ],
+                [
+                  {
+                    "t": "Après une conquête, le général qui a lancé l’attaque devient responsable s’il conserve les qualités requises. Si le dirigeant a lancé l’attaque, il reste seul à la gestion jusqu’à une nomination."
+                  }
+                ],
+                [
+                  {
+                    "t": "Un général destitué, passé à une autre race ou remplacé perd ses droits. Une cession ou une conquête efface l’ancienne attribution."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Le monument de contrôle regroupe les territoires par race. Sur vos terres, les responsables peuvent envoyer une caravane, fortifier, installer des équipements, entraîner des habitants, déplacer des soldats, céder le territoire et modifier les droits de passage. Les terres adverses donnent accès au pillage, à l’espionnage et à l’attaque."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intendance",
+      "surtitre": "Des habitants, des ressources et des caravanes",
+      "titre": "Ceux qui nourrissent les bannières",
+      "blocs": [
+        {
+          "type": "scene",
+          "s": [
+            {
+              "t": "La reine déplace le gland loin d’une figurine de soldat. Une racine fine en sort et s’enroule autour d’une pièce d’or. L’empereur regarde la racine, puis la pièce. Il ne tente de reprendre ni l’une ni l’autre."
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Voici votre premier calcul : celui qui cultive ne garde pas simultanément la porte, et celui que vous envoyez mourir ne revient pas aux champs. Nos habitants soutiennent la richesse du territoire. Je n’interdis pas de leur donner des armes. J’exige que nous sachions ce que nous retirons à la terre. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Toutes les douze heures, la réserve reçoit sa part de production. Une installation ajoute dix pour cent du rendement de base ; mille habitants en ajoutent un pour cent. Trois installations, dix mille habitants, une base de cinq cents ressources par semaine : sept cents par semaine. Cinquante à chaque versement. Voilà une magie que mes intendants savent pratiquer. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Et les cinquante restent sur place jusqu’à leur collecte ou leur emploi. Si la réserve contient de l’or, elle finance d’abord les ordres de cette terre ; ma bourse ne couvre que le manque. Quatre cents pièces pour une caravane, une escorte si le chemin l’exige. Une réserve bien remplie sur une frontière mal tenue est une offrande que nous préparons à nos ennemis. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "La richesse doit revenir au coffre",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Bois, minerais, peaux, gemmes ou or : chaque territoire possède sa ressource. La production rejoint d’abord sa "
+                },
+                {
+                  "t": "réserve",
+                  "b": true
+                },
+                {
+                  "t": ", toutes les 12 heures. Une caravane à "
+                },
+                {
+                  "t": "400 or",
+                  "b": true
+                },
+                {
+                  "t": " part de la position du commanditaire, rejoint le drapeau, charge la réserve disponible, revient au point de départ et remet les ressources au coffre racial."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "La caravane continue sa route lorsqu’elle est attaquée et ne riposte pas. Après le chargement, la cargaison se trouve dans son sac ; si elle est tuée, les ressources récoltées font partie de son butin. Protégez donc le retour autant que l’aller."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Une installation coûte "
+                },
+                {
+                  "t": "2 000 or",
+                  "b": true
+                },
+                {
+                  "t": ", ajoute "
+                },
+                {
+                  "t": "10 % du rendement de base",
+                  "b": true
+                },
+                {
+                  "t": " et nécessite la pose du bon sur le territoire concerné. Limite : "
+                },
+                {
+                  "t": "10 installations",
+                  "b": true
+                },
+                {
+                  "t": ". La population peut croître chaque semaine lorsque la possession est stable, jusqu’au plafond propre au territoire. Une conquête peut la réduire."
+                }
+              ]
+            },
+            {
+              "type": "calcul",
+              "parts": [
+                {
+                  "t": "500 de base",
+                  "forme": "span"
+                },
+                {
+                  "t": "×",
+                  "forme": "b"
+                },
+                {
+                  "t": "1,40",
+                  "forme": "span"
+                },
+                {
+                  "t": "=",
+                  "forme": "b"
+                },
+                {
+                  "t": "700 par semaine",
+                  "forme": "strong"
+                }
+              ]
+            },
+            {
+              "type": "legende",
+              "s": [
+                {
+                  "t": "Exemple : 3 installations et 10 000 habitants. 700 ÷ 14 versements = 50 ressources toutes les 12 heures."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "habitants",
+      "surtitre": "De l’entraînement des soldats",
+      "titre": "Le prix d’une levée",
+      "blocs": [
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Je peux ordonner cent enrôlements avant le coucher du soleil. Mille pièces. Cent habitants cessent d’être comptés parmi les civils et cent soldats rejoignent l’armée de cette terre. Aucune ambiguïté dans le registre. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Dans le registre, peut-être. Leurs familles, elles, ne deviennent pas des colonnes. Entraînez ce que vous pouvez soutenir ; gardez assez de mains pour que vos victoires aient encore quelque chose à défendre. Une forêt privée de toutes ses pousses finit par n’être qu’un souvenir d’arbres. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Et ne me présentez pas cent gardiens quand je demande cent soldats. Les soldats sont l’armée du territoire. Les gardiens sont les créatures qui protègent le drapeau. Quant à mes remparts, ils ne marchent nulle part. Trois défenses, trois usages. Le scribe soulignera cela deux fois. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Convertir les habitants en soldats",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Dans la fiche d’un territoire que vous gérez, choisissez "
+                },
+                {
+                  "t": "« Entrainer des habitants »",
+                  "b": true
+                },
+                {
+                  "t": ", puis saisissez un nombre positif, "
+                },
+                {
+                  "t": "par multiples de 100",
+                  "b": true
+                },
+                {
+                  "t": ". Chaque groupe de 100 coûte 1 000 or."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Le territoire paie d’abord avec sa réserve d’or ; le personnage ne fournit que le complément. Pour un transfert ou une déclaration de guerre, c’est le territoire de départ choisi qui finance l’ordre. Sans assez d’or au total, rien n’est débité. Les autres ressources ne sont pas converties en or. Le pillage et l’espionnage, sans départ territorial sélectionné, restent payés par le personnage."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "À confirmation, les habitants sont retirés de la population civile et ajoutés au total de soldats. La production est recalculée. Il faut disposer des habitants et de l’or nécessaires ; les coûts sont prélevés en priorité dans la réserve d’or du territoire, puis seul le complément est pris sur le personnage."
+                }
+              ]
+            },
+            {
+              "type": "trois",
+              "items": [
+                {
+                  "titre": "Habitants",
+                  "texte": "Population civile et contribution à la production."
+                },
+                {
+                  "titre": "Soldats",
+                  "texte": "Effectif abstrait entraîné, transférable et engagé dans les assauts RISK."
+                },
+                {
+                  "titre": "Gardiens",
+                  "texte": "Créatures protectrices attachées au drapeau, à éliminer pendant la conquête classique."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "routes",
+      "surtitre": "Des frontières, des îles et des profondeurs",
+      "titre": "Le chemin commande la campagne",
+      "blocs": [
+        {
+          "type": "scene",
+          "s": [
+            {
+              "t": "Au-dessus de la carte, l’empereur fait apparaître une constellation. Chaque étoile se fixe sur un drapeau. D’un geste, il efface les lignes qui traversaient des terres sans passage. Le roi acquiesce ; la reine vérifie celles qui descendent sous les montagnes."
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« La distance à vol d’oiseau ne m’intéresse pas. Je veux une liaison que nous puissions employer. Pour attaquer cette place, le conseil me présentera les terres que je gère et qui la rejoignent directement. Je choisirai mon point de départ parmi elles. Une ambition sans base de départ n’est qu’un discours. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Et les passages ont un sens. Certaines portes vous laissent entrer sans promettre de vous ramener. Les îles suivent leurs liaisons maritimes ; les royaumes enfouis, leurs passages reconnus. Deux cavernes proches sur votre dessin peuvent être séparées par une montagne entière. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Enfin une carte qui respecte la montagne. Une liaison pour un ordre. Si votre route en traverse trois, vous préparerez trois étapes, pas un raccourci inventé entre deux gorgées. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "La règle de voisinage",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Une attaque ou un transfert utilise "
+                },
+                {
+                  "t": "une seule liaison directe",
+                  "b": true
+                },
+                {
+                  "t": " du réseau retenu, en respectant son sens. Les frontières terrestres, liaisons maritimes, passages souterrains et autres passages définis sont admis. Le territoire de départ appartient à votre race et doit être sous votre gestion."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Le calcul d’itinéraire de l’atlas peut relier plusieurs territoires pour préparer un voyage. Il n’autorise pas à envoyer une armée à travers toute cette chaîne en un seul ordre. Si aucun départ admissible n’existe, l’attaque ne peut pas être lancée. Une race sans possession ne dispose donc d’aucune base d’attaque territoriale."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marches",
+      "surtitre": "Du déplacement des armées",
+      "titre": "Vingt-quatre heures sur la route",
+      "blocs": [
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Cent cinquante soldats partent ; cent cinquante disparaissent du compte de la place. Cent cinquante pièces sont payées. Vingt-quatre heures plus tard, ils renforcent la destination. Entre les deux, ils sont en marche. On ne les inscrit pas dans deux garnisons pour faire plaisir à un comptable. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Je les enverrai aussi chez un autre de mes généraux, si son territoire appartient à notre peuple et touche le mien par une route permise. Une garnison est une ressource de l’empire, pas la collection privée d’un officier. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Et si la bannière de destination a changé ? Vos soldats ne doivent pas livrer leur serment au vainqueur. Qu’ils reviennent. Si leur foyer est perdu aussi, qu’on conserve leur trace. Une armée qui attend demeure une armée ; elle ne devient pas du néant parce que la carte nous déplaît. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Donner un ordre de transfert",
+          "blocs": [
+            {
+              "type": "ol",
+              "items": [
+                [
+                  {
+                    "t": "Depuis une terre que vous gérez, choisissez "
+                  },
+                  {
+                    "t": "« Envoyer une armée »",
+                    "b": true
+                  },
+                  {
+                    "t": "."
+                  }
+                ],
+                [
+                  {
+                    "t": "Sélectionnez un territoire directement accessible de votre race, même s’il est confié à un autre général."
+                  }
+                ],
+                [
+                  {
+                    "t": "Indiquez l’effectif à déplacer et confirmez le coût : "
+                  },
+                  {
+                    "t": "1 or par soldat",
+                    "b": true
+                  },
+                  {
+                    "t": "."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Les effectifs sont retirés immédiatement du départ et crédités après "
+                },
+                {
+                  "t": "24 heures",
+                  "b": true
+                },
+                {
+                  "t": ". Le menu "
+                },
+                {
+                  "t": "« Troupes en mouvement »",
+                  "b": true
+                },
+                {
+                  "t": " affiche les nombres, destinations, heures d’arrivée, retours et attentes."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Si la destination n’est plus amie à l’arrivée, les troupes reviennent en "
+                },
+                {
+                  "t": "24 heures supplémentaires",
+                  "b": true
+                },
+                {
+                  "t": ", sans nouveau paiement. Si l’origine est également perdue, elles restent en attente jusqu’à ce qu’elle appartienne de nouveau à leur race. Le transfert ne dispose pas d’une annulation manuelle."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assaut",
+      "surtitre": "Du premier combat : les soldats",
+      "titre": "Briser la garnison",
+      "blocs": [
+        {
+          "type": "scene",
+          "s": [
+            {
+              "t": "Le roi pose cinq dés de cristal sur le bois. Trois devant l’empereur, deux devant la reine. Une buée blanche suit ses doigts, puis disparaît. L’empereur sourit : il préfère un hasard mesurable à une assurance mal fondée."
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Tant qu’il reste un soldat à la défense, nous ne déclarons pas la conquête classique. Nous choisissons d’abord combien des nôtres nous engageons. Le conseil résout cet assaut immédiatement. Les survivants resteront à leur départ. Il faudra encore prendre la place. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Trois dés au plus pour l’attaque, deux pour la défense, selon les soldats encore debout. On range les jets du meilleur au moins bon. Meilleur contre meilleur, puis second contre second si chacun en a un. Une égalité appartient au défenseur : il connaît le seuil qu’il garde. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« La muraille aide aussi celui qu’elle abrite. Au-dessus du premier niveau de fortification, le meilleur dé de défense reçoit un point par niveau, jusqu’à deux. Puis les échanges continuent jusqu’à l’épuisement d’un camp. Voilà pourquoi je vous demandais de compter les vivants avant de compter les pièces. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Les dés de RISK, avec les fortifications",
+          "blocs": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "t": "Attaque : jusqu’à "
+                  },
+                  {
+                    "t": "3 dés à six faces",
+                    "b": true
+                  },
+                  {
+                    "t": ", limités au nombre de soldats engagés encore présents."
+                  }
+                ],
+                [
+                  {
+                    "t": "Défense : jusqu’à "
+                  },
+                  {
+                    "t": "2 dés à six faces",
+                    "b": true
+                  },
+                  {
+                    "t": ", limités aux défenseurs restants."
+                  }
+                ],
+                [
+                  {
+                    "t": "Les meilleurs jets sont comparés par paires. Chaque comparaison perdue retire "
+                  },
+                  {
+                    "t": "1 soldat",
+                    "b": true
+                  },
+                  {
+                    "t": ". "
+                  },
+                  {
+                    "t": "L’égalité favorise la défense.",
+                    "b": true
+                  }
+                ],
+                [
+                  {
+                    "t": "Bonus sur le "
+                  },
+                  {
+                    "t": "meilleur dé de défense uniquement",
+                    "b": true
+                  },
+                  {
+                    "t": " : niveau 1 ou inférieur, +0 ; niveau 2, +1 ; niveau 3 et plus, +2. Le résultat bonifié peut dépasser 6."
+                  }
+                ],
+                [
+                  {
+                    "t": "L’assaut se poursuit jusqu’à élimination d’un camp. Les soldats non engagés restent intacts ; les attaquants survivants restent sur leur territoire de départ."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Il n’y a pas de coût en or supplémentaire pour cet assaut. Les pertes sont définitives. Une victoire contre la garnison ne change pas la race propriétaire : elle ouvre la possibilité d’une déclaration classique séparée."
+                }
+              ]
+            },
+            {
+              "type": "exemple",
+              "titre": "Un échange sur une place fortifiée au niveau 2",
+              "ps": [
+                [
+                  {
+                    "t": "Attaque : "
+                  },
+                  {
+                    "t": "6 · 4 · 2",
+                    "b": true
+                  },
+                  {
+                    "t": ". Défense : "
+                  },
+                  {
+                    "t": "5 · 3",
+                    "b": true
+                  },
+                  {
+                    "t": ". Le meilleur dé défensif devient "
+                  },
+                  {
+                    "t": "6",
+                    "b": true
+                  },
+                  {
+                    "t": "."
+                  }
+                ],
+                [
+                  {
+                    "t": "6 contre 6 : un attaquant tombe. 4 contre 3 : un défenseur tombe. Le troisième dé d’attaque n’a pas de paire. "
+                  },
+                  {
+                    "t": "Bilan : une perte dans chaque camp.",
+                    "b": true
+                  },
+                  {
+                    "t": " Ce n’est qu’un échange ; l’assaut continue."
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bataille",
+      "surtitre": "Du second combat : la conquête classique",
+      "titre": "Prendre la place, pas seulement le champ",
+      "blocs": [
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« La garnison est à zéro. Je confirme maintenant la déclaration, depuis le territoire choisi. Sa réserve d’or fournit les mille pièces ; si elle ne suffit pas, je verse le complément. Une seule guerre physique programmée à la fois pour notre race. Cela ne m’empêche pas d’envoyer des soldats mener un assaut instantané sur une autre frontière accessible. J’ai assez de puissance pour menacer plusieurs frontières ; je ne confondrai pas cela avec la permission d’ouvrir plusieurs guerres. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« À la vingt-troisième heure, le monde entend parler du mouvement. À la vingt-quatrième, la bataille s’ouvre et les marqueurs arrivent dans les coffres. Dix minutes pour employer ces marqueurs. Trente minutes de bataille au total. Vos champions auront besoin d’être inscrits ; vos soldats comptés sur la carte ne les remplacent pas. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Et si les défenseurs reforment une garnison avant la fin ? »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« La conquête est annulée. Il nous faudra éliminer ces nouveaux soldats, puis déclarer à nouveau. Je surveillerai donc les renforts ennemis autant que leurs murs. Le temps est une force dont les mauvais stratèges oublient de tenir le compte. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Les heures d’une déclaration",
+          "blocs": [
+            {
+              "type": "etapes",
+              "items": [
+                {
+                  "titre": "Déclaration · 1 000 or",
+                  "texte": "Garnison à zéro et départ admissible. Le territoire entre en préparation."
+                },
+                {
+                  "titre": "Après 23 heures",
+                  "texte": "Annonce du mouvement des troupes."
+                },
+                {
+                  "titre": "Après 24 heures",
+                  "texte": "Ouverture de la bataille. Les marqueurs d’attaque et de défense arrivent dans les coffres raciaux."
+                },
+                {
+                  "titre": "Les 10 premières minutes",
+                  "texte": "Les marqueurs sont disponibles pour désigner les personnages participants."
+                },
+                {
+                  "titre": "30 minutes après l’ouverture",
+                  "texte": "Résolution de la bataille classique et de ses scores."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Les inscriptions et la présence des personnages dans la région alimentent les scores. Pour une victoire attaquante, le "
+                },
+                {
+                  "t": "score d’attaque doit être strictement supérieur",
+                  "b": true
+                },
+                {
+                  "t": " au score défensif et il ne doit rester "
+                },
+                {
+                  "t": "aucun gardien territorial",
+                  "b": true
+                },
+                {
+                  "t": ". L’égalité laisse la place au défenseur."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Une race ne mène qu’"
+                },
+                {
+                  "t": "une offensive classique à la fois",
+                  "b": true
+                },
+                {
+                  "t": ", préparatifs compris. Les assauts instantanés de soldats restent possibles pendant cette guerre, y compris contre une garnison sur un territoire déjà engagé. Seule une seconde guerre physique programmée est interdite ; subir une attaque ne consomme pas ce quota offensif."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Si un entraînement ou des renforts rendent une garnison au territoire, la conquête est annulée et les inscriptions et marqueurs associés sont retirés. Les 1 000 or de déclaration ne sont pas remboursés. Un changement de propriété du départ ou de la cible peut également annuler l’opération."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Si la place tombe, neuf habitants sur dix disparaissent de son compte. Les installations sont ramenées à une seule, les fortifications à néant. Les réserves demeurent, mais elles ne rendent pas la vie aux champs. Gaia me garde de confondre une terre conquise avec une terre guérie. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Après la bataille des joueurs",
+          "blocs": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "t": "Les défenseurs gagnent :",
+                    "b": true
+                  },
+                  {
+                    "t": " ils gardent le territoire. Les fortifications perdent un niveau, sans descendre sous zéro. Aucune autre réduction automatique de population ou d’installation n’est appliquée."
+                  }
+                ],
+                [
+                  {
+                    "t": "Les attaquants gagnent :",
+                    "b": true
+                  },
+                  {
+                    "t": " ils prennent immédiatement le territoire, même fortement fortifié. La population perd "
+                  },
+                  {
+                    "t": "90 %",
+                    "b": true
+                  },
+                  {
+                    "t": " de ses habitants ; les 10 % restants sont arrondis à l’entier inférieur. Les fortifications sont ramenées à "
+                  },
+                  {
+                    "t": "0",
+                    "b": true
+                  },
+                  {
+                    "t": " et les installations à "
+                  },
+                  {
+                    "t": "1, le minimum après conquête",
+                    "b": true
+                  },
+                  {
+                    "t": "."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Les installations supplémentaires sont perdues. L’installation minimale conserve son bonus de 10 % du rendement de base ; la production est recalculée avec la population restante. "
+                },
+                {
+                  "t": "Les ressources stockées, y compris l’or, restent sur le territoire",
+                  "b": true
+                },
+                {
+                  "t": " et passent au nouveau propriétaire. Le type de ressource et sa production de base sont conservés."
+                }
+              ]
+            },
+            {
+              "type": "exemple",
+              "titre": "Une terre de 8 000 habitants est conquise",
+              "ps": [
+                [
+                  {
+                    "t": "Elle conserve "
+                  },
+                  {
+                    "t": "800 habitants",
+                    "b": true
+                  },
+                  {
+                    "t": ", "
+                  },
+                  {
+                    "t": "0 fortification",
+                    "b": true
+                  },
+                  {
+                    "t": " et "
+                  },
+                  {
+                    "t": "1 installation",
+                    "b": true
+                  },
+                  {
+                    "t": ". Ses ressources encore en réserve restent disponibles au conquérant."
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defense",
+      "surtitre": "Des fortifications et des gardiens",
+      "titre": "La mémoire du roc",
+      "blocs": [
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Une fortification coûte mille quatre cents pièces et trente-six heures de travail. Mes murs favorisent les soldats aux dés. Mais si nos combattants perdent la bataille finale, aucune épaisseur de pierre ne retiendra notre bannière. Si nous repoussons l’ennemi, nous gardons la terre et perdons un niveau de fortification. Il faudra rebâtir. Un Nain Blanc sait ce que coûte une victoire. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Nos chasseurs peuvent rapporter des bons de gardiens dans leur butin. Ils permettent de placer des créatures protectrices sur les drapeaux de notre peuple. Elles ne sont pas les soldats entraînés parmi les habitants. Un assaut calculé ne les fait pas disparaître. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Dix gardiens au maximum. Nous pouvons encore en ajouter pendant les préparatifs, mais pas une fois la bataille classique ouverte. Je vois donc trois tâches : vaincre la garnison, préparer nos participants, puis abattre les protecteurs. Que personne ne m’annonce une conquête parce qu’il n’a accompli que la première. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Deux usages des fortifications, une défense vivante",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Le chantier de "
+                },
+                {
+                  "t": "36 heures",
+                  "b": true
+                },
+                {
+                  "t": " ajoute un niveau si la terre appartient toujours à la race qui l’a commandé. Le bonus aux dés de défense plafonne à +2, même si les fortifications montent davantage. Lors de la bataille finale, une défense victorieuse conserve le territoire et perd un niveau de fortification, avec un minimum de zéro, sans autre réduction automatique. Une victoire attaquante transfère immédiatement la terre, quel que soit son niveau de fortification : seuls 10 % des habitants restent (arrondis à l’entier inférieur), les fortifications tombent à zéro et les installations reviennent à une, le minimum après conquête. Le rendement est recalculé avec la population restante ; seul le bonus de 10 % de l’installation minimale est conservé parmi les bonus d’installation. Les ressources déjà stockées restent sur le territoire et passent sous le contrôle du nouveau propriétaire ; le type de ressource et sa production de base sont conservés."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Les bons de gardiens proviennent de certains butins. Un membre de la race propriétaire peut en affecter un au drapeau ; le titre de général n’est pas requis pour cette action. Limite : "
+                },
+                {
+                  "t": "10 gardiens",
+                  "b": true
+                },
+                {
+                  "t": ". Un gardien mort ne revient pas automatiquement. Ils doivent tous être éliminés pour que les attaquants puissent gagner la bataille classique."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ombres",
+      "surtitre": "De l’espionnage et du pillage",
+      "titre": "Ce que le silence ne prouve pas",
+      "blocs": [
+        {
+          "type": "scene",
+          "s": [
+            {
+              "t": "Une silhouette passe derrière la porte. L’empereur attend que ses pas se soient éloignés pour reprendre. La reine n’a pas tourné la tête ; une feuille posée près d’elle frémit dans une salle sans courant d’air."
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Sept cent cinquante pièces pour un espion. Il part vers le territoire, relève ce qu’il peut observer et doit revenir. Je ne veux pas une rumeur vendue comme une certitude. Je veux un rapport daté, et je veux savoir quand le messager n’est jamais revenu. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« La date compte autant que le nombre. Une garnison peut être levée après son passage. Une récolte peut partir dans une caravane. Le dernier rapport reçu raconte un instant, pas une promesse. Si le suivant disparaît, gardez l’ancien, mais ne le rajeunissez pas dans votre mémoire. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Et si vous voulez voler une réserve, dites-le franchement. Cent pièces pour un pic de pillage lié à la terre visée, une fenêtre de deux heures. On peut aussi s’en prendre aux installations. Vous prendrez peut-être des ressources ; vous n’aurez pas, pour autant, acheté la montagne. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Lire les renseignements avec leur date",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "L’espion effectue un "
+                },
+                {
+                  "t": "aller-retour",
+                  "b": true
+                },
+                {
+                  "t": ". Le rapport devient disponible dans la fiche ennemie après un retour réussi : propriétaire observé, fortifications, gardiens, soldats, population, installations, ressources, réserve, production et états relevés. Les renseignements sont partagés avec les responsables de sa race."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Un nouveau rapport réussi "
+                },
+                {
+                  "t": "remplace le précédent",
+                  "b": true
+                },
+                {
+                  "t": ". Un échec conserve le dernier rapport reçu et signale que l’espion n’est jamais revenu. Une nouvelle mission remplace celle déjà en cours pour la même cible et la même race. La mission peut échouer si l’espion meurt, disparaît ou ne revient pas dans son délai maximal d’une heure."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Les valeurs d’une fiche ennemie sont celles du rapport daté, lorsqu’il existe. La carte "
+                },
+                {
+                  "t": ".territoire",
+                  "code": true
+                },
+                {
+                  "t": " affiche publiquement l’armée et les fortifications actuelles dès la sélection d’un territoire, même ennemi. Le dialogue de préparation d’un assaut affiche aussi la garnison actuelle pour choisir les forces à engager."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Le "
+                },
+                {
+                  "t": "pic de pillage à 100 or",
+                  "b": true
+                },
+                {
+                  "t": " est lié à un territoire précis. La fenêtre de pillage dure "
+                },
+                {
+                  "t": "2 heures",
+                  "b": true
+                },
+                {
+                  "t": ". Le pillage vise les réserves ; l’outil peut également endommager des installations. Il ne transfère pas la propriété du territoire."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passages",
+      "surtitre": "De la diplomatie et des alertes",
+      "titre": "La frontière qui laisse passer",
+      "blocs": [
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Toutes les silhouettes qui franchissent un bois ne sont pas une invasion. Accordez un droit de passage à un peuple allié, et faites connaître cette décision. Gaia ne m’enseigne pas à confondre vigilance et hostilité envers toute vie qui se présente. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Accordé ou retiré, le droit doit être écrit. Sans lui, nos gardes et nos espions préviennent notre peuple. Je veux savoir si l’intrus est un voyageur, un espion ou une caravane. Pour cette dernière, donnez-moi sa position exacte : les traces de sabots se refroidissent vite. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Le passage n’est pas un titre de propriété. Il n’ouvre pas nos comptes à un général étranger, et ne lui donne pas le droit d’envoyer ses soldats administrer nos places. Une alliance utile se mesure aussi à ce qu’elle n’abandonne pas. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Droits de passage et présence hostile",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "La fiche indique les races autorisées. Les gestionnaires peuvent accorder ou retirer ces droits, ou céder le territoire à une autre race. Une cession retire l’ancienne délégation au général responsable."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Lorsqu’un intrus sans droit entre sur une terre, les "
+                },
+                {
+                  "t": "joueurs connectés de la race propriétaire",
+                  "b": true
+                },
+                {
+                  "t": " reçoivent un message. Les espions et les caravanes ennemies sont aussi signalés, avec leur type ; pour une caravane, l’alerte donne ses coordonnées "
+                },
+                {
+                  "t": "X, Y, Z et carte",
+                  "b": true
+                },
+                {
+                  "t": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "La présence continue ne provoque pas une alerte à chaque pas. Une fin de menace est annoncée lorsque plus aucun intrus de la race concernée ne demeure : départs ou déconnexions des joueurs, départs ou morts des espions et caravanes. Une autre race hostile peut encore être présente : les présences sont suivies séparément."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Un droit de passage règle les alertes d’intrusion. Il ne transforme ni un territoire adverse en possession amie, ni une suite de routes en liaison militaire directe."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missives",
+      "surtitre": "Des rapports militaires",
+      "titre": "Ce que les absents doivent apprendre",
+      "blocs": [
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Que mon général dorme ou qu’il soit à ma table, je veux que le combat lui laisse une trace. Le nom de l’attaquant, son origine, l’heure, les forces engagées, les pertes et les survivants. Une explication que l’on peut relire est plus utile qu’un cri perdu dans la nuit. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Une missive dans son sac, et une dans celui du dirigeant. Une seule s’il porte les deux charges. Si le destinataire est présent, qu’un message le prévienne. S’il est absent, le parchemin attendra. La mauvaise nouvelle ne devient pas meilleure parce qu’on oublie de la livrer. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Et que le rapport distingue bien l’assaut de soldats de la bataille des personnages. Les uns laissent un décompte de survivants. L’autre laisse un score, une défense tenue avec des murailles endommagées, ou une terre conquise. Nous devons à ceux qui se sont battus une mémoire exacte. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Une trace durable pour les défenseurs",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "À chaque assaut, le dirigeant et le général responsable de la race défenderesse reçoivent une "
+                },
+                {
+                  "t": "missive dans leur sac",
+                  "b": true
+                },
+                {
+                  "t": ", même déconnectés. Les destinataires connectés reçoivent également un message en jeu. Le parchemin reste disponible après lecture."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Un assaut de soldats détaille l’attaquant et sa race, le territoire de départ, la cible, l’heure serveur, les fortifications, les forces initiales, les pertes et les survivants. La conquête classique donne lieu à un avis de déclaration, puis à un rapport de résultat ; une annulation est également expliquée."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depenses",
+      "surtitre": "Des coûts et des délais",
+      "titre": "Le registre des engagements",
+      "blocs": [
+        {
+          "type": "scene",
+          "s": [
+            {
+              "t": "Le roi ouvre enfin son propre registre. La reine y ajoute une colonne pour les habitants. L’empereur en réclame une pour les délais. Aucun des trois ne laisse le scribe travailler seul."
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Nous avons beaucoup parlé. Ouvrez d’abord la réserve d’or de la terre, puis votre bourse pour ce qui manque. Six cents pièces au drapeau et quatre cents dans votre sac font mille ; six cents et trois cent quatre-vingt-dix-neuf ne donnent aucun ordre. Le compte reste entier, ou nous ne touchons à rien. »"
+            }
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Quelle réserve paie votre ordre ?",
+          "blocs": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "t": "Entraînement, caravane, fortification et installation :",
+                    "b": true
+                  },
+                  {
+                    "t": " la réserve d’or du territoire que vous gérez."
+                  }
+                ],
+                [
+                  {
+                    "t": "Transfert de soldats ou déclaration de guerre :",
+                    "b": true
+                  },
+                  {
+                    "t": " la réserve d’or du territoire de départ choisi, jamais celle de la cible ennemie."
+                  }
+                ],
+                [
+                  {
+                    "t": "Espionnage et pic de pillage :",
+                    "b": true
+                  },
+                  {
+                    "t": " l’or du personnage, car ces ordres n’ont pas de territoire de départ sélectionné."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Pour les ordres financés par une terre, sa réserve est utilisée en premier et "
+                },
+                {
+                  "t": "seul le montant manquant",
+                  "b": true
+                },
+                {
+                  "t": " est prélevé sur le personnage. Si le total est insuffisant, l’ordre est refusé sans débit. Bois, minerais, peaux et gemmes ne sont pas convertis en or."
+                }
+              ]
+            },
+            {
+              "type": "exemple",
+              "titre": "Entraîner 100 habitants : 1 000 or",
+              "ps": [
+                [
+                  {
+                    "t": "La réserve contient "
+                  },
+                  {
+                    "t": "600 or",
+                    "b": true
+                  },
+                  {
+                    "t": " : elle fournit ces 600 pièces et votre personnage fournit "
+                  },
+                  {
+                    "t": "400 or",
+                    "b": true
+                  },
+                  {
+                    "t": ". Sans ces 400 pièces sur vous, rien n’est débité et les habitants restent civils."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableau",
+          "legende": "Coûts des ordres territoriaux",
+          "entetes": [
+            "Décision",
+            "Or",
+            "Effet ou délai"
+          ],
+          "lignes": [
+            [
+              "Entraîner 100 habitants",
+              "1 000",
+              "−100 habitants, +100 soldats ; par multiples de 100."
+            ],
+            [
+              "Transférer des soldats",
+              "1 par soldat",
+              "Une liaison directe amie ; arrivée en 24 h."
+            ],
+            [
+              "Assaut de soldats",
+              "Aucun coût supplémentaire",
+              "Résolution immédiate ; pertes définitives."
+            ],
+            [
+              "Déclarer une conquête classique",
+              "1 000",
+              "Garnison ennemie à zéro ; ouverture après 24 h, bataille de 30 min."
+            ],
+            [
+              "Envoyer une caravane",
+              "400",
+              "Récolte de la réserve, puis retour au coffre racial."
+            ],
+            [
+              "Envoyer un espion",
+              "750",
+              "Rapport livré après son retour réussi."
+            ],
+            [
+              "Acheter un pic de pillage",
+              "100",
+              "Pic lié à la cible ; fenêtre de pillage de 2 h."
+            ],
+            [
+              "Fortifier un territoire",
+              "1 400",
+              "Chantier de 36 h ; +1 niveau."
+            ],
+            [
+              "Acheter une installation",
+              "2 000",
+              "Bon à poser ; +10 % du rendement de base, jusqu’à 10 installations."
+            ],
+            [
+              "Nommer un général, céder une terre, modifier le passage",
+              "Sans coût en or",
+              "Permissions requises selon la décision."
+            ]
+          ]
+        },
+        {
+          "type": "regle",
+          "titre": "Avant de confirmer",
+          "blocs": [
+            {
+              "type": "p",
+              "s": [
+                {
+                  "t": "Vérifiez le territoire de départ, la destination, les droits de gestion, l’effectif disponible et le coût total. Les menus contrôlent de nouveau ces conditions au moment de l’ordre : une fenêtre restée ouverte ne protège pas une ancienne permission."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serment",
+      "surtitre": "Du dernier engagement",
+      "titre": "Trois couronnes, une carte",
+      "blocs": [
+        {
+          "type": "scene",
+          "s": [
+            {
+              "t": "L’empereur referme la main. Les étoiles suspendues au-dessus de la table s’éteignent toutes, sauf celles des cinq cités. Le roi repousse les dés dans leur boîte. La reine reprend le gland ; la racine libère la pièce d’or sans la rayer."
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "emperor",
+          "orateur": "L’empereur humain · Mage Céleste",
+          "s": [
+            {
+              "t": "« Je choisirai mon point de départ avant ma cible. Je briserai la garnison avant d’engager la conquête. Et je n’appellerai pas victoire ce qui ne m’a donné qu’une occasion de combattre encore. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "dwarf",
+          "orateur": "Le roi nain · Nain Blanc",
+          "s": [
+            {
+              "t": "« Je préparerai les murs avant l’ennemi, les vivres avant les murs, et les comptes avant les promesses. Qu’un général qui réclame ma confiance sache me dire combien de soldats rentreront — ou, à défaut, combien il accepte de perdre. »"
+            }
+          ]
+        },
+        {
+          "type": "parole",
+          "qui": "queen",
+          "orateur": "La reine elfique · Disciple de Gaia",
+          "s": [
+            {
+              "t": "« Je demanderai ce qu’il reste à ceux qui vivent derrière notre bannière. Une couronne qui ne sait que prendre finit par régner sur le silence. Nous saurons défendre, nous saurons frapper. Apprenons aussi à laisser une terre capable de refleurir. »"
+            }
+          ]
+        },
+        {
+          "type": "scene",
+          "s": [
+            {
+              "t": "Le roi nain hoche lentement la tête. « Voilà, dit-il, une campagne qu’on peut commencer. » L’empereur ne sourit plus. Il étudie déjà la première route."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fin": {
+    "surtitre": "À vous d’écrire la suite",
+    "titre": "Choisissez votre première route.",
+    "texte": [
+      {
+        "t": "Retrouvez les territoires, leurs zones et leurs liaisons dans l’atlas. En jeu, ouvrez "
+      },
+      {
+        "t": ".territoire",
+        "code": true
+      },
+      {
+        "t": " pour consulter la carte et vos possibilités de gestion."
+      }
+    ],
+    "bouton": "Explorer la carte interactive"
+  },
+  "note": [
+    "Le Conseil des trois couronnes · Guide narratif des territoires",
+    "Ces souverains donnent voix aux règles du jeu ; ils ne désignent pas les personnages actuellement au pouvoir. L’atlas présente une répartition initiale statique."
+  ]
+}

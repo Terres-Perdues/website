@@ -1,0 +1,172 @@
+{
+  "surtitre": "Votre premier chapitre",
+  "titre": [
+    {
+      "t": "Donnez vie"
+    },
+    {
+      "br": true
+    },
+    {
+      "t": "à votre personnage.",
+      "i": true
+    }
+  ],
+  "intro": "Présentez celui ou celle qui rejoindra les Terres Perdues. Un dossier distinct est requis pour chaque personnage.",
+  "avant": {
+    "surtitre": "Avant de commencer",
+    "titre": "Une place dans le monde.",
+    "ps": [
+      "Un compte par personne. Deux personnages maximum, tous deux de la même race.",
+      "L’acceptation du dossier est obligatoire avant de jouer."
+    ],
+    "lien": "Lire le règlement complet ↗"
+  },
+  "avis": {
+    "titre": "Préparation du dossier",
+    "ps": [
+      "Votre dossier est enregistré dès l’envoi et une confirmation vous est envoyée par courriel.",
+      "Aucun mot de passe n’est demandé : il sera choisi une fois le personnage accepté."
+    ]
+  },
+  "noteFormulaire": "Tous les champs sont obligatoires, sauf indication contraire.",
+  "sections": [
+    {
+      "numero": "01",
+      "titre": "Votre compte"
+    },
+    {
+      "numero": "02",
+      "titre": "Votre personnage"
+    },
+    {
+      "numero": "03",
+      "titre": "Son histoire"
+    },
+    {
+      "numero": "04",
+      "titre": "Votre engagement"
+    }
+  ],
+  "champs": {
+    "type": {
+      "label": "Type de demande",
+      "options": [
+        {
+          "valeur": "nouveau",
+          "texte": "Premier personnage — nouveau compte"
+        },
+        {
+          "valeur": "second",
+          "texte": "Second personnage — compte existant"
+        }
+      ]
+    },
+    "compte": {
+      "label": "Nom de compte souhaité",
+      "aide": "Pour un second personnage, indiquez votre compte existant."
+    },
+    "courriel": {
+      "label": "Courriel",
+      "aide": "La confirmation de réception vous sera envoyée à cette adresse."
+    },
+    "compteExistant": "Utilisez le compte de votre premier personnage. L’authentification sera nécessaire lors de l’ouverture des inscriptions.",
+    "personnage": {
+      "label": "Nom du personnage"
+    },
+    "race": {
+      "label": "Race",
+      "options": [
+        {
+          "valeur": "",
+          "texte": "Choisir une race"
+        },
+        {
+          "valeur": "Humain",
+          "texte": "Humain"
+        },
+        {
+          "valeur": "Elfe",
+          "texte": "Elfe"
+        },
+        {
+          "valeur": "Drow",
+          "texte": "Drow"
+        },
+        {
+          "valeur": "Nain",
+          "texte": "Nain"
+        },
+        {
+          "valeur": "Mort-vivant",
+          "texte": "Mort-vivant"
+        }
+      ]
+    },
+    "classe": {
+      "label": "Classe de début",
+      "vide": "Choisissez d’abord une race"
+    },
+    "memeRace": "Votre second personnage doit appartenir à la même race que le premier.",
+    "histoireIntro": "Écrivez un personnage cohérent avec sa race et sa classe. Donnez-lui des raisons de rencontrer les autres et de participer à la vie du monde.",
+    "histoire": {
+      "label": "Histoire et origines",
+      "aide": "D’où vient-il ? Quels événements l’ont marqué ? Qu’est-ce qui l’amène ici ?"
+    },
+    "physique": {
+      "label": "Description physique",
+      "aide": "Apparence, silhouette, démarche, voix et signes distinctifs."
+    },
+    "psychologie": {
+      "label": "Psychologie et personnalité",
+      "aide": "Tempérament, qualités, défauts, valeurs, peurs et rapport aux autres."
+    },
+    "aspirations": {
+      "label": "Aspirations et motivations",
+      "aide": "Que souhaite-t-il accomplir ? Quelle place veut-il prendre dans sa communauté ?"
+    }
+  },
+  "coches": [
+    {
+      "id": "accept",
+      "texte": [
+        {
+          "t": "Je reconnais avoir lu et compris l’ensemble du "
+        },
+        {
+          "t": "règlement de Terres Perdues",
+          "href": "/general/reglements"
+        },
+        {
+          "t": ". J’accepte toutes ses conditions et m’engage à les respecter."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "texte": [
+        {
+          "t": "Je m’engage à respecter la limite d’un compte et de deux personnages de la même race, et à attendre l’acceptation de chaque personnage avant de jouer."
+        }
+      ]
+    }
+  ],
+  "verifier": "Vérifier mon dossier",
+  "relecture": {
+    "titre": "Votre dossier est prêt à relire.",
+    "texte": "Il n’a pas été envoyé et ne vaut pas acceptation. Téléchargez-en une copie sans mot de passe pour conserver votre rédaction.",
+    "telecharger": "Télécharger mon dossier sans mot de passe"
+  },
+  "envoyer": "Envoyer votre inscription",
+  "envoi": {
+    "encours": "Envoi en cours…",
+    "titre": "Votre dossier a bien été envoyé.",
+    "texte": "Une confirmation vous a été envoyée par courriel. Le dossier sera étudié avant toute acceptation ; vous pouvez en télécharger une copie.",
+    "telecharger": "Télécharger une copie de mon dossier",
+    "erreur": "L’envoi a échoué. Réessayez dans quelques minutes ou contactez-nous sur Discord."
+  },
+  "avisApercu": [
+    "Les inscriptions en ligne ne sont pas encore ouvertes. Vous pouvez remplir et vérifier votre dossier ici. Aucune information n’est envoyée.",
+    "Le mot de passe n’est ni enregistré ni inclus dans le dossier téléchargeable."
+  ]
+}

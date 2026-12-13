@@ -298,10 +298,7 @@ Cette obsession nourrit une relation tourmentée avec Shakoyolin. Ils lui doiven
 La chair des vivants devient pour eux bien davantage qu'une nourriture. En la dévorant, ils peuvent reconstruire rapidement leurs tissus et refermer des blessures qui auraient abattu d'autres morts. Les plus terribles peuvent même arracher le cœur encore battant d'un adversaire et s'approprier l'énergie vitale qu'il contient.
 
 Chaque morceau de chair consommé semble les rapprocher de l'être qu'ils furent autrefois. Pourtant, plus ils cherchent à redevenir humains, plus les moyens nécessaires pour y parvenir les éloignent de leur humanité.`}
-            pouvoirs={[
-              'Parrying osseux amélioré',
-              'Dévore de la chaire fraîche pour soigner ses blessures',
-            ]}
+            pouvoirs={['Parrying osseux amélioré', 'Dévore de la chaire fraîche pour soigner ses blessures', 'Arrache-cœur']}
           />
           <ClassCard
             image="3-seigneur-3" imageExt="JPG"
@@ -313,10 +310,7 @@ La noirceur imprègne désormais son existence. Là où il avance, la lumière e
 Mais sa véritable puissance demeure celle du commandement. Il est l'aboutissement de la discipline des légions mortes, celui auquel Wights et soldats obéissent lorsque Shakoyolin exige la conquête. Sous son regard, les morts avancent avec une cohésion qui transforme une horde en une armée.
 
 Rares sont les êtres à recevoir autant de pouvoir de Shakoyolin et plus rares encore sont ceux qui survivent assez longtemps pour porter ce titre. Lorsque le Seigneur des ténèbres prend lui-même la tête d'une légion, ce n'est plus une bataille qui s'annonce. C'est Brujamonte qui vient réclamer de nouvelles terres.`}
-            pouvoirs={[
-              'Aura de peur',
-              'Appel à la nuit',
-            ]}
+            pouvoirs={['Aura de peur', 'Appel à la nuit', 'Cheval des ténèbres']}
           />
           <ClassCard
             image="3-lamesang-3" imageExt="JPG"
@@ -343,11 +337,7 @@ Une telle transformation ne passe pas inaperçue. La Momie y voit la main de Sha
 Son emprise sur les âmes semble néanmoins confirmer une partie de ses prétentions. La Momie peut emprisonner l'essence de certaines créatures dans de petites statuettes qu'elle porte sur elle. Lorsque vient le moment, elle peut libérer ses captifs et les contraindre à reprendre forme pour combattre à son service.
 
 Shakoyolin lui a également laissé un dernier présent. Sa chair se reconstitue à une vitesse que même les autres morts peuvent difficilement égaler, comme si quelque chose refusait désormais de laisser son corps mourir une seconde fois. La Momie croit y voir la protection de son dieu. D'autres y voient plutôt la marque d'un maître qui refuse de perdre ce qui lui appartient.`}
-            pouvoirs={[
-              'Assimilation des morts Shakoyolin',
-              'Arme de classe : drain de mana',
-              'Régénération',
-            ]}
+            pouvoirs={['Assimilation des morts Shakoyolin', 'Arme de classe : drain de mana', 'Régénération', 'Résistance magique']}
           />
           <ClassCard
             image="3-cauchemard-3" imageExt="JPG"
@@ -494,9 +484,7 @@ Leurs recherches les entraînent vers des connaissances que peu d'érudits accep
 À Brujamonte, cette obsession est rarement condamnée. Shakoyolin semble même regarder avec intérêt ceux qui consacrent leur existence à percer les mécanismes de son domaine. Certains Nécromanciens finissent ainsi par connaître la mort avec une intimité que même les laquais de Shakoyolin ne possèdent pas.
 
 Mais leurs recherches les conduisent inévitablement vers une dernière question. Après avoir appris à rappeler les morts, à manipuler leurs restes et à contraindre leurs âmes, pourquoi devraient-ils accepter qu'un jour leur propre existence prenne fin?`}
-            pouvoirs={[
-              'Sorts de nécromancie de base : blessure, amplification, vieillesse, appel à la nuit, invocation mineure, rituel obscur, influx obscur, malédictions feu/glace/foudre/acide, lance d\'os, intelligence, damation, barrière d\'ossement.',
-            ]}
+            pouvoirs={['Sorts de nécromancie de base : blessure, amplification, vieillesse, appel à la nuit, invocation mineure, rituel obscur, influx obscur, malédictions feu/glace/foudre/acide, lance d\'os, intelligence, damnation, barrière d\'ossement.', 'Création de sorts aux pentagrammes']}
           />
           <ClassCard
             image="2-damne-3" imageExt="JPG"
@@ -557,6 +545,9 @@ Peu de Damnés survivent assez longtemps pour recevoir ce titre. Lorsqu'un Vampi
               <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Puit des âmes et fouille-vicère pour récupérer des noirceurs</p>
               <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
               <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Utilisation de noirceurs hors des territoires morts-vivants</p>
+              <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 2 }}>Creuser des tombes</p>
+              <p className="font-body" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Pour trouver des morceaux de zombie, de squelette et des cadavres.</p>
             </div>
           </div>
         </ClassAccordion>

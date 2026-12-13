@@ -225,7 +225,7 @@ export default function Page() {
 Leur foi s'exprime avant tout par leurs gestes. Ils offrent soins et assistance à ceux qui en ont besoin, participent aux cérémonies et veillent à transmettre les enseignements de Caria à ceux qui souhaitent les entendre. Certains consacrent leur temps à l'étude et à la prière, tandis que d'autres préfèrent mettre leurs connaissances au service de leur communauté.
 
 Bien qu'ils ne soient pas des combattants de vocation, les moines ne sont pas pour autant sans défense. Leur maîtrise de certains pouvoirs accordés par Caria leur permet de protéger leurs compagnons, de soulager leurs blessures et de faire face aux forces qui menacent les fidèles. Cette proximité avec le divin leur vaut généralement le respect de la population, qui voit en eux des intermédiaires entre les préoccupations du quotidien et les préceptes de la déesse.`}
-            pouvoirs={['Pouvoirs de Caria : lumière, protection, restauration, cure poison mineur, apposition des mains, vade retro.']}
+            pouvoirs={['Gain de faveurs', 'Pouvoirs de Caria : lumière, protection, restauration, cure poison mineur, apposition des mains, vade retro.']}
           />
           <ClassCard
             image="2classe-pretre"
@@ -237,7 +237,7 @@ Ils président aux cérémonies, accompagnent les fidèles et veillent à la tra
 Cette proximité avec Caria leur vaut une place particulière auprès des fidèles. Certains parcourent les terres pour porter ses enseignements et ses bienfaits là où ils sont nécessaires, tandis que d'autres consacrent leur existence aux temples et aux affaires du clergé.
 
 Lorsqu'un prêtre invoque le pouvoir de Caria, il ne fait donc plus que professer sa foi : il offre aux mortels un aperçu de ce qu'elle peut accomplir.`}
-            pouvoirs={['Pouvoirs de Caria : bénédiction, protection contre les missiles, protection au corps, exorciste, soins mineurs, guérison mineure, flamme divine.']}
+            pouvoirs={['Pouvoirs de Caria : bénédiction, protection contre les missiles, protection au corps, exorciste, soins mineurs, guérison mineure, flamme divine.', 'Eau bénite']}
           />
           <ClassCard
             image="2classe-flagellant"
@@ -360,7 +360,7 @@ Lorsque les lois deviennent un obstacle, il les contourne. Lorsque la diplomatie
 Sur le champ de bataille, sa présence suffit à semer le doute. Ses adversaires connaissent ses couleurs, sa réputation et surtout ce qu'elles annoncent. Car lorsqu'un membre de la Compagnie du Sang apparaît, c'est que l'Empire a décidé d'en finir.
 
 Il ne combat ni pour la gloire, ni pour les chants, ni pour les honneurs. Sa valeur se mesure aux missions accomplies et aux ennemis qui ne se relèvent pas. Certains le considèrent comme un héros, d'autres comme un monstre au service du trône. Il ne reconnaît qu'une seule vérité : la fin justifie les moyens. L'Empire doit triompher.`}
-            pouvoirs={['Protection contre le bien', 'Vengeance']}
+            pouvoirs={['Protection contre le bien', 'Vengeance', 'Concentration']}
           />
         </ClassAccordion>
 

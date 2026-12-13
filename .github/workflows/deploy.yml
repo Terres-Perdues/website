@@ -45,6 +45,7 @@ jobs:
         run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: /website
+          NEXT_PUBLIC_INSCRIPTION_URL: ${{ vars.NEXT_PUBLIC_INSCRIPTION_URL }}
 
       - name: Disable Jekyll
         run: touch out/.nojekyll

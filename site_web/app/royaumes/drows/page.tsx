@@ -326,7 +326,7 @@ Leur agilité exceptionnelle leur permet d'esquiver instinctivement les attaques
 Leurs services sont précieux aux autorités Drows, qui leur confient des missions dont l'existence même doit parfois demeurer secrète. Leur rang leur accorde une liberté inconnue des Lanciers ordinaires, mais les expose également aux intrigues et aux rivalités qui agitent les profondeurs de la cité.
 
 Certains se contentent de cette existence dans l'ombre. D'autres découvrent que les secrets qu'ils rapportent peuvent leur ouvrir les portes d'un cercle autrement plus redouté, où l'art de disparaître n'est que le prélude à celui de tuer.`}
-            pouvoirs={['Esquive', 'Poison automatique des dagues']}
+            pouvoirs={['Esquive', 'Poison automatique des dagues', 'Casque cache-nom']}
           />
           <ClassCard
             image="3classe-ombre-de-glace"
@@ -340,7 +340,7 @@ Elle chevauche une créature bipède aux allures prédatrices, dont les foulées
 Certains prétendent que l'Ombre de glaces ne peut plus mourir, tandis que d'autres murmurent que sa résurrection exige un tribut que nul mortel ne pourrait concevoir.
 
 Une seule certitude demeure : la mort l'a déjà réclamée une fois. Désormais, c'est elle qui vient chercher les autres.`}
-            pouvoirs={['Murailles de glace', 'Monture bipède', 'Chute de glace', 'Résistance au froid']}
+            pouvoirs={['Murailles de glace', 'Monture bipède', 'Gants de givre : touché glacial', 'Résistance au froid']}
           />
           <ClassCard
             image="3classe-assassin"
@@ -352,7 +352,7 @@ Jadis maître de l'infiltration, il a perfectionné son art jusqu'à devenir une
 Mais sa plus grande force réside peut-être dans l'impossibilité de le reconnaître. Capable de disparaître à volonté, de changer de nom et d'endosser de nouvelles identités, il traverse les royaumes sous mille visages. Nul ne saurait dire combien de vies il a vécues, combien de cours il a infiltrées ou combien de souverains ont déjà partagé leur table avec leur futur bourreau.
 
 Les plus puissants s'entourent de gardes, multiplient les précautions et condamnent parfois leurs propres serviteurs au moindre soupçon. Pourtant, pour l'Assassin, rien ne peut garantir leur sécurité. Car lorsqu'il a choisi sa cible, le véritable mystère n'est plus de savoir comment il parviendra jusqu'à elle, mais depuis combien de temps il se trouve déjà à ses côtés.`}
-            pouvoirs={['Assassinat', 'Camouflage', 'Changement de nom et de titre', 'Accès aux autres villes', 'Esquive', 'Poison automatique des dagues']}
+            pouvoirs={['Assassinat', 'Camouflage', 'Changement de nom et de titre', 'Accès aux autres villes', 'Poison automatique des dagues', 'Puissance de la dague']}
           />
         </ClassAccordion>
 
@@ -391,7 +391,7 @@ L'Arbalétrier de la Main noire a porté son art à des sommets presque inconcev
 Sa présence sur un champ de bataille suffit parfois à bouleverser les plans d'une armée entière. Les officiers ennemis apprennent à craindre les hauteurs, les passages obscurs et jusqu'aux silhouettes immobiles qui se dessinent au loin. Car nul ne peut savoir avec certitude où se trouve un tel tireur, ni quel adversaire il a déjà choisi d'abattre.
 
 Son rang lui confère une autorité et une liberté rarement accordées aux autres guerriers. Il n'est plus question de lui dicter où se placer ou quand ouvrir le feu. Ceux qui sollicitent son intervention savent qu'ils disposent d'une arme exceptionnelle, mais que son jugement demeure aussi précieux que ses carreaux.`}
-            pouvoirs={['Pluie de traits', 'Combat monté']}
+            pouvoirs={['Pluie de traits', 'Combat monté', 'Malerune de téléportation courte distance', 'Sonja : petite arbalète très rapide']}
           />
           <ClassCard
             image="3classe-cavaleriescorpion"
@@ -454,7 +454,7 @@ Celle qu'on nomme volontiers fille de Kcaïcos a conquis sa renommée au prix d'
 Mais sa véritable légende naît lorsque les ténèbres s'étendent. La nuit exalte sa force, ses réflexes et sa férocité, jusqu'à faire d'elle une adversaire presque surnaturelle. D'un pouvoir que nul ne sait véritablement expliquer, elle peut imposer une nuit éternelle à ses ennemis, transformant le champ de bataille en un royaume d'ombres où chaque instant lui appartient.
 
 On raconte que des cités ont ouvert leurs portes sans combattre en apprenant son approche. Que des armées ont abandonné leurs étendards lorsque le ciel s'est obscurci en plein jour. Car lorsque la Cavalière de la Main noire apporte la nuit, personne ne peut promettre le retour de l'aube.`}
-            pouvoirs={['Combat monté', 'Invocation d\'un ogre Drow', 'Sabotage de canon']}
+            pouvoirs={['Combat monté', 'Invocation d\'un ogre Drow', 'Sabotage de canon', 'Rune de téléportation']}
           />
         </ClassAccordion>
 
@@ -469,7 +469,7 @@ Leurs premières incantations révèlent toute l'étrangeté de cette magie. Ils
 Malgré leurs connaissances, les Prophètes demeurent au commencement d'un long apprentissage. La malepierre peut se révéler aussi imprévisible que puissante, et chaque nouvelle découverte les rapproche de forces qu'ils ne comprennent pas encore entièrement. Leur talent leur ouvre néanmoins des perspectives enviables dans une société où le savoir magique constitue une source d'influence considérable.
 
 Certains consacreront leur existence à percer les secrets des arcanes, tandis que d'autres chercheront dans les rites et les enseignements religieux une compréhension plus profonde des puissances qu'ils manipulent. Tous savent cependant qu'au-delà des premiers sortilèges se trouvent des connaissances que les maîtres de leur art ne partagent qu'avec les plus dignes.`}
-            pouvoirs={['Malerunes : odeur, feu, protection, protection poison, malesoin, corbeau, rats.']}
+            pouvoirs={['Travail de la malepierre', 'Malerunes : odeur, feu, protection, protection poison, malesoin, corbeau, rats.']}
           />
           <ClassCard
             image="2classe-sorciergris"
@@ -517,7 +517,7 @@ Son arme sacrée renferme une corruption que nul alchimiste ne saurait reproduir
 Elle conserve la maîtrise des malerunes et des rites de guérison, mais c'est désormais à travers son arme que s'exprime la véritable étendue de sa puissance. Pour les fidèles, les vapeurs qui l'entourent sont le souffle même de Pochas, et son passage annonce autant la faveur divine que le jugement du dieu.
 
 On raconte qu'après certaines batailles, les armes se sont tues depuis longtemps lorsque les premières victimes commencent à tomber. Car l'Encenseuse n'a pas besoin de remporter tous ses combats : il lui suffit parfois d'avoir traversé le champ de bataille pour que la peste achève son œuvre.`}
-            pouvoirs={['Encensoir de pestilence', 'Vapeurs nocives', 'Protection nocive', 'Vapeur de malepierre', 'Malerunes : odeur, feu, protection, protection poison, malesoin, rats.']}
+            pouvoirs={['Encensoir de pestilence', 'Protection nocive', 'Vapeur de malepierre', 'Malerunes : odeur, feu, protection, protection poison, malesoin, rats.']}
           />
         </ClassAccordion>
 
@@ -532,6 +532,12 @@ On raconte qu'après certaines batailles, les armes se sont tues depuis longtemp
               <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Malepierre</p>
               <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
               <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Poisons drows</p>
+              <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 2 }}>Maleplasme</p>
+              <p className="font-body" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Soin après un délai, qui peut aussi blesser.</p>
+              <hr style={{ borderColor: '#c0b89a', marginBottom: 8 }} />
+              <p className="font-body font-extrabold" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 2 }}>Amulette de malepierre</p>
+              <p className="font-body" style={{ fontSize: 15, color: '#2a2a2a', marginBottom: 8 }}>Diminue la consommation de malepierre.</p>
             </div>
           </div>
         </ClassAccordion>

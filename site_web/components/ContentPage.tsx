@@ -102,7 +102,8 @@ export default function ContentPage({
         )}
 
         {/* Colonne 2 - Titre, sous-titre, texte intro */}
-        <div style={{ width: '100%', maxWidth: leftColumnMaxWidth }}>
+        {/* minWidth 0 : laisse la colonne rétrécir quand elle contient un tableau ou la carte de l'atlas */}
+        <div style={{ width: '100%', maxWidth: leftColumnMaxWidth, minWidth: 0 }}>
           <h1
             className="font-title leading-tight mb-2"
             style={{ fontSize: '3rem', color: '#425d34' }}

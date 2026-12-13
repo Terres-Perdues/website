@@ -291,7 +291,7 @@ Leurs rapports servent l'armée elfique, mais aussi le grand cercle druidique, d
             description={`L'archer d'Illuvatar ne tient plus qu'une simple flèche sur la corde tendue de son arc, il dépose, sur l'empennage de ses flèches, la foi d'un peuple aussi vieux que le monde lui-même. Décochant sur l'ennemi une salve de foudre avec la précision des plus grands tireurs qui soient, l'archer d'Illuvatar est une puissance redoutable à lui seul. Habité par la puissance du Créateur, l'archer céleste est nimbé d'une aura d'esquive qui le rend difficile à stopper et il dégage même, lorsqu'on le frappe, une énergie divine qui terrasse parfois l'assaillant.
 
 À Toyalis, l'archer d'Illuvatar est un représentant du Temple d'Illuvatar et protecteur des valeurs du Quendi Axan, en plus de superviser la formation des archers. Il forme, avec l'épéiste d'Illuvatar, la branche martiale du clergé du Créateur et s'assure que les dogmes elfiques sont respectés.`}
-            pouvoirs={["Résistance à la foudre", "Tir précis", "Arc d'Illuvatar : dégâts de foudre"]}
+            pouvoirs={['Résistance à la foudre', 'Tir précis', 'Arc d\'Illuvatar : dégâts de foudre', 'Plastron de renvoi des dégâts de foudre']}
           />
           <ClassCard
             image="3classe-assassin"
@@ -330,7 +330,7 @@ Il est accueilli avec enthousiasme à Toyalis, car il apporte une information pr
 Les épéistes elfiques partagent une obsession pour l'art du combat à l'épée tel qu'il fut transmis par les plus grands maîtres de l'histoire. Ils répètent sans relâche les postures, les pas et les mouvements nécessaires à l'excellence de la lame. Agiles, coordonnés, expérimentés, il vaut mieux admirer le spectacle de loin et éviter de les croiser sur le champ de bataille. Dans un synchronisme sans faille, la force du mouvement collectif avant tout, les rangs des danseurs de lame elfiques avancent telle une vague propulsée par le courroux des dieux.
 
 Lorsqu'ils ne s'entraînent et ne guerroient pas, ils cultiveront le calme avant la tempête. Vous les verrez polissant leur lame, nettoyant leur armure et s'assurant que lorsque leur présence sera nécessaire, ils seront prêts à valser une énième fois contre l'ennemi.`}
-            pouvoirs={[]}
+            pouvoirs={['Réparation d\'épée']}
           />
           <ClassCard
             image="2classe-guerriersombre"
@@ -346,7 +346,7 @@ On les croirait solitaires, mais on les retrouve encore au service de l'armée e
             description={`Les plus fines lames de l'armée elfique, pris sous la tutelle des plus grands escrimeurs de Toyalis, peuvent un jour aspirer à l'ordre des Maîtres épéistes. Rares élus sélectionnés au terme d'enseignements rigoureux et d'entraînements drastiques, ils représentent l'art millésime du combat à l'épée longue. Traversant le champ de bataille avec grâce, ils esquivent les hordes ennemies qu'ils tailladent à la vitesse de l'éclair. En fait, leur agilité leur permet parfois de frapper deux fois là où l'oeil ne perçoit qu'un coup. Leur danse meurtrière n'a d'égale que leur lame forgée d'un métal inaltérable par les plus habiles forgerons du temple d'Illuvatar. Des décennies d'entraînement leur permettent de manier cette lame avec une telle précision qu'ils peuvent atteindre avec précision les organes les plus sensibles, laissant agoniser leur cible pour se tourner vers les autres ennemis.
 
 Ne vous laissez pas tromper, on serait porté à croire que ce ne sont que de simples tueurs, mais ils sont aussi porteurs des enseignements de leur ordre, qui leur recommande, oui, le sacrifice de soi, mais aussi la compassion et le contrôle de soi. Car l'ordre des maîtres épéistes a aussi la mission de partager les valeurs de rigueur, d'excellence et de foi.`}
-            pouvoirs={['Esquive de combat', 'Double Coup']}
+            pouvoirs={['Esquive de combat', 'Double Coup', 'Saignement de l\'épée de classe']}
           />
           <ClassCard
             image="3classe-lionblanc"
@@ -354,7 +354,7 @@ Ne vous laissez pas tromper, on serait porté à croire que ce ne sont que de si
             description={`Le lion blanc a trouvé le calme dans les landes glaciales de Khislev. Le vent frigide, les arbres dénudés et le silence absolu ont apporté un baume sur les souffrances qui mènent à la voie du guerrier sombre. Véritable ermite, la venue d'un lion blanc dans Toyalis ou sur le champ de bataille est un événement en soi, car il a fait son nid parmi les géants de glace et les ettins qu'il chasse sans relâche et n'en sort que lorsque le devoir l'appelle. On raconte en fait qu'il s'abreuve de la froideur des steppes pour calmer ses douleurs et emplir son coeur d'une conviction inébranlable. Il n'est pas rare de voir le Lion blanc se remettre instantanément de coups subis ou de sorts lancés ou alors utiliser les techniques transmises par tous les corps martiaux elfiques qu'il a perfectionnées sur Khislev. Sa hache, Imhlaril, est aussi une légende à elle seule, faisant rayonner sa rage meurtrière partout autour du guerrier.
 
 Mais, tel le lion de la jungle, le Lion blanc doit éventuellement retourner se reposer au sein de son repère frigide, car le froid vient à lui manquer cruellement.`}
-            pouvoirs={["Imhlaril : coup du lion", "Résistance glace", "Guérison de poison et paralysie au combat", "Rage meurtrière", "Coup Circulaire"]}
+            pouvoirs={['Imhlaril : coup de givre', 'Résistance glace', 'Guérison de poison et paralysie au combat', 'Rage meurtrière', 'Coup Circulaire', 'Charges glacées']}
           />
           <ClassCard
             image="3classe-gardephoenix"
@@ -366,7 +366,7 @@ Mais, tel le lion de la jungle, le Lion blanc doit éventuellement retourner se 
             image="3classe-epeistedilluvatar"
             name="Épéiste d'Illuvatar" tier="Classe 3"
             description={`L'épéiste d'Illuvatar a répondu à l'appel du maître de la foudre, devenant un membre à part entière du Temple d'Illuvatar et défenseur des valeurs elfiques, le Quendi Axan. Pieux combattant au service de la lumière céleste, l'épéiste d'Illuvatar devient à la foi le parangon des valeurs elfiques et le bras meurtrier de la colère divine. Sous les reflets lumineux de son armure aux couleurs du ciel étoilé imbue d'une puissance divine, le guerrier de la foudre avance sur le champ de bataille, sa lame légendaire, Armorhin, à la main, et terrasse les engeances mettant en péril Tyleene, Toyalis et le peuple des éons. La lumière n'ébranle plus ce guerrier, puisque la justice émane de lui telle une sentence mortelle, et il n'est pas rare que la foudre elle-même, inspirée par la puissance de son serviteur, s'abatte là où la lame touche les impies. Ce n'est pas pour rien que les rangs se brisent lorsqu'émerge du front l'épéiste d'Illuvatar.`}
-            pouvoirs={["Résistance à la foudre", "Double coup", "Épée Armorhin : dégâts de foudre"]}
+            pouvoirs={['Résistance à la foudre', 'Double coup', 'Épée Armorhin : dégâts de foudre', 'Plastron de renvoi des sorts de foudre', 'Coups saignants']}
           />
         </ClassAccordion>
 
@@ -395,7 +395,7 @@ Bref, l'ordre des cavaliers possède un aura bien particulier. Celui d'une relat
             description={`Aucune muraille n'est plus étanche que la ligne des grands lanciers. Ces maîtres de la lance représentent l'apothéose de la défense elfique. Puissants, agiles et dotés d'un sens aigu du combat, les grands lanciers sont capables de soutenir les assauts répétés et de parer tout en frappant l'ennemi. Ils manient leur imposant outil de guerre avec la grâce d'un finelame, parant les coups provenant de tous côtés, imperturbables défenseurs de l'armée millénaire.
 
 Hors du champ de bataille, ils deviennent aussi des figures qui imposent le respect et la retenue. Il faut dire que leur rôle au sein de l'armée demande un sang froid et une patience sans égale, même parmi les êtres millénaires. Sur le champ de bataille, ils sont, oui, le rempart qui protège des assauts, mais il n'est pas rare, lorsque le combat se calme, de les voir porter main forte aux soigneurs, guettant du coin de l'oeil l'arrivée de la prochaine salve.`}
-            pouvoirs={['Blocage de lance', 'Bloque Coup']}
+            pouvoirs={['Blocage de lance']}
           />
           <ClassCard
             image="3classe-cavalierdudragon"
@@ -403,7 +403,7 @@ Hors du champ de bataille, ils deviennent aussi des figures qui imposent le resp
             description={`La vue d'un seul cavalier du dragon, dans son armure d'écailles étincelantes, suffit parfois pour faire déserter les rangs ennemis. Après avoir parcouru les landes à la recherche de défis de plus en plus immenses, le cavalier du dragon, maintenant lié spirituellement à sa monture, a réussi à retrouver en son for intérieur la puissance qui fut léguée aux elfes par les premiers dragons métalliques. Investi d'une nouvelle force, le cavalier du dragon arrive maintenant à canaliser la puissance du souffle draconique et à le projeter contre les forces du mal. Il n'est pas rare de voir de le voir filer tel le zéphyr sur son fidèle destrier, empalant ça et là les serviteurs du chaos avant de relâcher un brasier infernal sur quelque suppôt des enfers pour le retourner là d'où il vient.
 
 Une telle puissance attire inévitablement l'admiration, même chez les Elfes, qui comprennent qu'un tel don n'est accordé qu'à une âme pure au service du Créateur. Et c'est pourquoi le cavalier du dragon est reçu avec toutes les éloges, même chez les Elfes qui ont vu défiler nombre de légendes.`}
-            pouvoirs={["Immolation du dragon", "Charge montée"]}
+            pouvoirs={['Immolation du dragon', 'Charge', 'Monture du cavalier', 'Tueur de dragon : dégâts doublés contre les dragons']}
           />
           <ClassCard
             image="3classe-garderoyal"
@@ -456,7 +456,7 @@ Lorsqu'il faut agir, le disciple n'hésite pas et prend parfois les armes (son f
             description={`Le prêtre d'Illuvatar représente la foi la plus pure du peuple elfique, véritable avatar du Créateur sur Tyleene. Par sa main, le ciel se déferle, laissant s'abattre la foudre, la lumière et la grêle sur les immondices qui envahissent Tyleene. À lui seul, le prêtre du Père de la foudre peut abattre une armée entière, canalisant Sa volonté divine en brûlant quelques saphirs et en psalmodiant d'anciennes prières léguées par Illuvatar lui-même!
 
 Le Temple d'Illuvatar est l'institution la plus influente du peuple elfique, présent au sein du conseil royal, du palais de justice, de la bibliothèque, de l'armée… bref, partout. Le prêtre d'Illuvatar devient donc, en plus d'un représentant de la foi elfique, un des êtres les plus influents du peuple du Créateur.`}
-            pouvoirs={["Résistance à la foudre", "Sorts de foudre : esprit de foudre, coup de foudre, malédiction d'Illuvatar, tempête d'Illuvatar, grand éclair d'Illuvatar, appel d'une créature d'éclair, bâton d'Illuvatar, création d'un arc d'Illuvatar."]}
+            pouvoirs={['Résistance à la foudre', 'Sorts de foudre : esprit de foudre, coup de foudre, malédiction d\'Illuvatar, bras de foudre, tempête d\'Illuvatar, grand éclair d\'Illuvatar, appel d\'une créature d\'éclair, bâton d\'Illuvatar, création d\'un arc d\'Illuvatar.']}
           />
         </ClassAccordion>
 

@@ -13,6 +13,7 @@ const navItems = [
     children: [
       { label: 'Règlements', href: '/general/reglements' },
       { label: 'Inscription/téléchargement', href: '/inscriptions' },
+      { label: 'Commandes', href: '/general/commandes' },
       { label: 'Équipe et remerciements', href: '/general/equipe' },
     ],
   },
@@ -37,8 +38,10 @@ const navItems = [
     children: [
       { label: 'Points de grade', href: '/systemes/points-de-grade' },
       { label: 'Métiers', href: '/systemes/metiers' },
+      { label: 'Spécialisations', href: '/systemes/specialisations' },
       { label: 'Territoires', href: '/systemes/territoires' },
       { label: 'Religions', href: '/systemes/religions' },
+      { label: 'Magie et runes', href: '/systemes/magierunes' },
     ],
   },
   {
