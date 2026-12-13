@@ -49,7 +49,7 @@
       "surtitre": "Vanderroche · Les nains",
       "titre": "Le Roi",
       "classe": "Nain Blanc",
-      "texte": "La barbe claire, le regard taillé dans le givre. Héritier des anciennes barbes, il respecte les serments qui tiennent et les ouvrages qui durent. Son humour est sec ; sa patience, immense — sauf devant un mauvais compte."
+      "texte": "La barbe claire, le regard taillé dans le givre. Héritier des anciennes barbes, il respecte les serments qui tiennent et les ouvrages qui durent. Son humour est sec ; sa patience, immense - sauf devant un mauvais compte."
     },
     {
       "qui": "queen",
@@ -1647,7 +1647,7 @@
           "orateur": "Le roi nain · Nain Blanc",
           "s": [
             {
-              "t": "« Je préparerai les murs avant l’ennemi, les vivres avant les murs, et les comptes avant les promesses. Qu’un général qui réclame ma confiance sache me dire combien de soldats rentreront — ou, à défaut, combien il accepte de perdre. »"
+              "t": "« Je préparerai les murs avant l’ennemi, les vivres avant les murs, et les comptes avant les promesses. Qu’un général qui réclame ma confiance sache me dire combien de soldats rentreront - ou, à défaut, combien il accepte de perdre. »"
             }
           ]
         },

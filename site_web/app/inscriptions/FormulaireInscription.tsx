@@ -116,7 +116,7 @@ export default function FormulaireInscription({ t }: { t: Textes }) {
   const dossier = (): [string, string][] => [
     ['Demande', second ? 'Second personnage' : 'Premier personnage'],
     ...LIBELLES.map(([cle, label]) => [label, v[cle].trim()] as [string, string]),
-    ['Règlement', 'Version 1.0 du 12 décembre 2026 — lu et accepté'],
+    ['Règlement', 'Version 1.0 du 12 décembre 2026 - lu et accepté'],
     ['Engagement', 'Un compte, deux personnages de la même race, acceptation préalable obligatoire'],
   ]
 
@@ -163,8 +163,8 @@ export default function FormulaireInscription({ t }: { t: Textes }) {
 
   const telecharger = () => {
     const entete = envoye
-      ? 'TERRES PERDUES — COPIE DU DOSSIER ENVOYÉ\nCe document ne vaut pas acceptation.\n\n'
-      : 'TERRES PERDUES — DOSSIER NON ENVOYÉ\nCe document ne vaut pas acceptation. Aucun mot de passe inclus.\n\n'
+      ? 'TERRES PERDUES - COPIE DU DOSSIER ENVOYÉ\nCe document ne vaut pas acceptation.\n\n'
+      : 'TERRES PERDUES - DOSSIER NON ENVOYÉ\nCe document ne vaut pas acceptation. Aucun mot de passe inclus.\n\n'
     const texte =
       entete +
       dossier()

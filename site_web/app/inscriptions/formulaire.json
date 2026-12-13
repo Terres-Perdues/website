@@ -54,11 +54,11 @@
       "options": [
         {
           "valeur": "nouveau",
-          "texte": "Premier personnage — nouveau compte"
+          "texte": "Premier personnage - nouveau compte"
         },
         {
           "valeur": "second",
-          "texte": "Second personnage — compte existant"
+          "texte": "Second personnage - compte existant"
         }
       ]
     },

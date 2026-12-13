@@ -483,7 +483,7 @@ export default function Atlas({ textes: x, donnees: D }: { textes: Textes; donne
                       markerEnd={e.directions.length === 1 ? 'url(#direction)' : undefined}
                       vectorEffect="non-scaling-stroke"
                     >
-                      <title>{`${T.get(a)!.name} — ${T.get(b)!.name} : ${TYPES[e.kind]}`}</title>
+                      <title>{`${T.get(a)!.name} - ${T.get(b)!.name} : ${TYPES[e.kind]}`}</title>
                     </line>
                   )
                 })}
@@ -497,7 +497,7 @@ export default function Atlas({ textes: x, donnees: D }: { textes: Textes; donne
                     opacity={voir ? 1 : 0.2}
                     role="button"
                     tabIndex={voir ? 0 : -1}
-                    aria-label={`${v.name} — ${NOMS[v.owner]}`}
+                    aria-label={`${v.name} - ${NOMS[v.owner]}`}
                     aria-pressed={actif}
                     className="cursor-pointer outline-none"
                     onClick={() => !bouge.current && choisir(v.id, false)}
@@ -508,7 +508,7 @@ export default function Atlas({ textes: x, donnees: D }: { textes: Textes; donne
                       }
                     }}
                   >
-                    <title>{`${v.name} — ${NOMS[v.owner]}`}</title>
+                    <title>{`${v.name} - ${NOMS[v.owner]}`}</title>
                     {actif && <circle r={rayon * 1.85} fill="none" stroke="#f9dea4" strokeWidth={2} vectorEffect="non-scaling-stroke" />}
                     <circle r={rayon} fill={COULEURS[v.owner]} stroke={actif ? '#fff0ba' : '#dfe5d7'} strokeWidth={actif ? 2.5 : 1.2} vectorEffect="non-scaling-stroke" />
                     {(actif || (opts['show-names'] && voir)) && (
@@ -549,7 +549,7 @@ export default function Atlas({ textes: x, donnees: D }: { textes: Textes; donne
             ))}
           </div>
           <p className="italic" style={{ ...st.discret, fontSize: 13, marginTop: 8 }}>
-            Répartition initiale des territoires — configuration statique, sans actualisation en direct.
+            Répartition initiale des territoires - configuration statique, sans actualisation en direct.
           </p>
         </section>
 
