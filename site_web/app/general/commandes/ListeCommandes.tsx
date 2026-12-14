@@ -13,8 +13,9 @@ const texteDe = (c: Commande) => [c.code, ...c.texte.map((s) => s.t ?? ''), c.ac
 
 // Recherche, filtre par accès et copie des commandes (comme la page d'origine)
 export default function ListeCommandes({ sections, outils }: { sections: Section[]; outils: Outils }) {
-  const [recherche, setRecherche] = useState('')
-  const [groupe, setGroupe] = useState('all')
+  // Bloc de recherche retiré : toutes les commandes sont affichées
+  const recherche = ''
+  const groupe: string = 'all'
   const [copiee, setCopiee] = useState<string | null>(null)
 
   const termes = normaliser(recherche).trim().split(/\s+/).filter(Boolean)
@@ -37,37 +38,6 @@ export default function ListeCommandes({ sections, outils }: { sections: Section
 
   return (
     <div>
-      {/* Outils de recherche */}
-      <div style={{ ...st.encadre, marginTop: '2rem' }}>
-        <label htmlFor="recherche-commande" style={{ ...st.surtitre, display: 'block', marginBottom: 6 }}>{outils.label}</label>
-        <div className="flex flex-col sm:flex-row gap-3">
-          <input
-            id="recherche-commande"
-            type="search"
-            value={recherche}
-            onChange={(e) => setRecherche(e.target.value)}
-            placeholder={outils.placeholder}
-            autoComplete="off"
-            className="flex-1 rounded border border-[#c0b89a] bg-[#f3efe2] px-3 py-2 outline-none focus:border-[#425d34]"
-            style={{ fontSize: 15, color: '#2a2a2a' }}
-          />
-          <select
-            value={groupe}
-            onChange={(e) => setGroupe(e.target.value)}
-            aria-label="Filtrer les commandes"
-            className="rounded border border-[#c0b89a] bg-[#f3efe2] px-3 py-2 outline-none focus:border-[#425d34]"
-            style={{ fontSize: 15, color: '#2a2a2a' }}
-          >
-            {outils.options.map((o) => (
-              <option key={o.valeur} value={o.valeur}>{o.texte}</option>
-            ))}
-          </select>
-        </div>
-        <p role="status" aria-live="polite" style={{ ...st.discret, fontSize: 13, marginTop: 8 }}>
-          {nombre} commande{nombre === 1 ? '' : 's'} sur {total}
-        </p>
-      </div>
-
       {/* Sections de commandes */}
       {visibles.map(
         (s) =>

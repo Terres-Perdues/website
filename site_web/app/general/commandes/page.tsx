@@ -29,10 +29,6 @@ export default function Page() {
         leftText={
           <div className="font-body" style={{ fontSize: 16 }}>
             {/* En-tête */}
-            <p style={st.surtitre}>{d.surtitre}</p>
-            <p className="font-title" style={{ ...st.accroche, marginTop: '0.4rem' }}>
-              <TexteEnLigne segments={d.titre} />
-            </p>
             <p style={{ ...st.paragraphe, fontSize: 18 }}>{d.intro}</p>
 
             {/* Mode d'emploi : le point devant chaque commande */}
@@ -56,7 +52,6 @@ export default function Page() {
               ))}
             </aside>
 
-            <p className="font-title" style={{ fontSize: '1.1rem', color: '#425d34', marginTop: '2rem', textAlign: 'center' }}>{d.fin}</p>
           </div>
         }
       />

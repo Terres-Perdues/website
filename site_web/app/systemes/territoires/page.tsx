@@ -37,7 +37,6 @@ export default function Page() {
           <div className="font-body" style={{ fontSize: 16 }}>
             {/* En-tête */}
             <div id="titre" style={{ scrollMarginTop: '1.5rem' }}>
-              <p style={st.surtitre}>{d.surtitre}</p>
               <p className="font-title" style={{ ...st.accroche, marginTop: '0.4rem' }}>
                 <TexteEnLigne segments={d.titre} />
               </p>
@@ -65,12 +64,8 @@ export default function Page() {
                   <small style={{ fontSize: 14, color: '#e9e2cc' }}>{d.lienAtlas.texte}</small>
                 </span>
               </Link>
-              <a href="#conseil" className="hover:underline underline-offset-4" style={{ fontSize: 15, fontWeight: 600, color: '#425d34' }}>
-                {d.lienLecture} ↓
-              </a>
             </div>
 
-            <p className="font-title italic" style={{ fontSize: '1.05rem', color: '#7a7060', marginTop: '1.75rem', textAlign: 'center' }}>{d.devise}</p>
 
             {/* Les trois souverains */}
             <section aria-label="Les trois souverains" className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ marginTop: '1.25rem' }}>

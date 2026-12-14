@@ -30,7 +30,6 @@ type Donnees = {
 
 const ATLAS = '/systemes/territoires/atlas'
 // Texte du bouton quand seules les règles sont affichées (page d'origine)
-const RETOUR_RECIT = 'Retrouver le récit complet'
 
 function RenduRegle({ b }: { b: BlocRegle }) {
   switch (b.type) {
@@ -118,7 +117,7 @@ function RenduRegle({ b }: { b: BlocRegle }) {
   }
 }
 
-function RenduBloc({ b, reglesSeules }: { b: Bloc; reglesSeules: boolean }) {
+function RenduBloc({ b, reglesSeules, sansTitre = false }: { b: Bloc; reglesSeules: boolean; sansTitre?: boolean }) {
   if (b.type === 'scene') {
     if (reglesSeules) return null
     return (
@@ -141,7 +140,7 @@ function RenduBloc({ b, reglesSeules }: { b: Bloc; reglesSeules: boolean }) {
   if (b.type === 'regle') {
     return (
       <aside style={{ ...st.encadre, backgroundColor: '#f3efe2', margin: reglesSeules ? '1.25rem 0 0' : '1.5rem 0' }}>
-        <h3 className="font-title" style={{ fontSize: '1.25rem', color: '#425d34', marginBottom: '0.6rem' }}>{b.titre}</h3>
+        {!sansTitre && <h3 className="font-title" style={{ fontSize: '1.25rem', color: '#425d34', marginBottom: '0.6rem' }}>{b.titre}</h3>}
         {b.blocs.map((r, k) => (
           <RenduRegle key={k} b={r} />
         ))}
@@ -183,31 +182,18 @@ function RenduBloc({ b, reglesSeules }: { b: Bloc; reglesSeules: boolean }) {
   )
 }
 
+// Partie pratique (règles, tableaux) d'abord, puis le récit ; le titre de la première règle devient le titre du chapitre
+const estPratique = (b: Bloc) => b.type === 'regle' || b.type === 'tableau'
+const titrePratique = (c: Chapitre) => c.blocs.find((b): b is Extract<Bloc, { type: 'regle' }> => b.type === 'regle')?.titre
+
 // Récit du conseil, règles et sommaire, avec le mode « règles seules » de la page d'origine
 export default function ChroniqueTerritoires({ d }: { d: Donnees }) {
-  const [reglesSeules, setReglesSeules] = useState(false)
+  const [reglesSeules] = useState(false)
   // En mode « règles seules », le dernier chapitre (récit sans règle) est masqué, comme à l'origine
   const chapitres = reglesSeules ? d.chapitres.filter((c) => c.blocs.some((b) => b.type === 'regle' || b.type === 'tableau')) : d.chapitres
 
   return (
     <div>
-      {/* Barre de lecture */}
-      <div className="flex flex-wrap items-center gap-3" style={{ ...st.encadre, marginTop: '2rem' }}>
-        <span className="flex-1" style={{ ...st.discret, minWidth: 200 }}>{d.barre.texte}</span>
-        <button
-          type="button"
-          aria-pressed={reglesSeules}
-          onClick={() => setReglesSeules((v) => !v)}
-          className={st.classesBoutonContour}
-          style={st.boutonContour}
-        >
-          {reglesSeules ? RETOUR_RECIT : d.barre.bouton}
-        </button>
-        <Link href={ATLAS} className={st.classesBouton} style={{ ...st.bouton, fontSize: 14 }}>
-          {d.barre.lien}
-        </Link>
-      </div>
-
       {/* Sommaire */}
       <nav aria-label={d.sommaireTitre} style={{ marginTop: '1.75rem' }}>
         <p style={{ ...st.surtitre, marginBottom: '0.5rem' }}>{d.sommaireTitre}</p>
@@ -216,7 +202,7 @@ export default function ChroniqueTerritoires({ d }: { d: Donnees }) {
             <li key={c.id}>
               <a href={`#${c.id}`} className="block hover:text-green-tp transition-colors" style={{ padding: '3px 0 3px 14px', color: '#2a2a2a', fontSize: 15 }}>
                 <span style={{ ...st.surtitre, marginRight: 10 }}>{String(k + 1).padStart(2, '0')}</span>
-                {c.titre}
+                {titrePratique(c) ?? c.titre}
               </a>
             </li>
           ))}
@@ -227,10 +213,22 @@ export default function ChroniqueTerritoires({ d }: { d: Donnees }) {
       {chapitres.map((c) => (
         <section key={c.id} id={c.id} style={st.section}>
           <p style={st.surtitre}>{c.surtitre}</p>
-          <h2 className="font-title" style={st.titreSection}>{c.titre}</h2>
-          {c.blocs.map((b, k) => (
-            <RenduBloc key={k} b={b} reglesSeules={reglesSeules} />
-          ))}
+          <h2 className="font-title" style={st.titreSection}>{titrePratique(c) ?? c.titre}</h2>
+          {titrePratique(c) ? (
+            <>
+              {c.blocs.filter(estPratique).map((b, k) => (
+                <RenduBloc key={'p' + k} b={b} reglesSeules={reglesSeules} sansTitre={k === 0} />
+              ))}
+              {!reglesSeules && (
+                <h3 className="font-title" style={{ fontSize: '1.2rem', color: '#7a7060', margin: '1.75rem 0 0.25rem' }}>{c.titre}</h3>
+              )}
+              {c.blocs.filter((b) => !estPratique(b)).map((b, k) => (
+                <RenduBloc key={'r' + k} b={b} reglesSeules={reglesSeules} />
+              ))}
+            </>
+          ) : (
+            c.blocs.map((b, k) => <RenduBloc key={k} b={b} reglesSeules={reglesSeules} />)
+          )}
         </section>
       ))}
 
