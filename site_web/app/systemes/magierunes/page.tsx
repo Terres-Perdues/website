@@ -31,10 +31,6 @@ export default function Page() {
         leftColumnMaxWidth={1000}
         leftText={
           <div className="font-body" style={{ fontSize: 16 }}>
-            <p style={st.surtitre}>Grimoire des races</p>
-            <p className="font-title" style={{ ...st.accroche, marginTop: '0.4rem' }}>
-              Tous les sorts, <em>classe par classe.</em>
-            </p>
             <p style={{ ...st.paragraphe, fontSize: 18 }}>
               Retrouvez ici les sorts, prières, malerunes, runes et chansons de chaque race, regroupés selon la classe qui les obtient.
             </p>
@@ -52,9 +48,7 @@ export default function Page() {
             </section>
 
             {/* Catalogue */}
-            <section id="catalogue" style={st.section}>
-              <h2 className="font-title" style={st.titreSection}>Le grimoire</h2>
-              <p style={st.discret}>Filtrez par race ou cherchez un sort, une classe ou une école de magie.</p>
+            <section id="catalogue">
               <CatalogueSorts races={races} />
             </section>
           </div>

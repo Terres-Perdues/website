@@ -28,7 +28,6 @@ export default function Page() {
         leftText={
           <div className="font-body" style={{ fontSize: 16 }}>
             {/* En-tête */}
-            <p style={st.surtitre}>{d.surtitre}</p>
             <p className="font-title" style={{ ...st.accroche, marginTop: '0.4rem' }}>
               <TexteEnLigne segments={d.titre} />
             </p>

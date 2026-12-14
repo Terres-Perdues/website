@@ -46,10 +46,6 @@ export default function Page() {
             {/* En-tête : accroche à gauche, citation à droite */}
             <div className="flex flex-col lg:flex-row gap-6 lg:gap-12">
               <div style={{ flex: '1 1 0' }}>
-                <p style={st.surtitre}>{d.surtitre}</p>
-                <p className="font-title" style={{ ...st.accroche, marginTop: '0.4rem' }}>
-                  <TexteEnLigne segments={d.titre} />
-                </p>
                 <p style={{ ...st.paragraphe, fontSize: 18 }}>{d.accroche}</p>
               </div>
               <blockquote style={{ flex: '1 1 0', borderLeft: '2px solid #c0b89a', paddingLeft: '1.25rem' }}>

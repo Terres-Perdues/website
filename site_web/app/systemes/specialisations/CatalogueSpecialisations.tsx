@@ -82,31 +82,8 @@ export default function CatalogueSpecialisations({ fiches, recherche: textes }: 
         ))}
       </nav>
 
-      {/* Recherche */}
-      <div className="flex flex-col sm:flex-row sm:items-end gap-3" style={{ marginTop: '1.5rem' }}>
-        <label className="flex-1" style={{ ...st.surtitre, display: 'block' }}>
-          {textes.label}
-          <input
-            type="search"
-            value={recherche}
-            onChange={(e) => setRecherche(e.target.value)}
-            placeholder={textes.placeholder}
-            autoComplete="off"
-            className="block w-full mt-2 rounded border border-[#c0b89a] bg-[#f3efe2] px-3 py-2 outline-none focus:border-[#425d34] normal-case"
-            style={{ fontSize: 15, color: '#2a2a2a', letterSpacing: 'normal' }}
-          />
-        </label>
-        <button type="button" onClick={() => setRecherche('')} className={st.classesBoutonContour} style={st.boutonContour}>
-          {textes.effacer}
-        </button>
-      </div>
-      <p role="status" aria-live="polite" style={{ ...st.discret, fontSize: 13, marginTop: 8 }}>
-        {n} spécialisation{n > 1 ? 's' : ''} affichée{n > 1 ? 's' : ''}
-      </p>
-      {n === 0 && <p style={{ ...st.discret, marginTop: '1rem' }}>{textes.vide}</p>}
-
       {/* Fiches */}
-      <div style={{ marginTop: '1rem' }}>
+      <div style={{ marginTop: '2.5rem' }}>
         {visibles.map((f) => (
           <details
             key={f.id}

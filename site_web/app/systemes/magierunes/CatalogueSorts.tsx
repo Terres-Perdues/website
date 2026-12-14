@@ -1,6 +1,5 @@
 'use client'
 
-import { useState } from 'react'
 import Link from 'next/link'
 import type { RaceSorts } from '@/lib/sorts'
 import * as st from '@/components/stylesContenu'
@@ -10,10 +9,9 @@ const compter = (races: RaceSorts[]) => races.reduce((n, r) => n + r.classes.red
 
 // Filtre par race, recherche et fiches de sorts par classe (même esprit que Spécialisations et Commandes)
 export default function CatalogueSorts({ races }: { races: RaceSorts[] }) {
-  const [race, setRace] = useState('')
-  const [recherche, setRecherche] = useState('')
+  const race = ''
+  const recherche = ''
   const q = normaliser(recherche.trim())
-  const total = compter(races)
 
   // Une recherche sur le nom de la classe ou de l'école garde tous ses sorts ; sinon seuls les sorts trouvés restent
   const visibles: RaceSorts[] = races
@@ -36,42 +34,11 @@ export default function CatalogueSorts({ races }: { races: RaceSorts[] }) {
         .filter((c) => c.ecoles.length),
     }))
     .filter((r) => r.classes.length)
-  const n = compter(visibles)
-
-  const puce = (actif: boolean) =>
-    `rounded-full border transition-colors ${actif ? 'border-[#425d34] bg-[#425d34] text-white' : 'border-[#c0b89a] text-[#2a2a2a] hover:border-[#425d34] hover:bg-[#f3efe2]'}`
-
   return (
     <div>
-      {/* Filtres */}
-      <div className="flex flex-wrap gap-2" role="group" aria-label="Filtrer par race" style={{ marginTop: '1rem' }}>
-        {[{ slug: '', nom: 'Toutes les races' }, ...races].map((r) => (
-          <button key={r.slug} type="button" aria-pressed={race === r.slug} onClick={() => setRace(r.slug)} className={puce(race === r.slug)} style={{ padding: '4px 14px', fontSize: 14 }}>
-            {r.nom}
-          </button>
-        ))}
-      </div>
-      <div className="flex flex-wrap items-center gap-3" style={{ marginTop: '1rem' }}>
-        <label htmlFor="recherche-sorts" className="sr-only">Chercher un sort</label>
-        <input
-          id="recherche-sorts"
-          type="search"
-          value={recherche}
-          onChange={(e) => setRecherche(e.target.value)}
-          placeholder="Chercher un sort, une classe, une école…"
-          className="rounded border border-[#c0b89a] bg-[#f3efe2] px-3 py-2 outline-none focus:border-[#425d34]"
-          style={{ fontSize: 15, color: '#2a2a2a', flex: '1 1 280px', maxWidth: 420 }}
-        />
-        <p aria-live="polite" style={{ ...st.discret, fontSize: 14 }}>
-          {n} sort{n > 1 ? 's' : ''} sur {total}
-        </p>
-      </div>
-
-      {n === 0 && <p style={{ ...st.discret, marginTop: '1.5rem' }}>Aucun sort ne correspond à cette recherche.</p>}
-
       {/* Sorts par race, puis par classe */}
-      {visibles.map((r) => (
-        <section key={r.slug} id={r.slug} style={st.section}>
+      {visibles.map((r, i) => (
+        <section key={r.slug} id={r.slug} style={i === 0 ? { ...st.section, borderTop: 'none', paddingTop: 0 } : st.section}>
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 className="font-title" style={{ ...st.titreSection, margin: 0 }}>{r.nom}</h2>
             <Link href={`/royaumes/${r.slug}`} className="hover:underline underline-offset-4" style={{ fontSize: 14, fontWeight: 600, color: '#425d34' }}>
