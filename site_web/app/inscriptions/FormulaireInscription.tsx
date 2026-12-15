@@ -12,8 +12,8 @@ import * as st from '@/components/stylesContenu'
 
 const URL_ENVOI = process.env.NEXT_PUBLIC_INSCRIPTION_URL ?? ''
 
-// Formulaire grisé temporairement (inscriptions en pause) : passer à false pour le réactiver
-const FORMULAIRE_FERME = true
+// Formulaire grisé tant que l'adresse d'envoi (NEXT_PUBLIC_INSCRIPTION_URL) n'est pas configurée
+const FORMULAIRE_FERME = !URL_ENVOI
 
 type Champ = { label: string; aide?: string }
 type Option = { valeur: string; texte: string }

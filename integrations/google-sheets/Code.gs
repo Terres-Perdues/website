@@ -6,7 +6,7 @@
  * et envoie deux courriels : une confirmation au joueur et le dossier complet à l'équipe.
  *
  * Réglage obligatoire (Paramètres du projet > Propriétés du script) :
- *   ADMIN_EMAIL = adresse qui reçoit chaque dossier
+ *   ADMIN_EMAIL = terresperdues2027@gmail.com
  *
  * Installation pas à pas : voir README.md dans ce dossier.
  */
@@ -53,7 +53,7 @@ function doPost(e) {
     }
     const demande = d.demande === 'second' ? 'Second personnage' : 'Premier personnage';
 
-    const admin = PropertiesService.getScriptProperties().getProperty('ADMIN_EMAIL');
+    const admin = PropertiesService.getScriptProperties().getProperty('ADMIN_EMAIL') || 'terresperdues2027@gmail.com';
     if (!admin) throw new Error('ADMIN_EMAIL non configuré');
 
     const verrou = LockService.getScriptLock();
