@@ -11,11 +11,11 @@ const alphabetique = (noms: string[]) =>
 const equipe = [
   {
     titre: 'Admins',
-    noms: ['Nystar', 'Brehan', 'AlexVC-Nevlak', 'Chalven', 'Facetiea'],
+    noms: ['Nystar', 'Brehan', 'AlexVC-Nevlak', 'Chalven'],
   },
   {
     titre: 'Décoration',
-    noms: ['Malasarn', 'Mlle. VC', 'j_0_3_p'],
+    noms: ['Malasarn', 'j_0_3_p'],
   },
   {
     titre: 'Rédaction',
@@ -26,7 +26,7 @@ const equipe = [
     noms: [
       'ZarGood', 'Drimacus', 'Le roi des koopas', 'Loerin', 'Lesmirald', 'Einalem58', 'Moca',
       'Berger du feu', 'JHONNYBEGOOD88', 'Luwi', 'Sibibi', 'Thomas De La Skeuil', 'Morath',
-      'KingPin', 'Moica', 'Deraniel', 'Lock', 'Arctus', 'Marco Landry',
+      'KingPin', 'Moica', 'Deraniel', 'Lock', 'Arctus', 'Marco Landry', 'Facetiea', 'Mlle. VC',
     ],
   },
 ].map((groupe) => ({ ...groupe, noms: alphabetique(groupe.noms) }))
