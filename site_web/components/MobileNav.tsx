@@ -12,6 +12,7 @@ const navigation = [
     href: '/general',
     children: [
       { label: 'Règlements', href: '/general/reglements' },
+      { label: 'Statut du serveur', href: 'http://52.60.116.95:2593/status.html' },
       { label: 'Inscription/téléchargement', href: '/inscriptions' },
       { label: 'Commandes', href: '/general/commandes' },
       { label: 'Équipe et remerciements', href: '/general/equipe' },
@@ -167,6 +168,7 @@ export default function MobileNav() {
                           <Link
                             key={child.href}
                             href={child.href}
+                            {...(child.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                             className={`nav-subitem block ${
                               pathname === child.href ? 'underline underline-offset-2' : ''
                             }`}

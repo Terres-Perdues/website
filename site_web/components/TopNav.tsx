@@ -12,6 +12,7 @@ const navItems = [
     href: '/general',
     children: [
       { label: 'Règlements', href: '/general/reglements' },
+      { label: 'Statut du serveur', href: 'http://52.60.116.95:2593/status.html' },
       { label: 'Inscription/téléchargement', href: '/inscriptions' },
       { label: 'Commandes', href: '/general/commandes' },
       { label: 'Équipe et remerciements', href: '/general/equipe' },
@@ -130,6 +131,7 @@ export default function TopNav() {
                       <Link
                         key={child.href}
                         href={child.href}
+                        {...(child.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                         onClick={() => setOpenMenu(null)}
                         className="block font-body hover:text-gold-tp hover:bg-black/10 transition-colors"
                         style={{

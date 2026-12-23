@@ -11,7 +11,7 @@ const alphabetique = (noms: string[]) =>
 const equipe = [
   {
     titre: 'Admins',
-    noms: ['Nystar', 'Brehan', 'AlexVC-Nevlak', 'Chalven'],
+    noms: ['Nystar', 'Brehan', 'AlexVC-Nevlak', 'Chalven', 'Malasarn'],
   },
   {
     titre: 'Décoration',
