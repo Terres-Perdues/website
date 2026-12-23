@@ -391,7 +391,7 @@ L'Arbalétrier de la Main noire a porté son art à des sommets presque inconcev
 Sa présence sur un champ de bataille suffit parfois à bouleverser les plans d'une armée entière. Les officiers ennemis apprennent à craindre les hauteurs, les passages obscurs et jusqu'aux silhouettes immobiles qui se dessinent au loin. Car nul ne peut savoir avec certitude où se trouve un tel tireur, ni quel adversaire il a déjà choisi d'abattre.
 
 Son rang lui confère une autorité et une liberté rarement accordées aux autres guerriers. Il n'est plus question de lui dicter où se placer ou quand ouvrir le feu. Ceux qui sollicitent son intervention savent qu'ils disposent d'une arme exceptionnelle, mais que son jugement demeure aussi précieux que ses carreaux.`}
-            pouvoirs={['Pluie de traits', 'Combat monté', 'Malerune de téléportation courte distance', 'Sonja : petite arbalète très rapide']}
+            pouvoirs={['Pluie de traits', 'Malerune de téléportation courte distance', 'Sonja : petite arbalète très rapide']}
           />
           <ClassCard
             image="3classe-cavaleriescorpion"
