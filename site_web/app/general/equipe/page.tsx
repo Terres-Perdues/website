@@ -19,7 +19,7 @@ const equipe = [
   },
   {
     titre: 'Rédaction',
-    noms: ['AlexVC-Nevlak', 'Lúthien'],
+    noms: ['AlexVC-Nevlak', 'Lúthien', 'Facetiea'],
   },
   {
     titre: 'Un immense merci à toutes les personnes qui ont contribué, de près ou de loin.',
