@@ -505,7 +505,7 @@ Au sein des armées Drows, le Moine incarne une présence que les armes seules n
 Son existence bouleverse les rapports de force au sein de la société Drow. Les puissantes dirigeantes recherchent ses faveurs sans jamais prétendre le contrôler, tandis que les armées ennemies préfèrent abandonner leurs positions plutôt que de risquer sa colère.
 
 Là où le Sorcier noir a exercé son art, les blessures du monde ne guérissent pas. Des siècles plus tard, certaines galeries continuent de suinter l'acide, et nul ne sait si les murmures qui s'en échappent appartiennent aux morts ou à quelque chose qui attend encore d'être libéré.`}
-            pouvoirs={['Malrunes acides avancées : pluie acide, malefoudre, peste, protection de peste, créature de poison, sang de Pochas, vision de Kcaios, rivière acide, assaut putride, aura du malin, furie démoniaque, drain de l\'âme.']}
+            pouvoirs={['Malrunes acides avancées : pluie acide, malefoudre, créature de poison, sang de Pochas, vision de Kcaios, rivière acide, assaut putride, aura du malin, furie démoniaque, drain de l\'âme.']}
           />
           <ClassCard
             image="3classe-encenseuse"
@@ -517,7 +517,7 @@ Son arme sacrée renferme une corruption que nul alchimiste ne saurait reproduir
 Elle conserve la maîtrise des malerunes et des rites de guérison, mais c'est désormais à travers son arme que s'exprime la véritable étendue de sa puissance. Pour les fidèles, les vapeurs qui l'entourent sont le souffle même de Pochas, et son passage annonce autant la faveur divine que le jugement du dieu.
 
 On raconte qu'après certaines batailles, les armes se sont tues depuis longtemps lorsque les premières victimes commencent à tomber. Car l'Encenseuse n'a pas besoin de remporter tous ses combats : il lui suffit parfois d'avoir traversé le champ de bataille pour que la peste achève son œuvre.`}
-            pouvoirs={['Encensoir de pestilence', 'Protection nocive', 'Vapeur de malepierre', 'Malerunes : odeur, feu, protection, protection poison, malesoin, rats.']}
+            pouvoirs={['Encensoir de pestilence', 'Protection nocive', 'Vapeur de malepierre', 'Malerunes : odeur, feu, protection, protection poison, malesoin, rats, peste, protection de peste.']}
           />
         </ClassAccordion>
 
