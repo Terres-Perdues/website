@@ -12,7 +12,7 @@ const navItems = [
     href: '/general',
     children: [
       { label: 'Règlements', href: '/general/reglements' },
-      { label: 'Statut du serveur', href: 'http://52.60.116.95:2593/status.html' },
+      { label: 'Statut du serveur', href: 'https://statut.terres-perdues.com' },
       { label: 'Inscription/téléchargement', href: '/inscriptions' },
       { label: 'Commandes', href: '/general/commandes' },
       { label: 'Équipe et remerciements', href: '/general/equipe' },
