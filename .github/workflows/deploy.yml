@@ -36,6 +36,7 @@ jobs:
           cache-dependency-path: site_web/package-lock.json
 
       - name: Setup Pages
+        id: pages
         uses: actions/configure-pages@v5
 
       - name: Install dependencies
@@ -44,7 +45,7 @@ jobs:
       - name: Build static site
         run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: /website
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           NEXT_PUBLIC_INSCRIPTION_URL: ${{ vars.NEXT_PUBLIC_INSCRIPTION_URL }}
 
       - name: Disable Jekyll
