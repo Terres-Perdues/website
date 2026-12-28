@@ -15,7 +15,7 @@ const equipe = [
   },
   {
     titre: 'Décoration',
-    noms: ['Malasarn', 'j_0_3_p'],
+    noms: ['Malasarn', 'j_0_3_p', 'Mlle. VC'],
   },
   {
     titre: 'Rédaction',
