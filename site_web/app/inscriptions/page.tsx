@@ -50,20 +50,15 @@ export default function Page() {
             })}
           </ul>
 
-          <p>Une version à jour du client sera disponible prochainement.</p>
-
           {/* Téléchargement du client TP */}
           <p style={{ marginTop: '1.5rem' }}>Voici l&apos;installation du client TP :</p>
-          {/* Téléchargement désactivé en attendant la nouvelle version du client */}
-          <button
-            type="button"
-            disabled
-            aria-disabled="true"
-            className="inline-block font-body font-semibold rounded cursor-not-allowed"
-            style={{ marginTop: '0.75rem', padding: '0.7rem 1.6rem', fontSize: 16, color: '#fff', backgroundColor: '#425d34', opacity: 0.5 }}
+          <a
+            href="https://github.com/Terres-Perdues/Client-Terres-Perdues/releases/latest/download/01-Installer-Terres-Perdues.exe"
+            className="inline-block font-body font-semibold rounded hover:underline underline-offset-4"
+            style={{ marginTop: '0.75rem', padding: '0.7rem 1.6rem', fontSize: 16, color: '#fff', backgroundColor: '#425d34' }}
           >
-            Téléchargement à venir
-          </button>
+            Télécharger le client
+          </a>
           </>
         }
         bottomContent={<FormulaireInscription t={formulaire as Textes} />}
