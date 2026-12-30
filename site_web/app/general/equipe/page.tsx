@@ -11,15 +11,15 @@ const alphabetique = (noms: string[]) =>
 const equipe = [
   {
     titre: 'Admins',
-    noms: ['Nystar', 'Brehan', 'AlexVC-Nevlak', 'Chalven', 'Malasarn', 'Facetiea', 'Lúthien'],
+    noms: ['AD Oromë', 'CNS Clearis', 'CNS Missel', 'CNS Lotonar', 'CNS Caria', 'CNS Gaïa', 'CNS Kcaicos'],
   },
   {
     titre: 'Décoration',
-    noms: ['Malasarn', 'j_0_3_p', 'Mlle. VC'],
+    noms: ['CNS Kcaicos', 'j_0_3_p', 'Mlle. VC'],
   },
   {
     titre: 'Rédaction',
-    noms: ['AlexVC-Nevlak', 'Lúthien', 'Facetiea'],
+    noms: ['CNS Caria', 'CNS Clearis', 'CNS Gaïa'],
   },
   {
     titre: 'Un immense merci à toutes les personnes qui ont contribué, de près ou de loin.',
