@@ -69,123 +69,6 @@
       "texte": "Les gestes utiles au quotidien, sans condition de race ou de classe.",
       "commandes": [
         {
-          "code": ".statut",
-          "copie": ".statut",
-          "texte": [
-            {
-              "t": "Affiche votre statut, recalcule vos résistances et convertit les points de combat disponibles en grades."
-            }
-          ]
-        },
-        {
-          "code": ".istatut",
-          "copie": ".istatut",
-          "texte": [
-            {
-              "t": "Affiche le statut avec un fond invisible, avec les mêmes traitements que .statut."
-            }
-          ]
-        },
-        {
-          "code": ".territoire",
-          "copie": ".territoire",
-          "texte": [
-            {
-              "t": "Ouvre la carte des territoires ; les actions disponibles dépendent de vos droits."
-            }
-          ]
-        },
-        {
-          "code": ".regions",
-          "copie": ".regions",
-          "texte": [
-            {
-              "t": "Indique quelle race possède la région actuelle, ou précise qu’elle est libre."
-            }
-          ]
-        },
-        {
-          "code": ".saison",
-          "copie": ".saison",
-          "texte": [
-            {
-              "t": "Affiche la saison du secteur où vous vous trouvez."
-            }
-          ]
-        },
-        {
-          "code": ".hungry",
-          "copie": ".hungry",
-          "texte": [
-            {
-              "t": "Affiche votre état de satiété."
-            }
-          ]
-        },
-        {
-          "code": ".where",
-          "copie": ".where",
-          "texte": [
-            {
-              "t": "Affiche le nom de votre région et vos coordonnées."
-            }
-          ]
-        },
-        {
-          "code": ".desarme",
-          "copie": ".desarme",
-          "texte": [
-            {
-              "t": "Déséquipe les objets tenus dans vos deux mains."
-            }
-          ]
-        },
-        {
-          "code": ".retirer_bijoux",
-          "copie": ".retirer_bijoux",
-          "texte": [
-            {
-              "t": "Déséquipe vos bagues, bracelets, colliers et boucles d’oreilles."
-            }
-          ]
-        },
-        {
-          "code": ".lancer",
-          "copie": ".lancer",
-          "texte": [
-            {
-              "t": "Permet de sélectionner un objet porté puis une cible pour tenter un lancer, avec une main libre et assez de stamina."
-            }
-          ]
-        },
-        {
-          "code": ".trainer_bete",
-          "copie": ".trainer_bete",
-          "texte": [
-            {
-              "t": "Range votre animal ou monstre possédé dans une statuette ; double-cliquez dessus depuis votre sac pour le rappeler."
-            }
-          ]
-        },
-        {
-          "code": ".recherche",
-          "copie": ".recherche",
-          "texte": [
-            {
-              "t": "Commence une recherche dans un lieu autorisé et accumule des points tant que vous restez disponible."
-            }
-          ]
-        },
-        {
-          "code": ".necromancien",
-          "copie": ".necromancien",
-          "texte": [
-            {
-              "t": "Affiche votre valeur actuelle de nécromancie, quelle que soit votre classe."
-            }
-          ]
-        },
-        {
           "code": ".anim <numéro>",
           "copie": ".anim",
           "texte": [
@@ -204,47 +87,11 @@
           ]
         },
         {
-          "code": ".resend",
-          "copie": ".resend",
+          "code": ".desarme",
+          "copie": ".desarme",
           "texte": [
             {
-              "t": "Actualise les informations et l’affichage transmis à votre client."
-            }
-          ]
-        },
-        {
-          "code": ".fix",
-          "copie": ".fix",
-          "texte": [
-            {
-              "t": "Rafraîchit l’affichage du personnage pour corriger certains défauts visuels."
-            }
-          ]
-        },
-        {
-          "code": ".self",
-          "copie": ".self",
-          "texte": [
-            {
-              "t": "Applique le ciblage en cours à votre propre personnage."
-            }
-          ]
-        },
-        {
-          "code": ".last",
-          "copie": ".last",
-          "texte": [
-            {
-              "t": "Applique le ciblage en cours à la dernière cible mémorisée."
-            }
-          ]
-        },
-        {
-          "code": ".helppage",
-          "copie": ".helppage",
-          "texte": [
-            {
-              "t": "Ouvre le panneau d’aide."
+              "t": "Déséquipe les objets tenus dans vos deux mains."
             }
           ]
         },
@@ -258,11 +105,164 @@
           ]
         },
         {
+          "code": ".fix",
+          "copie": ".fix",
+          "texte": [
+            {
+              "t": "Rafraîchit l’affichage du personnage pour corriger certains défauts visuels."
+            }
+          ]
+        },
+        {
+          "code": ".helppage",
+          "copie": ".helppage",
+          "texte": [
+            {
+              "t": "Ouvre le panneau d’aide."
+            }
+          ]
+        },
+        {
+          "code": ".hungry",
+          "copie": ".hungry",
+          "texte": [
+            {
+              "t": "Affiche votre état de satiété."
+            }
+          ]
+        },
+        {
+          "code": ".istatut",
+          "copie": ".istatut",
+          "texte": [
+            {
+              "t": "Affiche le statut avec un fond invisible, avec les mêmes traitements que .statut."
+            }
+          ]
+        },
+        {
+          "code": ".lancer",
+          "copie": ".lancer",
+          "texte": [
+            {
+              "t": "Permet de sélectionner un objet porté puis une cible pour tenter un lancer, avec une main libre et assez de stamina."
+            }
+          ]
+        },
+        {
+          "code": ".last",
+          "copie": ".last",
+          "texte": [
+            {
+              "t": "Applique le ciblage en cours à la dernière cible mémorisée."
+            }
+          ]
+        },
+        {
+          "code": ".necromancien",
+          "copie": ".necromancien",
+          "texte": [
+            {
+              "t": "Affiche votre valeur actuelle de nécromancie, quelle que soit votre classe."
+            }
+          ]
+        },
+        {
+          "code": ".recherche",
+          "copie": ".recherche",
+          "texte": [
+            {
+              "t": "Commence une recherche dans un lieu autorisé et accumule des points tant que vous restez disponible."
+            }
+          ]
+        },
+        {
+          "code": ".regions",
+          "copie": ".regions",
+          "texte": [
+            {
+              "t": "Indique quelle race possède la région actuelle, ou précise qu’elle est libre."
+            }
+          ]
+        },
+        {
+          "code": ".resend",
+          "copie": ".resend",
+          "texte": [
+            {
+              "t": "Actualise les informations et l’affichage transmis à votre client."
+            }
+          ]
+        },
+        {
+          "code": ".retirer_bijoux",
+          "copie": ".retirer_bijoux",
+          "texte": [
+            {
+              "t": "Déséquipe vos bagues, bracelets, colliers et boucles d’oreilles."
+            }
+          ]
+        },
+        {
+          "code": ".saison",
+          "copie": ".saison",
+          "texte": [
+            {
+              "t": "Affiche la saison du secteur où vous vous trouvez."
+            }
+          ]
+        },
+        {
+          "code": ".self",
+          "copie": ".self",
+          "texte": [
+            {
+              "t": "Applique le ciblage en cours à votre propre personnage."
+            }
+          ]
+        },
+        {
+          "code": ".statut",
+          "copie": ".statut",
+          "texte": [
+            {
+              "t": "Affiche votre statut, recalcule vos résistances et convertit les points de combat disponibles en grades."
+            }
+          ]
+        },
+        {
           "code": ".suicide",
           "copie": ".suicide",
           "texte": [
             {
               "t": "Met vos points de vie à zéro et déclenche la mort de votre personnage."
+            }
+          ]
+        },
+        {
+          "code": ".territoire",
+          "copie": ".territoire",
+          "texte": [
+            {
+              "t": "Ouvre la carte des territoires ; les actions disponibles dépendent de vos droits."
+            }
+          ]
+        },
+        {
+          "code": ".trainer_bete",
+          "copie": ".trainer_bete",
+          "texte": [
+            {
+              "t": "Range votre animal ou monstre possédé dans une statuette ; double-cliquez dessus depuis votre sac pour le rappeler."
+            }
+          ]
+        },
+        {
+          "code": ".where",
+          "copie": ".where",
+          "texte": [
+            {
+              "t": "Affiche le nom de votre région et vos coordonnées."
             }
           ]
         }
@@ -275,34 +275,24 @@
       "texte": "Des commandes liées à votre classe, votre spécialisation, votre foi ou votre état.",
       "commandes": [
         {
-          "code": ".pouvoirs",
-          "copie": ".pouvoirs",
+          "code": ".changermetier",
+          "copie": ".changermetier",
           "texte": [
             {
-              "t": "Redonne les objets de pouvoirs manquants prévus pour votre classe et certains pouvoirs hérités."
+              "t": "Permet de passer d’un métier à l’autre lorsque le joueur a choisi deux métiers."
             }
           ],
-          "acces": "Classes possédant des pouvoirs récupérables"
+          "acces": "Personnages ayant choisi deux métiers"
         },
         {
           "code": ".corps",
           "copie": ".corps",
           "texte": [
             {
-              "t": "Alterne entre les deux apparences corporelles prévues pour votre classe."
+              "t": "Permet aux fantômes de prendre une apparence spectrale humaine, leur permettant d’utiliser haches et pics."
             }
           ],
           "acces": "Morts-vivants : Squelette, Fantôme, Spectre, Banshee et Âme errante"
-        },
-        {
-          "code": ".lionblanc",
-          "copie": ".lionblanc",
-          "texte": [
-            {
-              "t": "Affiche le nombre de tokens dont vous disposez."
-            }
-          ],
-          "acces": "Lion blanc"
         },
         {
           "code": ".faveurs",
@@ -325,6 +315,16 @@
           "acces": "Spécialisation Goûteur"
         },
         {
+          "code": ".lionblanc",
+          "copie": ".lionblanc",
+          "texte": [
+            {
+              "t": "Affiche le nombre de tokens dont vous disposez."
+            }
+          ],
+          "acces": "Lion blanc"
+        },
+        {
           "code": ".lycanthropie",
           "copie": ".lycanthropie",
           "texte": [
@@ -335,14 +335,14 @@
           "acces": "Personnages atteints de lycanthropie"
         },
         {
-          "code": ".solicite",
-          "copie": ".solicite",
+          "code": ".pouvoirs",
+          "copie": ".pouvoirs",
           "texte": [
             {
-              "t": "Tente d’obtenir une intervention divine selon votre divinité, votre dévotion et le hasard."
+              "t": "Redonne les objets de pouvoirs manquants prévus pour votre classe et certains pouvoirs hérités."
             }
           ],
-          "acces": "Personnages liés à une divinité"
+          "acces": "Classes possédant des pouvoirs récupérables"
         },
         {
           "code": ".shrink",
@@ -353,6 +353,16 @@
             }
           ],
           "acces": "Cavalier elfe et Dragone"
+        },
+        {
+          "code": ".solicite",
+          "copie": ".solicite",
+          "texte": [
+            {
+              "t": "Tente d’obtenir une intervention divine selon votre divinité, votre dévotion et le hasard."
+            }
+          ],
+          "acces": "Personnages liés à une divinité"
         }
       ]
     },
@@ -363,16 +373,6 @@
       "texte": "Des commandes réservées à votre rôle ou à votre appartenance.",
       "commandes": [
         {
-          "code": ".possesseur",
-          "copie": ".possesseur",
-          "texte": [
-            {
-              "t": "Affiche le propriétaire référencé par l’objet ciblé."
-            }
-          ],
-          "acces": "Chefs de race"
-        },
-        {
           "code": ".groster",
           "copie": ".groster",
           "texte": [
@@ -381,6 +381,16 @@
             }
           ],
           "acces": "Membres et maîtres de guilde"
+        },
+        {
+          "code": ".possesseur",
+          "copie": ".possesseur",
+          "texte": [
+            {
+              "t": "Affiche le propriétaire référencé par l’objet ciblé."
+            }
+          ],
+          "acces": "Chefs de race"
         }
       ]
     }
